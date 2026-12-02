@@ -6,6 +6,7 @@ All changes are listed here.
 
 Ballot release — first formal publication of this module through the HL7 IG Publisher, based on the MII KDS module template.
 
+- Add the draft, experimental daily calorie intake target profile for NRA-21, using DGAI calorie-goal-in-24-h and kcal/(24.h). Intended intake is distinct from estimated requirement, expenditure and actual intake. A target quantity or dataAbsentReason is required. Add one example, bilingual documentation and regression coverage. ([NRA-21](https://imi-uka.atlassian.net/browse/NRA-21); PR link pending).
 - `feat` Abstract generic nutritional intake base with extensible identity-code binding; carbohydrate, fat, protein and 24-hour calorie intake derive from it. Periods require start and end; calorie intake also supports dataAbsentReason.
 - `feat` Draft *Bilanz Einfuhr Eiweiß*: accumulated protein intake in grams with SNOMED CT 874875003, a documented time interval and support for absent values.
 - `feat` Draft *Bilanz Einfuhr Fett*: accumulated fat intake in grams with SNOMED CT 870372004, a documented time interval and support for absent values.

@@ -400,6 +400,10 @@ resources:
     name: "Bilanz Kalorienbedarf Pro Tag"
     description: "Beispiel: MII PR ICU Bilanz Kalorienbedarf pro Tag"
     exampleBoolean: true
+  Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag:
+    name: "Bilanz Kalorienziel Pro Tag"
+    description: "Beispiel: MII PR ICU Kalorienziel pro Tag"
+    exampleBoolean: true
   Observation/mii-exa-icu-bilanz-tagesbilanz-fluessigkeit:
     name: "Bilanz Tagesbilanz Fluessigkeit"
     description: "Beispiel: MII PR ICU Bilanz Tagesbilanz Fluessigkeit"
