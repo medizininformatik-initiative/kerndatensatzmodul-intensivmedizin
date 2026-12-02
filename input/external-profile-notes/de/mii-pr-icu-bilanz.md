@@ -1,2 +1,4 @@
 <!-- Migrated from the Simplifier guide page https://simplifier.net/guide/MIIIGIntensivmedizin-DE/MIIIGModulICU/TechnischeImplementierung/FHIR-Profile/Bilanzen/Bilanz-Observation?version=current (harvested 2026-08-27, spec 5.1d); the generated profile rendering was NOT copied - the IG Publisher regenerates it on the artifact page below. -->
 Stellt alle gemessenen Ein- und Ausfuhren von Flüssigkeiten dar.
+
+Der Zeitraum, auf den sich die Flüssigkeitsbilanz beziehungsweise die erfassten Ein- oder Ausfuhren beziehen, muss in `effectivePeriod` dokumentiert werden. Beginn und Ende sollen den tatsächlich erfassten Zeitraum angeben; eine Bilanz bezieht sich nicht automatisch auf 24 Stunden. Nur wenn dieser Zeitraum unbekannt ist, darf stattdessen der Feststellungszeitpunkt in `effectiveDateTime` angegeben werden. `issued` bezeichnet den Zeitpunkt der Bereitstellung des Ergebnisses und ersetzt nicht den Bezugszeitraum.
