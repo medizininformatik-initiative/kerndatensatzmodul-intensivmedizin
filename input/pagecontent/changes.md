@@ -6,6 +6,7 @@ All changes are listed here.
 
 Ballot release — first formal publication of this module through the HL7 IG Publisher, based on the MII KDS module template.
 
+- Clarify the reporting period in the generic fluid-balance and total-fluid-output guidance: use effectivePeriod for the interval covered and effectiveDateTime only when the interval is unknown. Distinguish the reporting interval from issued and do not assume a 24-hour balance. Regenerate the English and German ISiK profile pages. ([NRA-578](https://imi-uka.atlassian.net/browse/NRA-578), [NRA-611](https://imi-uka.atlassian.net/browse/NRA-611); PR link pending).
 - `feat` Abstract generic nutritional intake base with extensible identity-code binding; carbohydrate, fat, protein and 24-hour calorie intake derive from it. Periods require start and end; calorie intake also supports dataAbsentReason.
 - `feat` Draft *Bilanz Einfuhr Eiweiß*: accumulated protein intake in grams with SNOMED CT 874875003, a documented time interval and support for absent values.
 - `feat` Draft *Bilanz Einfuhr Fett*: accumulated fat intake in grams with SNOMED CT 870372004, a documented time interval and support for absent values.

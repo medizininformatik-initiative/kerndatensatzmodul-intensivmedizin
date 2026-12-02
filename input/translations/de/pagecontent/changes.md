@@ -4,6 +4,7 @@ Alle Änderungen sind hier gelistet.
 
 Ballot-Release — erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates.
 
+- Zeitraumbezug bei generischer Flüssigkeitsbilanz und Gesamt-Flüssigkeitsausfuhr präzisiert: effectivePeriod bildet den Bezugszeitraum ab; effectiveDateTime ist nur bei unbekanntem Zeitraum zulässig. issued wird vom Bezugszeitraum abgegrenzt; eine 24-Stunden-Bilanz wird nicht vorausgesetzt. Die deutschen und englischen ISiK-Profilseiten werden neu erzeugt. ([NRA-578](https://imi-uka.atlassian.net/browse/NRA-578), [NRA-611](https://imi-uka.atlassian.net/browse/NRA-611); PR link pending).
 - `feat` Abstrakte generische Ernährungszufuhr mit extensible Identitätscode-Bindung; Kohlenhydrate, Fett, Eiweiß und Kalorienzufuhr 24h erben davon. Zeiträume benötigen Anfang und Ende; auch Kalorienzufuhr unterstützt dataAbsentReason.
 - `feat` Draft *Bilanz Einfuhr Eiweiß*: aufsummierte Zufuhr in Gramm mit SNOMED CT 874875003, Bezugszeitraum und Unterstützung fehlender Werte.
 - `feat` Draft *Bilanz Einfuhr Fett*: aufsummierte Zufuhr in Gramm mit SNOMED CT 870372004, Bezugszeitraum und Unterstützung fehlender Werte.
