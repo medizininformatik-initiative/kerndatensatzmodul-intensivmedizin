@@ -1409,6 +1409,111 @@
           "description": "Negative PN can retain supporting evidence"
         }
       ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag",
+      "tests": [
+        {
+          "source": "valid/icu-calorie-goal-period.json",
+          "description": "Daily calorie target: period",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-calorie-goal-date.json",
+          "description": "Daily calorie target: date",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-calorie-goal-absent.json",
+          "description": "Daily calorie target: absent",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-calorie-goal-zero.json",
+          "description": "Daily calorie target: zero",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-value-and-reason.json",
+          "description": "Daily calorie target: missing-value-and-reason",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-value-and-reason.json",
+          "description": "Daily calorie target: value-and-reason",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-negative.json",
+          "description": "Daily calorie target: negative",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-wrong-unit.json",
+          "description": "Daily calorie target: wrong-unit",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-wrong-code.json",
+          "description": "Daily calorie target: wrong-code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-extra-code.json",
+          "description": "Daily calorie target: extra-code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-version.json",
+          "description": "Daily calorie target: missing-version",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-patient.json",
+          "description": "Daily calorie target: missing-patient",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-effective.json",
+          "description": "Daily calorie target: missing-effective",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-period-without-end.json",
+          "description": "Daily calorie target: period-without-end",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-quantity-value.json",
+          "description": "Daily calorie target: missing-quantity-value",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-quantity-unit.json",
+          "description": "Daily calorie target: missing-quantity-unit",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-quantity-system.json",
+          "description": "Daily calorie target: missing-quantity-system",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-missing-quantity-code.json",
+          "description": "Daily calorie target: missing-quantity-code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-string.json",
+          "description": "Daily calorie target: string",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-comparator.json",
+          "description": "Daily calorie target: comparator",
+          "valid": false
+        }
+      ]
     }
   ]
 }

@@ -427,6 +427,14 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag"
+        },
+        "description": "Beispiel: MII PR ICU Kalorienziel pro Tag",
+        "exampleBoolean": true,
+        "name": "Bilanz Kalorienziel Pro Tag"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-bilanz-tagesbilanz-fluessigkeit"
         },
         "description": "Beispiel: MII PR ICU Bilanz Tagesbilanz Fluessigkeit",
@@ -959,6 +967,14 @@
         },
         "name": "MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren",
         "description": "Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag"
+        },
+        "name": "MII PR ICU Kalorienziel pro Tag",
+        "description": "Documented target for daily calorie intake, expressed in kcal/(24.h). This is the intended energy intake, not an estimated energy requirement, measured energy expenditure or actual nutritional intake.",
         "exampleBoolean": false
       },
       {
