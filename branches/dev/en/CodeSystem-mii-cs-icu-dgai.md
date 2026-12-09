@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai | *Version*:2027.0.0 |
-| Draft as of 2026-11-26 | *Computable Name*:MII_CS_ICU_DGAI |
+| Draft as of 2026-12-09 | *Computable Name*:MII_CS_ICU_DGAI |
 
  
 Placeholder codes for intensive care concepts without an established international code (drafts only). 
@@ -37,7 +37,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS ICU DGAI",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

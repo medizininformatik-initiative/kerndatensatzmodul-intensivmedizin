@@ -783,13 +783,6 @@
   "name" : "MII_VS_ICU_CAM_ICU_Result"
 },
 {
-  "id" : "mii-vs-icu-delirium-interpretation",
-  "type" : "ValueSet",
-  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/delirium-interpretation",
-  "version" : "2027.0.0",
-  "name" : "MII_VS_ICU_Delirium_Interpretation"
-},
-{
   "id" : "mii-vs-icu-body-site-observation-beatmung",
   "type" : "ValueSet",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-beatmung",

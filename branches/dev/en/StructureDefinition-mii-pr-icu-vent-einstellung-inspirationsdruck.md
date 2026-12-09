@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-einstellung-inspirationsdruck | *Version*:2027.0.0 |
-| Draft as of 2026-11-26 | *Computable Name*:MII_PR_ICU_VENT_Einstellung_Inspirationsdruck |
+| Draft as of 2026-12-09 | *Computable Name*:MII_PR_ICU_VENT_Einstellung_Inspirationsdruck |
 
  
 Inspiratory pressure set on the ventilator (pInsp) for pressure-controlled breaths. 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-e
   "name" : "MII_PR_ICU_VENT_Einstellung_Inspirationsdruck",
   "title" : "MII PR ICU Einstellung Inspirationsdruck",
   "status" : "draft",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

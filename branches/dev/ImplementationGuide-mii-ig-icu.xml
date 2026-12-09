@@ -2982,17 +2982,6 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/mii-vs-icu-delirium-interpretation"/>
-      </reference>
-      <name value="MII VS ICU Delirium Interpretation"/>
-      <description value="Delirium status interpretations"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
         <reference value="ValueSet/mii-vs-icu-devicemetric-extrakorporale-verfahren"/>
       </reference>
       <name value="MII VS ICU DeviceMetric extrakorporale Verfahren"/>

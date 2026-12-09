@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung | *Version*:2027.0.0 |
-| Draft as of 2026-11-26 | *Computable Name*:MII_PR_ICU_Klinische_Beurteilung_Parenterale_Ernaehrung |
+| Draft as of 2026-12-09 | *Computable Name*:MII_PR_ICU_Klinische_Beurteilung_Parenterale_Ernaehrung |
 
  
 Assessment of whether parenteral nutrition is actually being administered at a specified time or throughout a specified period. Present means administration is in progress; known absent means it was assessed as not in progress. This is not an order, indication or contraindication, and does not replace the underlying administration record. 
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
   "title" : "MII PR ICU Klinische Beurteilung Parenterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

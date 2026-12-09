@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet | *Version*:2027.0.0 |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_ECT_Blutfluss_Cardiovasculaeres_Geraet |
+| Active Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_ECT_Blutfluss_Cardiovasculaeres_Geraet |
 
  
 Blood flow through a cardiovascular device, such as a ventricular assist device or an extracorporeal circuit. 
@@ -90,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-e
   "name" : "MII_PR_ICU_ECT_Blutfluss_Cardiovasculaeres_Geraet",
   "title" : "MII PR ICU Blutfluss Cardiovasculaeres Geraet",
   "status" : "active",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

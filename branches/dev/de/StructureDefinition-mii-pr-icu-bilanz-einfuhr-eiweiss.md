@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-eiweiss | *Version*:2027.0.0 |
-| Draft Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_Bilanz_Einfuhr_Eiweiss |
+| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_Bilanz_Einfuhr_Eiweiss |
 
  
 Protein intake as an accumulated mass in grams over the documented interval. This is distinct from protein requirements, prescribed targets, energy intake and protein intake rates. 
@@ -101,7 +101,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Bilanz Einfuhr Eiweiß",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

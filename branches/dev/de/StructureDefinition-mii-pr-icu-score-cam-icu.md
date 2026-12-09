@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-cam-icu | *Version*:2027.0.0 |
-| Draft Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_Score_CAM_ICU |
+| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_Score_CAM_ICU |
 
  
 Overall result of the Confusion Assessment Method for the ICU (CAM-ICU) delirium screening, recorded as positive or negative. 
@@ -49,7 +49,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 Mandatory: 4 elements(1 nested mandatory element)
  Must-Support: 5 elements
- Prohibited: 4 elements
+ Prohibited: 5 elements
 
  **Schlüsselelemente-Ansicht** 
 
@@ -75,7 +75,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 Mandatory: 4 elements(1 nested mandatory element)
  Must-Support: 5 elements
- Prohibited: 4 elements
+ Prohibited: 5 elements
 
  
 
@@ -94,7 +94,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_CAM_ICU",
   "title" : "MII PR ICU Score CAM-ICU",
   "status" : "draft",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -219,11 +219,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.interpretation",
       "path" : "Observation.interpretation",
-      "short" : "Delirium status",
-      "binding" : {
-        "strength" : "extensible",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/delirium-interpretation"
-      }
+      "max" : "0"
     },
     {
       "id" : "Observation.component",

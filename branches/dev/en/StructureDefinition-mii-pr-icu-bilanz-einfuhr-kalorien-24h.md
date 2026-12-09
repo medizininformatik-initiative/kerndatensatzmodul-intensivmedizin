@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-kalorien-24h | *Version*:2027.0.0 |
-| Draft as of 2026-11-26 | *Computable Name*:MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h |
+| Draft as of 2026-12-09 | *Computable Name*:MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h |
 
  
 Calorie intake over 24 hours, as part of the fluid and nutrition balance. The period it covers is required. 
@@ -42,7 +42,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "name" : "MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h",
   "title" : "MII PR ICU Bilanz Einfuhr Kalorien 24h",
   "status" : "draft",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

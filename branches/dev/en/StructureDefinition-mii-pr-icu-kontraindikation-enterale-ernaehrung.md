@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung | *Version*:2027.0.0 |
-| Draft as of 2026-11-26 | *Computable Name*:MII_PR_ICU_Kontraindikation_Enterale_Ernaehrung |
+| Draft as of 2026-12-09 | *Computable Name*:MII_PR_ICU_Kontraindikation_Enterale_Ernaehrung |
 
  
 Assessment of contraindications to enteral nutrition. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result. 
@@ -47,7 +47,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-kontra
   "title" : "MII PR ICU Kontraindikation Enterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -37,7 +37,6 @@ Die 33 ValueSets des Moduls (die Bilanz-, Pupillen- und RASS-ValueSets sind mit 
 * [MII VS ICU Component GCS Eyes](ValueSet-mii-vs-icu-component-gcs-eyes.md)
 * [MII VS ICU Component GCS Motor](ValueSet-mii-vs-icu-component-gcs-motor.md)
 * [MII VS ICU Component GCS Verbal](ValueSet-mii-vs-icu-component-gcs-verbal.md)
-* [MII VS ICU Delirium Interpretation](ValueSet-mii-vs-icu-delirium-interpretation.md)
 * [MII VS ICU DeviceMetric extrakorporale Verfahren](ValueSet-mii-vs-icu-devicemetric-extrakorporale-verfahren.md)
 * [MII VS ICU Method Observation Blutdruck](ValueSet-mii-vs-icu-method-observation-blutdruck.md)
 * [MII VS ICU Present Absent](ValueSet-mii-vs-icu-present-absent.md)

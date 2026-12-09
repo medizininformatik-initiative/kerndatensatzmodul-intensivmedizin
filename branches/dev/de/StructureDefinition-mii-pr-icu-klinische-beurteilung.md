@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-klinische-beurteilung | *Version*:2027.0.0 |
-| Draft Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_Klinische_Beurteilung |
+| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_Klinische_Beurteilung |
 
  
 Reusable categorical clinical assessment with explicit question, patient, effective time and assessor. Concrete profiles define the clinical question and permitted result values. Observation.status represents the documentation status, not the clinical result. 
@@ -126,7 +126,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-k
   "title" : "MII PR ICU Kategoriale Klinische Beurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

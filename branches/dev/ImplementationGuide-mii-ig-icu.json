@@ -3524,18 +3524,6 @@
         "valueString" : "ValueSet"
       }],
       "reference" : {
-        "reference" : "ValueSet/mii-vs-icu-delirium-interpretation"
-      },
-      "name" : "MII VS ICU Delirium Interpretation",
-      "description" : "Delirium status interpretations",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      }],
-      "reference" : {
         "reference" : "ValueSet/mii-vs-icu-devicemetric-extrakorporale-verfahren"
       },
       "name" : "MII VS ICU DeviceMetric extrakorporale Verfahren",

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemzugvolumen-waehrend-beatmung | *Version*:2027.0.0 |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_VENT_Atemzugvolumen_Waehrend_Beatmung |
+| Active Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_VENT_Atemzugvolumen_Waehrend_Beatmung |
 
  
 Tidal volume delivered by the ventilator: the measured volume of gas per breath during mechanical ventilation. 
@@ -88,7 +88,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Atemzugvolumen_Waehrend_Beatmung",
   "title" : "MII PR ICU Atemzugvolumen Waehrend Beatmung",
   "status" : "active",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

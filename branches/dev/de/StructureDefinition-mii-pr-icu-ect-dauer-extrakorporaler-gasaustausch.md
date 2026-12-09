@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-dauer-extrakorporaler-gasaustausch | *Version*:2027.0.0 |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_ECT_Dauer_Extrakorporaler_Gasaustausch |
+| Active Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_ECT_Dauer_Extrakorporaler_Gasaustausch |
 
  
 Duration of an extracorporeal gas exchange, such as ECMO or ECCO2R. 
@@ -90,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-e
   "name" : "MII_PR_ICU_ECT_Dauer_Extrakorporaler_Gasaustausch",
   "title" : "MII PR ICU Dauer Extrakorporaler Gasaustausch",
   "status" : "active",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

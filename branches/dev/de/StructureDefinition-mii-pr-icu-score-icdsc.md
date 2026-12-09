@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-icdsc | *Version*:2027.0.0 |
-| Draft Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_PR_ICU_Score_ICDSC |
+| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_Score_ICDSC |
 
  
 Intensive Care Delirium Screening Checklist (ICDSC) for delirium assessment. Evaluates 8 items over a shift (usually 8-12 hours). Each item scores 0 (absent) or 1 (present). Total score ranges from 0-8. A score of 4 or higher indicates a positive delirium screen. 
@@ -37,8 +37,6 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-icu-score.md) 
 
-#### Terminology Bindings (Differential)
-
 #### Constraints
 
 #### Terminology Bindings
@@ -50,7 +48,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 ** Summary **
 
 Mandatory: 2 elements
- Prohibited: 3 elements
+ Prohibited: 4 elements
 
 **Slices**
 
@@ -68,8 +66,6 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-icu-score.md) 
 
-#### Terminology Bindings (Differential)
-
 #### Constraints
 
  **Snapshot-AnsichtView** 
@@ -83,7 +79,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 ** Summary **
 
 Mandatory: 2 elements
- Prohibited: 3 elements
+ Prohibited: 4 elements
 
 **Slices**
 
@@ -108,7 +104,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_ICDSC",
   "title" : "MII PR ICU Score ICDSC",
   "status" : "draft",
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -212,12 +208,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.interpretation",
       "path" : "Observation.interpretation",
-      "short" : "Delirium status",
-      "definition" : "Optional interpretation of the screening result. A total score of 4 or higher indicates a positive delirium screen.",
-      "binding" : {
-        "strength" : "extensible",
-        "valueSet" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/delirium-interpretation"
-      }
+      "max" : "0"
     },
     {
       "id" : "Observation.component",

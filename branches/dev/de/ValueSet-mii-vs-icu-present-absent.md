@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/present-absent | *Version*:2027.0.0 |
-| Active Stand: 2026-11-26 | *Maschinenlesbarer Name*:MII_VS_ICU_Present_Absent |
+| Active Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_VS_ICU_Present_Absent |
 
  
 Present or absent findings 
@@ -43,7 +43,7 @@ Present or absent findings
   "title" : "MII VS ICU Present Absent",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-11-26T11:03:30+00:00",
+  "date" : "2026-12-09T10:34:33+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
