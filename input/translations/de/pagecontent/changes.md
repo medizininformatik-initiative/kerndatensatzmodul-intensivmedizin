@@ -4,6 +4,7 @@ Alle Änderungen sind hier gelistet.
 
 Ballot-Release — erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates.
 
+- Neues experimentelles Entwurfsprofil für das tägliche Kalorienzufuhrziel aus NRA-21 mit DGAI calorie-goal-in-24-h und kcal/(24.h). Es trennt die angestrebte Zufuhr von geschätztem Bedarf, Energieverbrauch und tatsächlicher Zufuhr. Zielwert oder dataAbsentReason sind verpflichtend. Ein Beispiel, zweisprachige Dokumentation und Regressionstests werden ergänzt. ([NRA-21](https://imi-uka.atlassian.net/browse/NRA-21); PR link pending).
 - `feat` Abstrakte generische Ernährungszufuhr mit extensible Identitätscode-Bindung; Kohlenhydrate, Fett, Eiweiß und Kalorienzufuhr 24h erben davon. Zeiträume benötigen Anfang und Ende; auch Kalorienzufuhr unterstützt dataAbsentReason.
 - `feat` Draft *Bilanz Einfuhr Eiweiß*: aufsummierte Zufuhr in Gramm mit SNOMED CT 874875003, Bezugszeitraum und Unterstützung fehlender Werte.
 - `feat` Draft *Bilanz Einfuhr Fett*: aufsummierte Zufuhr in Gramm mit SNOMED CT 870372004, Bezugszeitraum und Unterstützung fehlender Werte.
