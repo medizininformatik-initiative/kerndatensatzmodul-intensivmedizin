@@ -870,7 +870,7 @@ resources:
     exampleBoolean: true
   Observation/mii-exa-icu-vent-dynamische-kompliance:
     name: "Vent Dynamische Compliance"
-    description: "Beispiel: MII PR ICU Dynamische Compliance"
+    description: "Beispiel: MII PR ICU Dynamische Compliance (Legacy)"
     exampleBoolean: true
   Observation/mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss:
     name: "Vent Eingestellter Inspiratorischer Gasfluss"
@@ -959,6 +959,14 @@ resources:
   Observation/mii-exa-icu-vent-spontanes-plus-mechanisches-atemzugvolumen:
     name: "Vent Spontanes Plus Mechanisches Atemzugvolumen"
     description: "Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen"
+    exampleBoolean: true
+  Observation/mii-exa-icu-vent-dynamische-lungencompliance:
+    name: "Vent Dynamische Lungencompliance"
+    description: "Beispiel: MII PR ICU Dynamische Lungencompliance"
+    exampleBoolean: true
+  Observation/mii-exa-icu-vent-totale-dynamische-compliance:
+    name: "Vent Totale Dynamische Compliance"
+    description: "Beispiel: MII PR ICU Totale Dynamische Compliance"
     exampleBoolean: true
   Observation/mii-exa-icu-vent-unterstuetzungsdruck-beatmung:
     name: "Vent Unterstuetzungsdruck Beatmung"

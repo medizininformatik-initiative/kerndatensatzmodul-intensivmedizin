@@ -1,0 +1,6 @@
+# en -> de
+# TODO:REVIEW bilingual clinical terminology
+
+#: StructureDefinition.description
+msgid "Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis."
+msgstr "Dynamische Compliance der Lunge, abgegrenzt von der totalen dynamischen Compliance des respiratorischen Systems. Die beabsichtigte Messgröße bezieht Lungenvolumenänderungen auf Änderungen der Druckdifferenz über die Lunge (transpulmonaler Druck). LOINC 60827-3 kennzeichnet dynamische Lungencompliance, schreibt aber keinen Berechnungsalgorithmus vor. Eine Geräteanzeige „Lungencompliance“ allein rechtfertigt keine Zuordnung; ursprüngliche Messgröße und Druckbasis müssen bestätigt werden."
