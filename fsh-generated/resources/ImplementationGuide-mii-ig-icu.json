@@ -845,8 +845,16 @@
         "reference": {
           "reference": "StructureDefinition/mii-pr-icu-vent-dynamische-kompliance"
         },
-        "name": "MII PR ICU Dynamische Compliance",
-        "description": "Dynamic compliance of the respiratory system (lung and chest wall): the change in volume per change in airway pressure, measured during ongoing breathing with gas flow.",
+        "name": "MII PR ICU Dynamische Compliance (Legacy)",
+        "description": "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance"
+        },
+        "name": "MII PR ICU Dynamische Lungencompliance",
+        "description": "Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis.",
         "exampleBoolean": false
       },
       {
@@ -1397,6 +1405,14 @@
         },
         "name": "MII PR ICU Substituatvolumen",
         "description": "Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance"
+        },
+        "name": "MII PR ICU Totale Dynamische Compliance",
+        "description": "Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed.",
         "exampleBoolean": false
       },
       {
@@ -2531,9 +2547,17 @@
         "reference": {
           "reference": "Observation/mii-exa-icu-vent-dynamische-kompliance"
         },
-        "description": "Beispiel: MII PR ICU Dynamische Compliance",
+        "description": "Beispiel: MII PR ICU Dynamische Compliance (Legacy)",
         "exampleBoolean": true,
         "name": "Vent Dynamische Compliance"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-vent-dynamische-lungencompliance"
+        },
+        "description": "Beispiel: MII PR ICU Dynamische Lungencompliance",
+        "exampleBoolean": true,
+        "name": "Vent Dynamische Lungencompliance"
       },
       {
         "reference": {
@@ -2726,6 +2750,14 @@
         "description": "Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen",
         "exampleBoolean": true,
         "name": "Vent Spontanes Plus Mechanisches Atemzugvolumen"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-vent-totale-dynamische-compliance"
+        },
+        "description": "Beispiel: MII PR ICU Totale Dynamische Compliance",
+        "exampleBoolean": true,
+        "name": "Vent Totale Dynamische Compliance"
       },
       {
         "reference": {
