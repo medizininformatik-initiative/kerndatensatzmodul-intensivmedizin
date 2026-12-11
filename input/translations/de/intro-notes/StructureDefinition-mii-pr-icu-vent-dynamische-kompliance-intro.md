@@ -1,11 +1,13 @@
 ## Fachliche Abgrenzung
 
+Die Nachfolgeprofile sind Entwürfe und werden in Release-Builds nicht mitveröffentlicht. Ihr Entwicklungsstand und ihre Profilseiten sind über die [Profilübersicht des DEV-IG](https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/branches/dev/de/profiles.html) erreichbar.
+
 Die Profile trennen zwei beabsichtigte Messgrößen:
 
 | Profil | Messgröße | Zulässige Messcodierung |
 |---|---|---|
-| [Totale dynamische Compliance](StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html) | Gesamtes respiratorisches System aus Lunge und Thoraxwand; Druckbasis über das respiratorische System | Nur SNOMED CT `250823005` |
-| [Dynamische Lungencompliance](StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html) | Lunge allein; Druckbasis über die Lunge (transpulmonaler Druck) | Nur LOINC `60827-3` |
+| Totale dynamische Compliance | Gesamtes respiratorisches System aus Lunge und Thoraxwand; Druckbasis über das respiratorische System | Nur SNOMED CT `250823005` |
+| Dynamische Lungencompliance | Lunge allein; Druckbasis über die Lunge (transpulmonaler Druck) | Nur LOINC `60827-3` |
 
 Die Codes kennzeichnen Konzepte; ihre Namen belegen nicht, welchen Druck ein Gerät zur Berechnung verwendet. Vor der Profilzuordnung müssen ursprüngliche Messgröße, Druckbasis und Berechnungsverfahren geprüft werden. Die Profile schreiben keinen bestimmten Berechnungsalgorithmus vor. Eine Geräteanzeige „Lungencompliance“ allein belegt keine isolierte pulmonale Messung. Ein bekanntes Verfahren soll in `method`, verfügbare zugrunde liegende Beobachtungen sollen in `derivedFrom` dokumentiert werden.
 

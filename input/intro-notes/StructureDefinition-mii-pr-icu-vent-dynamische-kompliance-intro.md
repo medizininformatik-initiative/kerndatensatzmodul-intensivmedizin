@@ -1,11 +1,13 @@
 ## Clinical distinction
 
+The replacement profiles are drafts and are omitted from release builds. Their development status and profile pages are available through the [development IG profile overview](https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/branches/dev/en/profiles.html).
+
 These profiles separate two intended measurands:
 
 | Profile | Measurand | Permitted measurement coding |
 |---|---|---|
-| [Total dynamic compliance](StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html) | Combined respiratory system (lung and chest wall); pressure basis is across the respiratory system | SNOMED CT `250823005` only |
-| [Dynamic lung compliance](StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html) | Lung alone; pressure basis is across the lung (transpulmonary pressure) | LOINC `60827-3` only |
+| Total dynamic compliance | Combined respiratory system (lung and chest wall); pressure basis is across the respiratory system | SNOMED CT `250823005` only |
+| Dynamic lung compliance | Lung alone; pressure basis is across the lung (transpulmonary pressure) | LOINC `60827-3` only |
 
 The codes identify concepts; their names do not prove which pressure a device used. Confirm the source measurement, pressure basis and calculation method before choosing a profile. No particular calculation algorithm is imposed by these profiles. An ordinary ventilator compliance label alone does not establish that isolated pulmonary compliance was measured. Record the known method in `method` and source observations in `derivedFrom` when available.
 
