@@ -838,7 +838,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-druckdifferenz-beatmung"
         },
         "name": "MII PR ICU Druckdifferenz Beatmung",
-        "description": "Inspiratory airway pressure of a ventilator breath relative to PEEP or baseline airway pressure (delta Pinsp). It is not the driving pressure (plateau pressure minus PEEP).",
+        "description": "Difference between the upper and lower airway pressure during a ventilator breath, for example between peak or plateau pressure and PEEP.",
         "exampleBoolean": false
       },
       {
