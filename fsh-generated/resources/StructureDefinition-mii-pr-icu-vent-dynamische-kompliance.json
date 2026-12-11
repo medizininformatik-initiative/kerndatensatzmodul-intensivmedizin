@@ -4,8 +4,8 @@
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance",
   "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Dynamische_Kompliance",
-  "title": "MII PR ICU Dynamische Compliance",
-  "status": "active",
+  "title": "MII PR ICU Dynamische Compliance (Legacy)",
+  "status": "retired",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "description": "Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow.",
+  "description": "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

@@ -1,5 +1,5 @@
 # en -> de
 
 #: StructureDefinition.description
-msgid "Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow."
-msgstr "Dynamische Compliance: die Änderung des Lungenvolumens je Änderung des Atemwegsdrucks, gemessen während laufender Atmung mit Gasfluss."
+msgid "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone."
+msgstr "Veraltetes Bestandsprofil, das totale dynamische Compliance, dynamische Lungencompliance und einen IEEE-Code mit unklarer Druckdefinition kombiniert. Die bisherigen Instanz-Constraints bleiben zur Abbildung historischer Daten unverändert. Neue Beobachtungen sollen nach Prüfung der ursprünglichen Messgröße das eigene Profil für totale dynamische Compliance oder dynamische Lungencompliance verwenden. Eine automatische Migration allein anhand der bisherigen gemischten Codierung ist nicht möglich."
