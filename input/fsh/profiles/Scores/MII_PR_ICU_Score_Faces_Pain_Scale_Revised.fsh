@@ -2,8 +2,7 @@ Profile: MII_PR_ICU_Score_Faces_Pain_Scale_Revised
 Parent: MII_PR_ICU_Score
 Id: mii-pr-icu-score-faces-pain-scale-revised
 Title: "MII PR ICU Score Faces Pain Scale Revised"
-Description: "Erfassung der globalen Schmerzintensitaet mittels Faces Pain Scale Revised (FPS-R).
-Der Score wird als quantitativer Wert dokumentiert. Im interdisziplinaeren Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden."
+Description: "Assessment of overall pain intensity using the Faces Pain Scale Revised (FPS-R). The score is recorded as a quantitative value. By interdisciplinary consensus, intermediate values are permitted in addition to the published scale of 0|2|4|6|8|10 because they are used in clinical practice."
 
 * insert PR_CS_VS_Version
 * insert Publisher
