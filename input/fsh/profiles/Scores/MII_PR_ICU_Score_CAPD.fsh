@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_Score_CAPD
 Parent: MII_PR_ICU_Score
 Id: mii-pr-icu-score-capd
 Title: "MII PR ICU Score CAPD"
-Description: "Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbale und entwicklungsverzögerte Kinder. Voraussetzung RASS >= -3"
+Description: "Cornell Assessment of Pediatric Delirium (CAPD): a delirium screening instrument for the pediatric intensive care unit. Validated for ages 0 to 21 years, including preverbal children and children with developmental delay. Requires RASS >= -3."
 * insert PR_CS_VS_Version
 * insert Publisher
 * component 0..0

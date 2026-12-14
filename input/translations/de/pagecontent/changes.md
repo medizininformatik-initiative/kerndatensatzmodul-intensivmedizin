@@ -2,6 +2,8 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0-ballot
 
+- `docs` Acht vorhandene Score-Beschreibungen auf Englisch vereinheitlicht und 31 deutsche Beschreibungsübersetzungen ergänzt; fachlicher Umfang und Instanzregeln bleiben unverändert. Zweisprachiges Review steht aus ([#201](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/201)).
+
 Ballot-Release — erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates.
 
 - `feat` Abstrakte generische Ernährungszufuhr mit extensible Identitätscode-Bindung; Kohlenhydrate, Fett, Eiweiß und Kalorienzufuhr 24h erben davon. Zeiträume benötigen Anfang und Ende; auch Kalorienzufuhr unterstützt dataAbsentReason.

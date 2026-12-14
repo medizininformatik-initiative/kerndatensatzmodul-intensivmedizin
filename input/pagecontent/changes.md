@@ -4,6 +4,8 @@ All changes are listed here.
 
 ## Changes in 2027.0.0-ballot
 
+- `docs` Standardise eight existing score descriptions to English and add 31 German description supplements, preserving clinical scope and instance constraints. Bilingual review is pending ([#201](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/201)).
+
 Ballot release — first formal publication of this module through the HL7 IG Publisher, based on the MII KDS module template.
 
 - `feat` Abstract generic nutritional intake base with extensible identity-code binding; carbohydrate, fat, protein and 24-hour calorie intake derive from it. Periods require start and end; calorie intake also supports dataAbsentReason.
