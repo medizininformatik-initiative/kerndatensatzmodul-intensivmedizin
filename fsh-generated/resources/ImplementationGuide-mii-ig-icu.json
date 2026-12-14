@@ -1269,7 +1269,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-capd"
         },
         "name": "MII PR ICU Score CAPD",
-        "description": "Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbale und entwicklungsverzögerte Kinder. Voraussetzung RASS >= -3",
+        "description": "Cornell Assessment of Pediatric Delirium (CAPD): a delirium screening instrument for the pediatric intensive care unit. Validated for ages 0 to 21 years, including preverbal children and children with developmental delay. Requires RASS >= -3.",
         "exampleBoolean": false
       },
       {
@@ -1277,7 +1277,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-comfort-b"
         },
         "name": "MII PR ICU Score COMFORT-B",
-        "description": "Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B).",
+        "description": "Assessment of sedation depth, pain and distress in nonverbal children using the COMFORT-Behavior scale (COMFORT-B).",
         "exampleBoolean": false
       },
       {
@@ -1285,7 +1285,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised"
         },
         "name": "MII PR ICU Score Faces Pain Scale Revised",
-        "description": "Erfassung der globalen Schmerzintensitaet mittels Faces Pain Scale Revised (FPS-R).\nDer Score wird als quantitativer Wert dokumentiert. Im interdisziplinaeren Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden.",
+        "description": "Assessment of overall pain intensity using the Faces Pain Scale Revised (FPS-R). The score is recorded as a quantitative value. By interdisciplinary consensus, intermediate values are permitted in addition to the published scale of 0|2|4|6|8|10 because they are used in clinical practice.",
         "exampleBoolean": false
       },
       {
@@ -1308,7 +1308,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-kuss"
         },
         "name": "MII PR ICU Score KUSS",
-        "description": "Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert.",
+        "description": "Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children.",
         "exampleBoolean": false
       },
       {
@@ -1316,7 +1316,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-numerische-ratingskala"
         },
         "name": "MII PR ICU Score Numerische Ratingskala",
-        "description": "Erfassung der globalen Schmerzintensitaet mittels Numerischer Ratingskala (NRS) von 0 bis 10.\n0 = kein Schmerz, 10 = staerkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert.",
+        "description": "Assessment of overall pain intensity using the Numeric Rating Scale (NRS) from 0 to 10. 0 means no pain; 10 means the worst imaginable pain. The score is recorded as an integer.",
         "exampleBoolean": false
       },
       {
@@ -1332,7 +1332,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-sos"
         },
         "name": "MII PR ICU Score SOS",
-        "description": "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
+        "description": "Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented.",
         "exampleBoolean": false
       },
       {
@@ -1340,7 +1340,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-sos-pd"
         },
         "name": "MII PR ICU Score SOS-PD",
-        "description": "Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores.",
+        "description": "Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behaviour is not represented in this profile, only the total score.",
         "exampleBoolean": false
       },
       {
@@ -1348,7 +1348,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-visuelle-analogskala"
         },
         "name": "MII PR ICU Score Visuelle Analogskala",
-        "description": "Erfassung der globalen Schmerzintensitaet mittels Visueller Analogskala (VAS).\nDer Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.",
+        "description": "Assessment of overall pain intensity using the Visual Analogue Scale (VAS). The measurement is recorded in millimetres (mm) on a 100 mm scale.",
         "exampleBoolean": false
       },
       {
