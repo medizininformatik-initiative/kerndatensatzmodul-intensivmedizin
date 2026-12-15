@@ -2,6 +2,9 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0-ballot
 
+- `feat` Zwölf in Jira für AP3 freigegebene ICU-Profile als aktiv veröffentlichen: BPS, CAPD, COMFORT-B, KUSS, SOS, FPS-R, NRS, VAS, Geburtsgewicht, Körperlänge bei Geburt, Energieverbrauch durch indirekte Kalorimetrie und VCO2. Benötigte Score-/Monitoring-Basen und DGAI-Terminologie bleiben im Release erhalten; Instanzregeln und bestehende Unterstützungspflichten bleiben unverändert. Andere Entwürfe bleiben Draft; siehe [Freigabezuordnung und Ausnahmen](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/blob/change/activate-ap3-approved-profiles/docs/reports/ap3-profile-activation-2026-12-15.md) ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
+- `fix` Doppelte Löschversuche bei überlappenden Draft-Intro-Seiten verhindern, vorhandenes BMI-Beispiel für das Release-Stripping deklarieren, veröffentlichtes VCO2-Beispiel ergänzen und Patientenbezüge der NRS-/VAS-/FPS-R-Beispiele auf den gemeinsamen Beispielpatienten vereinheitlichen ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
+
 Ballot-Release — erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates.
 
 - `docs` Vorgeschlagenen Ausschluss von Driving Pressure aus dem Profil Druckdifferenz Beatmung zurückgenommen; die bisherige Definition bleibt bis zur gesonderten fachlichen Klärung in [#215](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/215) erhalten. ([#206](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/206))
