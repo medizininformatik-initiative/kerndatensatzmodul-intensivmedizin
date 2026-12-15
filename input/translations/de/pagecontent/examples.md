@@ -1,7 +1,6 @@
 <!-- markdownlint-disable MD041 -->
-Diese Seite führt die Beispielinstanzen des Moduls **Intensive Care** auf. Die
-Vorlage enthält das synthetische Beispiel
-[Max Mustermann-Testpatient](Patient-ExamplePatientInstance.html).
+Diese Seite führt die Beispielinstanzen des Moduls **Intensive Care** auf. Das Modul verwendet den synthetischen
+[Beispielpatienten](Patient-mii-exa-icu-patient.html).
 
 {:.bg-warning}
 **Nur synthetische Daten** — niemals echte oder realistisch wirkende

@@ -300,9 +300,9 @@ Die FHIR-Profile in diesem Projekt folgen folgendem Ansatz:
 
 Es gibt jeweils mindestens ein **generisches Profil** für die im Datenmodell definierten "Struktur-Elemente" des KDS-Moduls. Diese Profile enthalten ValueSets und beschreiben die vorgegebene **Struktur für Gruppen von Items einer bestimmte intensivmedizinischen Kategorie**. Die generischen Profile sind die ersten in einer jeden Gruppe der Baumstruktur dieses Guides, also:
 
-- Parameter von extrakorporalen Verfahren:   - [Extrakorporale Verfahren (Procedure)](StructureDefinition-mii-pr-icu-extrakorporales-verfahren.html)   - [Eingestellte und gemessene Parameter (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.html)   - [Parameter von extrakorporalen Verfahren (Observation)](RETIRED)
+- Parameter von extrakorporalen Verfahren:   - [Extrakorporale Verfahren (Procedure)](StructureDefinition-mii-pr-icu-extrakorporales-verfahren.html)   - [Eingestellte und gemessene Parameter (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.html)   - [Parameter von extrakorporalen Verfahren (Observation)](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.html)
 
-- Beatmungswerte:   - [Beatmung (Procedure)](StructureDefinition-mii-pr-icu-beatmung.html)   - [Eingestellte und gemessene Parameter (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.html)   - [Parameter von Beatmung (Observation)](RETIRED)
+- Beatmungswerte:   - [Beatmung (Procedure)](StructureDefinition-mii-pr-icu-beatmung.html)   - [Eingestellte und gemessene Parameter (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html)   - [Parameter von Beatmung (Observation)](StructureDefinition-mii-pr-icu-parameter-von-beatmung.html)
 
 - Monitoring und Vitaldaten   - [Monitoring und Vitaldaten (Observation)](profiles.html)   - [Sonstige pulsatile Drücke Generisch (Observation)](profiles.html)   - [Körpertemperatur Generisch (Observation)](profiles.html)
 
