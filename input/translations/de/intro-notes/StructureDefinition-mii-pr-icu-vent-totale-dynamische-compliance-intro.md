@@ -1,4 +1,4 @@
-## Fachliche Abgrenzung
+### Fachliche Abgrenzung
 
 Die Profile trennen zwei beabsichtigte Messgrößen:
 
@@ -11,7 +11,7 @@ Die Codes kennzeichnen Konzepte; ihre Namen belegen nicht, welchen Druck ein Ger
 
 Beide neuen Profile beschreiben dynamische Messungen, keine statische Compliance. Sie erlauben genau einen Quantity-Wert in `mL/cm[H2O]` oder `dataAbsentReason`, niemals beides. Zusätzliche Messcodierungen einschließlich IEEE `151692` und `152600` sind ausgeschlossen. Insbesondere wird IEEE `151692` nicht als exakt gleichbedeutend behandelt: Die Ref-ID verweist auf dynamische Lungencompliance, die Definition auf transthorakalen Druck und die gebräuchliche Bezeichnung auf Thoraxcompliance. Die von LOINC aufgeführten IEEE-Beziehungen lösen diesen Widerspruch allein nicht auf.
 
-## Bestandsdaten und Migration
+### Bestandsdaten und Migration
 
 Das [bisherige gemischt kodierte Profil](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html) ist als veraltet (`retired`) gekennzeichnet. Canonical und bisherige Instanz-Constraints bleiben unverändert, damit bestehende Referenzen erhalten bleiben. Das bisherige Beispiel illustriert Bestandsdaten, keine empfohlene neue Zuordnung.
 

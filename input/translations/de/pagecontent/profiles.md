@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 
-### Interaktive Profilübersicht
+## Interaktive Profilübersicht
 
 <p style="border-left:4px solid #dcc39a;background:#fffdf9;padding:8px 12px;border-radius:4px">ℹ️ Die Basisprofile der Familie <em>Monitoring und Vitaldaten</em> werden im gematik-Package <code>de.gematik.isik 6.0.0</code> gepflegt — die vollständige, versionsgenaue Liste steht unten in der bernsteinfarbenen Sektion <a href="#isik-hosted-profiles">ISiK-gehostete Profile</a>.</p>
 

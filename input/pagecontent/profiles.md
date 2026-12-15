@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 
-### Interactive profile map
+## Interactive profile map
 
 <p style="border-left:4px solid #dcc39a;background:#fffdf9;padding:8px 12px;border-radius:4px">ℹ️ The <em>Monitoring and Vital Signs</em> base profiles of this module are maintained in the gematik package <code>de.gematik.isik 6.0.0</code> — see the amber section <a href="#isik-hosted-profiles">ISiK-hosted profiles</a> below for the complete, version-pinned list.</p>
 
