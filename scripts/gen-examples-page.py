@@ -24,6 +24,7 @@ FAM = [("Parameter von extrakorporalen Verfahren", "Extracorporeal procedures",
        ("Monitoring und Vitaldaten", "Monitoring and vital signs",
         lambda p: 'muv-' in p or p.startswith('sd-mii-icu-')),
        ("Untersuchungen", "Examinations", lambda p: 'untersuchung' in p),
+       ("Klinische Beurteilungen", "Clinical assessments", lambda p: "kontraindikation" in p or "klinische-beurteilung" in p),
        ("Scores", "Scores", lambda p: 'score' in p),
        ("Geräteinformationen", "Device information", lambda p: p.endswith('-device'))]
 
@@ -69,8 +70,12 @@ def block(lang, rows):
         out += [hdr, sep]
         for r in sorted(sel, key=lambda x: x['name']):
             pid, ptitle, own = r['prof']
-            plink = (f'[{ptitle}](StructureDefinition-{pid}.html)' if own
-                     else f'{ptitle} (ISiK)')
+            if own:
+                plink = f'[{ptitle}](StructureDefinition-{pid}.html)'
+            elif os.path.exists(f'input/pagecontent/extern-{pid}.md'):
+                plink = f'[{ptitle}](extern-{pid}.html) (ISiK)'
+            else:
+                plink = f'{ptitle} (ISiK)'
             out.append(f"| [{r['name']}]({r['rt']}-{r['id']}.html) | {plink} |")
     rest = [r for r in rows if r['id'] not in used]
     if rest:

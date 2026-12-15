@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-mittlerem-expiratorischem-gasfluss",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Atemwegsdruck_Bei_Mittlerem_Expiratorischem_Gasfluss",
   "title": "MII PR ICU Atemwegsdruck Bei Mittlerem Expiratorischem Gasfluss",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Airway pressure on the ventilator measured at mean expiratory gas flow.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -35,8 +36,7 @@
           "coding": [
             {
               "code": "40617009",
-              "system": "http://snomed.info/sct",
-              "display": "Artificial ventilation (regime/therapy)"
+              "system": "http://snomed.info/sct"
             }
           ]
         }
@@ -55,7 +55,7 @@
         "max": "1",
         "patternCoding": {
           "code": "20056-8",
-          "display": "Pressure.airway^at mean expiratory flow on ventilator"
+          "system": "http://loinc.org"
         }
       },
       {

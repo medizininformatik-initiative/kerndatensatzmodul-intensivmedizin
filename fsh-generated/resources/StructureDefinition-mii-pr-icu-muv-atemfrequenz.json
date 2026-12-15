@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-muv-atemfrequenz",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-atemfrequenz",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_MUV_Atemfrequenz",
   "title": "MII PR ICU MUV Atemfrequenz",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Respiratory rate of the patient: the number of breaths per minute.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -51,6 +52,23 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.category.coding.version",
+        "path": "Observation.category.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding.display",
+        "path": "Observation.category.coding.display",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category:VSCat",
+        "path": "Observation.category",
+        "sliceName": "VSCat",
+        "mustSupport": true
+      },
+      {
         "id": "Observation.code",
         "path": "Observation.code",
         "mustSupport": true
@@ -59,6 +77,17 @@
         "id": "Observation.code.coding",
         "path": "Observation.code.coding",
         "min": 2,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.code.coding.version",
+        "path": "Observation.code.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.code.coding.display",
+        "path": "Observation.code.coding.display",
         "mustSupport": true
       },
       {
@@ -73,8 +102,19 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.code.coding:loinc.version",
+        "path": "Observation.code.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
         "id": "Observation.code.coding:loinc.code",
         "path": "Observation.code.coding.code",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.code.coding:loinc.display",
+        "path": "Observation.code.coding.display",
         "mustSupport": true
       },
       {
@@ -86,7 +126,19 @@
         "patternCoding": {
           "system": "http://snomed.info/sct",
           "code": "86290005"
-        }
+        },
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.code.coding:snomed.version",
+        "path": "Observation.code.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.code.coding:snomed.display",
+        "path": "Observation.code.coding.display",
+        "mustSupport": true
       },
       {
         "id": "Observation.subject",
@@ -106,14 +158,12 @@
       {
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
-        "min": 1,
         "mustSupport": true
       },
       {
         "id": "Observation.value[x]:valueQuantity",
         "path": "Observation.value[x]",
         "sliceName": "valueQuantity",
-        "min": 1,
         "type": [
           {
             "code": "Quantity"
@@ -123,7 +173,8 @@
           "system": "http://unitsofmeasure.org",
           "code": "/min",
           "unit": "breaths per minute"
-        }
+        },
+        "mustSupport": true
       },
       {
         "id": "Observation.value[x]:valueQuantity.value",
@@ -152,6 +203,17 @@
       {
         "id": "Observation.dataAbsentReason",
         "path": "Observation.dataAbsentReason",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.dataAbsentReason.coding.version",
+        "path": "Observation.dataAbsentReason.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.dataAbsentReason.coding.display",
+        "path": "Observation.dataAbsentReason.coding.display",
         "mustSupport": true
       }
     ]

@@ -6,7 +6,7 @@
   "title": "MII VS ICU Code Monitoring und Vitaldaten ISO11073",
   "description": "Dieses ValueSet enthält Codes für Vitaldaten sowie Daten aus dem Patientenmonitoring.",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-monitoring-und-vitaldaten-iso11073",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -212,6 +212,34 @@
           {
             "code": "150356",
             "display": "MDC_TEMP_AWAY"
+          },
+          {
+            "code": "68058",
+            "display": "MDC_ATTR_PT_BIRTH_LENGTH"
+          },
+          {
+            "code": "68060",
+            "display": "MDC_ATTR_PT_HEIGHT"
+          },
+          {
+            "code": "188740",
+            "display": "MDC_LEN_BODY_ACTUAL"
+          },
+          {
+            "code": "68059",
+            "display": "MDC_ATTR_PT_BIRTH_WEIGHT"
+          },
+          {
+            "code": "68063",
+            "display": "MDC_ATTR_PT_WEIGHT"
+          },
+          {
+            "code": "152812",
+            "display": "MDC_RESP_EXPENDED_ENERGY"
+          },
+          {
+            "code": "151776",
+            "display": "MDC_FLOW_CO2_PROD_RESP"
           }
         ]
       }

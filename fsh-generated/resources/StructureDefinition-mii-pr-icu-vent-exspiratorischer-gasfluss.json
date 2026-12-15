@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-vent-exspiratorischer-gasfluss",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-exspiratorischer-gasfluss",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Exspiratorischer_Gasfluss",
   "title": "MII PR ICU Exspiratorischer Gasfluss",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Expiratory gas flow in the airway measured by the ventilator.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -35,8 +36,7 @@
           "coding": [
             {
               "code": "40617009",
-              "system": "http://snomed.info/sct",
-              "display": "Artificial ventilation (regime/therapy)"
+              "system": "http://snomed.info/sct"
             }
           ]
         }
@@ -60,7 +60,7 @@
         "max": "1",
         "patternCoding": {
           "code": "60792-9",
-          "display": "Expiratory gas flow Respiratory system airway --on ventilator"
+          "system": "http://loinc.org"
         }
       },
       {
@@ -71,7 +71,7 @@
         "max": "1",
         "patternCoding": {
           "code": "151944",
-          "display": "Expiratory gas flow during mechanical ventilation. "
+          "system": "urn:iso:std:iso:11073:10101"
         }
       },
       {
