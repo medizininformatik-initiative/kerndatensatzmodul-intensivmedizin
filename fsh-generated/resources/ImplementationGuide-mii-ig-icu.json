@@ -638,7 +638,7 @@
           "reference": "CodeSystem/mii-cs-icu-dgai"
         },
         "name": "MII CS ICU DGAI",
-        "description": "Placeholder codes for intensive care concepts without an established international code (drafts only).",
+        "description": "Module-specific codes for intensive care concepts without an established international code. Individual profiles using these codes have their own publication status.",
         "exampleBoolean": false
       },
       {
@@ -1340,7 +1340,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-sos"
         },
         "name": "MII PR ICU Score SOS",
-        "description": "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
+        "description": "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, die Delirbeurteilung ist ein eigenständiger Anwendungsfall des SOS-PD-Instruments. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
         "exampleBoolean": false
       },
       {
@@ -1723,13 +1723,6 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-icu-muv-bmi"
-        },
-        "exampleBoolean": false,
-        "name": "mii-exa-icu-muv-bmi"
-      },
-      {
-        "reference": {
           "reference": "Parameters/mii-param-icu-manifest"
         },
         "exampleBoolean": false,
@@ -1838,6 +1831,14 @@
         "description": "Beispiel: MII PR ICU MUV Atemfrequenz",
         "exampleBoolean": true,
         "name": "Muv Atemfrequenz"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-bmi"
+        },
+        "description": "Beispiel: MII PR ICU MUV Body Mass Index",
+        "exampleBoolean": true,
+        "name": "Muv Bmi"
       },
       {
         "reference": {
@@ -2102,6 +2103,14 @@
         "description": "Beispiel: SD MII ICU Koerpertemperatur vaginal",
         "exampleBoolean": true,
         "name": "Muv Koerpertemperatur Vaginal"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-kohlendioxid-produktion"
+        },
+        "description": "Beispiel: MII PR ICU MUV Kohlendioxid Produktion",
+        "exampleBoolean": true,
+        "name": "Muv Kohlendioxid Produktion"
       },
       {
         "reference": {
