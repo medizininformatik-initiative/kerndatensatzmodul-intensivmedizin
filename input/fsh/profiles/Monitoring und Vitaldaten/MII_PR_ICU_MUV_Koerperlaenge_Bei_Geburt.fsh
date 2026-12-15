@@ -6,7 +6,7 @@ Description: "Body length measured at birth, expressed in centimetres. The effec
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt"
-* ^status = #draft
+* ^status = #active
 * obeys mii-icu-val-xor-dar
 
 * code.coding 2.. MS

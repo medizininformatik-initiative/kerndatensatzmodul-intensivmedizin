@@ -592,6 +592,21 @@
           "source": "invalid/icu-gcs-no-value-or-reason.json",
           "description": "Missing total requires dataAbsentReason",
           "valid": false
+        },
+        {
+          "source": "valid/icu-gcs-additional-component-value-text.json",
+          "description": "Conditional coding completeness preserves CodeableConcept and numeric choice alternatives",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-gcs-additional-component-value-coding.json",
+          "description": "Conditional coding completeness preserves CodeableConcept and numeric choice alternatives",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-gcs-additional-component-value-missing-version.json",
+          "description": "Conditional coding completeness preserves CodeableConcept and numeric choice alternatives",
+          "valid": false
         }
       ]
     },
@@ -667,6 +682,21 @@
           "source": "invalid/icu-sofa-component-quantity.json",
           "description": "SOFA totals and organ subscores must use integer values",
           "valid": false
+        },
+        {
+          "source": "invalid/icu-sofa-component-interpretation-missing-system.json",
+          "description": "Component interpretation inherits coding completeness: system",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-sofa-component-interpretation-missing-code.json",
+          "description": "Component interpretation inherits coding completeness: code",
+          "valid": false
+        },
+        {
+          "source": "valid/icu-sofa-component-complete-interpretation.json",
+          "description": "Complete component interpretation is allowed",
+          "valid": true
         }
       ]
     },
@@ -757,6 +787,31 @@
           "source": "invalid/icu-score-numerische-ratingskala-with-component.json",
           "valid": false,
           "description": "mii-pr-icu-score-numerische-ratingskala: total result only; components prohibited"
+        },
+        {
+          "source": "valid/icu-nrs-optional-concepts-text-only.json",
+          "description": "Optional interpretation and method may remain text-only",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-nrs-complete-interpretation.json",
+          "description": "Complete supplied interpretation coding is valid",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-nrs-interpretation-missing-system.json",
+          "description": "Supplied interpretation coding must contain system",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-nrs-interpretation-missing-code.json",
+          "description": "Supplied interpretation coding must contain code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-nrs-additional-coding-missing-code.json",
+          "description": "Completeness also applies to codings outside named slices",
+          "valid": false
         }
       ]
     },

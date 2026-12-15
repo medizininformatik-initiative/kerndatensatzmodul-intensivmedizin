@@ -1723,13 +1723,6 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-icu-muv-bmi"
-        },
-        "exampleBoolean": false,
-        "name": "mii-exa-icu-muv-bmi"
-      },
-      {
-        "reference": {
           "reference": "Parameters/mii-param-icu-manifest"
         },
         "exampleBoolean": false,
@@ -1838,6 +1831,14 @@
         "description": "Beispiel: MII PR ICU MUV Atemfrequenz",
         "exampleBoolean": true,
         "name": "Muv Atemfrequenz"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-bmi"
+        },
+        "description": "Beispiel: MII PR ICU MUV Body Mass Index",
+        "exampleBoolean": true,
+        "name": "Muv Bmi"
       },
       {
         "reference": {
@@ -2102,6 +2103,14 @@
         "description": "Beispiel: SD MII ICU Koerpertemperatur vaginal",
         "exampleBoolean": true,
         "name": "Muv Koerpertemperatur Vaginal"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-kohlendioxid-produktion"
+        },
+        "description": "Beispiel: MII PR ICU MUV Kohlendioxid Produktion",
+        "exampleBoolean": true,
+        "name": "Muv Kohlendioxid Produktion"
       },
       {
         "reference": {
