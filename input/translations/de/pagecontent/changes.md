@@ -1,5 +1,9 @@
 Alle Änderungen sind hier gelistet.
 
+## Änderungen in 2027.0.0
+
+- `fix` Beide FiO2-Beispiele auf 30 % mit profilkonformen Messcodierungen korrigiert; Pupillenlichtreaktions- und Stuhlgang-Beispiele an ISiK 6 angeglichen. Publikationsantrag auf Version 2027.0.0 abgestimmt, Dokumentationslinks repariert und historische ValueSet-URL-Ausnahmen ohne Änderung der Canonicals deklariert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 ## Änderungen in 2027.0.0-ballot
 
 - **`BREAKING`** Vollständige Codierungen in der Score-Familie (NRA-485 / NRA-1241): Jede vorhandene klinische Codierung benötigt system, code und version, auch bei interpretation, Fehlgründen und Komponenten. Beide Kategorie-Slices weisen system und code ausdrücklich als Pflichtfelder aus. Optionale Konzepte bleiben optional; reine Textangaben bleiben zulässig, sofern andere Regeln sie erlauben. Bedingte Invarianten erhalten numerische value[x]-Alternativen. Displays bleiben optional; Displaytexte und Terminologieversionen werden nicht festgeschrieben. Bisher zulässige unvollständige Codierungen können nun bei der Validierung scheitern ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).

@@ -2,6 +2,10 @@
 <!-- Migrated from the Simplifier guide (harvested 2026-08-27, spec 5.1d): https://simplifier.net/guide/MIIIGIntensivecare-EN/MIIIGModulICU/Release-Notes.page.md -->
 All changes are listed here.
 
+## Changes in 2027.0.0
+
+- `fix` Correct both FiO2 examples to 30 % with profile-conformant measurement codings; align pupillary light-reaction and stool-output examples with ISiK 6. Align the publication request with version 2027.0.0, repair documentation links and declare historical ValueSet URL exceptions without changing canonicals. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 ## Changes in 2027.0.0-ballot
 
 - **`BREAKING`** Score-family coding completeness (NRA-485 / NRA-1241): each supplied clinical Coding requires system, code and version, including interpretation, absence reasons and component fields. Both category slices declare system and code explicitly. Optional concepts remain optional and text-only concepts remain allowed where other rules permit them. Conditional invariants preserve numeric value[x] alternatives; displays remain optional without fixed text or editions. Partial codings previously accepted by a score profile may now fail validation ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
