@@ -33,6 +33,10 @@
 #            normally. This workflow PROPAGATES to modules (the first-run
 #            bootstrap keeps it).
 #
+# ICU compatibility exception: the .NET caller temporarily uses a local bridge
+# of the same pinned upstream workflow to replace its yq/latest installer.
+# Validation behavior is unchanged; remove the bridge after the shared fix.
+#
 # Fixed versions: the reusable workflows are pinned to a FIXED commit SHA
 #            of mii-kds-module-template. They moved there from
 #            kerndatensatz-meta (meta #251); meta master is frozen only so that
@@ -150,7 +154,7 @@ jobs:
     # ON by default, and only on created modules — the placeholder
     # template repo cannot produce clean SUSHI output for validation.
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.dotnet-validation-guard.outputs.has_creds == 'true' }}
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_dotnet_validation.yml@793a50274dfa00c24ac386a84a63f3fa527a4e2a # mii-kds-module-template dev @ 2026-11-05 (#52)
+    uses: ./.github/workflows/ci-dotnet-validation.yml # fixed, verified yq compatibility bridge
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.

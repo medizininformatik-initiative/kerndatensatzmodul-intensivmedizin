@@ -1,0 +1,107 @@
+# Local compatibility bridge for mii-kds-module-template ci_dotnet_validation.yml
+# at 793a50274dfa00c24ac386a84a63f3fa527a4e2a. Inputs, snapshots, SUSHI,
+# Simplifier QC, expected-failure policy and generated-resource commit stay intact.
+# Only the Firely action's yq installer is replaced by a fixed, verified release.
+# The upstream action remains pinned and is checked before the narrow patch.
+name: CI DOTNET FHIR Validation
+
+on:
+  workflow_call:
+    inputs:
+      ref:
+        required: true
+        type: string
+      SUSHI_VERSION:
+        required: true
+        type: string
+      SNAPSHOT_DEPENDENCIES:
+        description: 'Install the dependency packages and generate their snapshots with Gefyra/fhir-pkg-tool before SUSHI runs (fixes "... is missing a snapshot" from differential-only packages such as ISiK).'
+        default: true
+        required: false
+        type: boolean
+    secrets:
+      SIMPLIFIER_USERNAME:
+        required: true
+      SIMPLIFIER_PASSWORD:
+        required: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          ref: ${{ inputs.ref }}
+      # SUSHI (run inside the Firely action below) reads dependencies from the
+      # default FHIR package cache. Differential-only packages such as ISiK
+      # make it fail with "... is missing a snapshot", so fhir-pkg-tool
+      # installs the dependencies with snapshots into that cache first. Same
+      # steps and pin as ci_java_validation.yml.
+      - name: Install dependencies and generate snapshots (sushi-config.yaml)
+        if: ${{ inputs.SNAPSHOT_DEPENDENCIES && hashFiles('sushi-config.yaml') != '' }}
+        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
+        with:
+          sushi-deps-file: sushi-config.yaml
+
+      - name: Install dependencies and generate snapshots (package.json fallback)
+        if: ${{ inputs.SNAPSHOT_DEPENDENCIES && hashFiles('sushi-config.yaml') == '' && hashFiles('package.json') != '' }}
+        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
+        with:
+          package-json-file: package.json
+
+      # Temporary compatibility patch: upstream v0.8.25 always resolves yq/latest
+      # via an unauthenticated API call. Keep all validation steps unchanged.
+      # Remove this bridge when the shared workflow pins a fixed yq release.
+      - name: Checkout pinned Firely action
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          repository: FirelyTeam/firely-terminal-pipeline
+          ref: c9989e48fd369fe07e328f65d706cbc73acbb39d # v0.8.25
+          path: .ci-tools/firely-terminal
+          persist-credentials: false
+
+      - name: Pin and verify the yq installer
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          path = Path('.ci-tools/firely-terminal/action.yml')
+          source = path.read_text(encoding='utf-8')
+          expected = '6ec9d3cc3749db056e3d04a8bfed81770cbeae752ffb627d36e1fb1a2818a183'
+          if hashlib.sha256(source.encode()).hexdigest() != expected:
+              raise SystemExit('Unexpected Firely action content; review the upstream pin before patching')
+          old = '        YQ_VERSION=$(curl -s https://api.github.com/repos/mikefarah/yq/releases/latest | jq -r \'.tag_name\')\n        if [ -z "$YQ_VERSION" ] || [ "$YQ_VERSION" = "null" ]; then\n          echo "ERROR: Failed to determine latest yq version from GitHub API"\n          exit 1\n        fi\n        sudo wget -qO /usr/bin/yq "https://github.com/mikefarah/yq/releases/download/${YQ_VERSION}/yq_linux_amd64"\n        sudo chmod +x /usr/bin/yq'
+          new = '        YQ_VERSION=v4.44.3\n        YQ_SHA256=a2c097180dd884a8d50c956ee16a9cec070f30a7947cf4ebf87d5f36213e9ed7\n        yq_file="$(mktemp)"\n        trap \'rm -f "$yq_file"\' EXIT\n        curl --fail --location --retry 3 --output "$yq_file" "https://github.com/mikefarah/yq/releases/download/${YQ_VERSION}/yq_linux_amd64"\n        echo "${YQ_SHA256}  ${yq_file}" | sha256sum --check --status\n        sudo install -m 0755 "$yq_file" /usr/bin/yq'
+          if source.count(old) != 1:
+              raise SystemExit('Expected exactly one yq installer; refusing to alter the action')
+          path.write_text(source.replace(old, new), encoding='utf-8')
+          PY
+
+      - name: Firely.Terminal (GitHub Actions)
+        id: firely-terminal
+        uses: ./.ci-tools/firely-terminal
+        with:
+          PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
+          PATH_TO_EXAMPLES: fsh-generated/resources
+          PATH_TO_QUALITY_CONTROL_RULES: qc/custom
+          DOTNET_VALIDATION_ENABLED: true
+          JAVA_VALIDATION_ENABLED: false
+          #JAVA_VALIDATION_OPTIONS: -advisor-file advisor.json -resolution-context file:fsh-generated/resources/ -show-message-ids
+          SIMPLIFIER_USERNAME: ${{ secrets.SIMPLIFIER_USERNAME }}
+          SIMPLIFIER_PASSWORD: ${{ secrets.SIMPLIFIER_PASSWORD }}
+          SUSHI_ENABLED: true 
+          SUSHI_VERSION: ${{ inputs.SUSHI_VERSION }}
+          #JAVA_VALIDATOR_VERSION: 6.10.4
+          EXPECTED_FAILS: VALIDATION_CONFORMANCE_DOTNET #VALIDATION_CONFORMANCE_JAVA VALIDATION_EXAMPLES_JAVA
+          #JAVA_SNAPSHOT_ENABLED: true
+
+      - name: Add & Commit
+        if: github.event_name == 'pull_request'
+        uses: EndBug/add-and-commit@a94899bca583c204427a224a7af87c02f9b325d5 # v9.1.4
+        with:
+          committer_name: GitHub Actions Bot
+          committer_email: ActionBot@github.com
+          add: 'fsh-generated/resources/'
+          message: auto-generated FHIR files by GitHub Actions (CI FSH to FHIR)
