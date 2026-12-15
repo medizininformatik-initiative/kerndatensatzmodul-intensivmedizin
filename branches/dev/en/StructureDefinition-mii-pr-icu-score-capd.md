@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
   "name" : "MII_PR_ICU_Score_CAPD",
   "title" : "MII PR ICU Score CAPD",
   "status" : "draft",
-  "date" : "2026-12-15T16:12:48+00:00",
+  "date" : "2026-12-15T22:08:19+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

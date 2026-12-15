@@ -146,6 +146,13 @@
   "name" : "MII_PR_ICU_Bilanz_Kalorienbedarf_Pro_Tag"
 },
 {
+  "id" : "mii-pr-icu-bilanz-kalorienziel-pro-tag",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag",
+  "version" : "2027.0.0",
+  "name" : "MII_PR_ICU_Bilanz_Kalorienziel_Pro_Tag"
+},
+{
   "id" : "mii-pr-icu-device",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-device",

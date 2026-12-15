@@ -13,7 +13,7 @@ Diese Seite führt die Beispielinstanzen des Moduls **Intensive Care** auf. Die 
 
 > **Written during migration - review before release.** Aus dem Build generierte Liste (Quelle hatte hier kein Narrativ).
 
-Das Modul liefert **168 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.md) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt **Examples**.
+Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.md) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt **Examples**.
 
 #### Parameter von extrakorporalen Verfahren (20)
 
@@ -84,7 +84,7 @@ Das Modul liefert **168 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Vent Unterstuetzungsdruck Beatmung](Observation-mii-exa-icu-vent-unterstuetzungsdruck-beatmung.md) | [MII PR ICU Unterstuetzungsdruck Beatmung](StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.md) |
 | [Vent Zeitverhaeltnis Ein Ausatmung](Observation-mii-exa-icu-vent-zeitverhaeltnis-ein-ausatmung.md) | [MII PR ICU Zeitverhaeltnis Ein Ausatmung](StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.md) |
 
-#### Bilanzen (23)
+#### Bilanzen (24)
 
 | | |
 | :--- | :--- |
@@ -110,6 +110,7 @@ Das Modul liefert **168 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Bilanz Einfuhr Saeuglingsnahrung](Observation-mii-exa-icu-bilanz-einfuhr-saeuglingsnahrung.md) | [MII PR ICU Bilanz Einfuhr Saeuglingsnahrung](extern-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.md)(ISiK) |
 | [Bilanz Einfuhr Spendermilch](Observation-mii-exa-icu-bilanz-einfuhr-spendermilch.md) | [MII PR ICU Bilanz Einfuhr Spendermilch](extern-mii-pr-icu-bilanz-einfuhr-spendermilch.md)(ISiK) |
 | [Bilanz Kalorienbedarf Pro Tag](Observation-mii-exa-icu-bilanz-kalorienbedarf-pro-tag.md) | [MII PR ICU Bilanz Kalorienbedarf pro Tag](StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.md) |
+| [Bilanz Kalorienziel Pro Tag](Observation-mii-exa-icu-bilanz-kalorienziel-pro-tag.md) | [MII PR ICU Kalorienziel pro Tag](StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.md) |
 | [Bilanz Tagesbilanz Fluessigkeit](Observation-mii-exa-icu-bilanz-tagesbilanz-fluessigkeit.md) | [MII PR ICU Bilanz Tagesbilanz Fluessigkeit](extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.md)(ISiK) |
 
 #### Monitoring und Vitaldaten (60)

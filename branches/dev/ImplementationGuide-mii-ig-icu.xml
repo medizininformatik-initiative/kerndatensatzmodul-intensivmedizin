@@ -1361,6 +1361,17 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag"/>
+      </reference>
+      <name value="Bilanz Kalorienziel Pro Tag"/>
+      <description value="Beispiel: MII PR ICU Kalorienziel pro Tag"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/mii-exa-icu-bilanz-tagesbilanz-fluessigkeit"/>
       </reference>
       <name value="Bilanz Tagesbilanz Fluessigkeit"/>
@@ -2102,6 +2113,17 @@
       </reference>
       <name value="MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren"/>
       <description value="Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag"/>
+      </reference>
+      <name value="MII PR ICU Kalorienziel pro Tag"/>
+      <description value="Documented target for daily calorie intake, expressed in kcal/(24.h). This is the intended energy intake, not an estimated energy requirement, measured energy expenditure or actual nutritional intake."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
