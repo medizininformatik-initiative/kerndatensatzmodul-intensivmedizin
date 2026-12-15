@@ -8,7 +8,7 @@ Description: "Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungss
 * component 0..0
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-kuss"
 * ^version = "2027.0.0"
-* ^status = #active
+* ^status = #draft
 
 // Kein SNOMED/LOINC-Code fuer KUSS bekannt -> sct/loinc-Slices aus Basis bleiben leer
 * code.coding ^slicing.rules = #open

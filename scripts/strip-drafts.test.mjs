@@ -30,3 +30,29 @@ test('draft stripping removes overlapping generic and child intro pages once', (
     rmSync(root, { recursive: true, force: true });
   }
 });
+
+test('a FHIRPath system identity comparison does not publish a draft CodeSystem', () => {
+  const root = mkdtempSync(join(tmpdir(), 'icu-strip-drafts-'));
+  try {
+    mkdirSync(join(root, 'input/fsh'), { recursive: true });
+    writeFileSync(join(root, 'sushi-config.yaml'), 'canonical: https://example.org/icu\n');
+    const system = 'CodeSystem: DraftCodes\nId: draft-codes\n* ^status = #draft\n';
+    const profile = "Profile: Active\nParent: Observation\nId: active\n* ^status = #active\n";
+    const uri = 'https://example.org/icu/CodeSystem/draft-codes';
+    writeFileSync(join(root, 'input/fsh/codes.fsh'), system);
+    writeFileSync(join(root, 'input/fsh/active.fsh'), profile +
+      `Invariant: codes\n* expression = "coding.where(system='${uri}').exists()"\n`);
+    const script = fileURLToPath(new URL('./strip-drafts.py', import.meta.url));
+    const run = () => spawnSync(process.platform === 'win32' ? 'python' : 'python3', [script], {
+      cwd: root, encoding: 'utf8',
+    });
+    assert.equal(run().status, 0);
+    assert.equal(existsSync(join(root, 'input/fsh/codes.fsh')), false);
+    assert.equal(existsSync(join(root, 'input/fsh/active.fsh')), true);
+    writeFileSync(join(root, 'input/fsh/codes.fsh'), system);
+    writeFileSync(join(root, 'input/fsh/active.fsh'), profile + `* code.coding.system = "${uri}"\n`);
+    assert.notEqual(run().status, 0, 'direct references to removed terminology must still fail');
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});

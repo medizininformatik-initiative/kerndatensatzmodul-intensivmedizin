@@ -8,7 +8,7 @@ Description: "Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instru
 * component 0..0
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-capd"
 * ^version = "2027.0.0"
-* ^status = #active
+* ^status = #draft
 
 // Kein SNOMED/LOINC-Code fuer CAPD bekannt -> sct/loinc-Slices aus Basis bleiben leer
 * code.coding ^slicing.rules = #open
