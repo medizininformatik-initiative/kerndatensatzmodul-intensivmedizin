@@ -120,8 +120,8 @@ env:
   # tells the maintainer to edit. A workflow cannot read another workflow's
   # env:, so the four blocks are copies; scripts/toolchain-pins.test.mjs
   # fails the build if they drift apart.
-  PUBLISHER_VERSION: "2.3.2"
-  PUBLISHER_SHA256: "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5"
+  PUBLISHER_VERSION: "3.0.11"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
   SUSHI_VERSION: "3.20.1"
   JEKYLL_VERSION: "4.4.1"
   # The branch a preview belongs to: the PR head branch on pull_request events,
@@ -393,6 +393,48 @@ jobs:
             -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
           test -s output/index.html
           jq empty output/qa.json
+
+      - name: Collect IG encoding diagnostics
+        if: ${{ always() && steps.build.outputs.mode == 'full' }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import json, shutil
+          pages = Path('temp/pages')
+          dest = Path('ig-build-diagnostics')
+          dest.mkdir(exist_ok=True)
+          invalid = []
+          for path in pages.rglob('*'):
+              if not path.is_file() or path.suffix.lower() not in {'.html', '.xhtml', '.xml', '.json', '.md', '.po', '.js', '.css'}:
+                  continue
+              data = path.read_bytes()
+              bad = False
+              try:
+                  data.decode('utf-8-sig')
+              except UnicodeDecodeError as error:
+                  bad = True
+                  invalid.append({'file': str(path), 'offset': error.start, 'bytes': data[max(0, error.start-12):error.start+12].hex()})
+                  print(f'::warning file={path}::Invalid UTF-8 at byte {error.start}')
+              if bad or 'CapabilityStatement-mii-cps-icu-capabilitystatement' in path.name:
+                  target = dest / 'generated' / path.relative_to(pages)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copyfile(path, target)
+          (dest / 'utf8.json').write_text(json.dumps(invalid, indent=2), encoding='utf-8')
+          print(f'Collected diagnostics: {len(invalid)} files with invalid UTF-8; files are preserved unchanged')
+          PY
+
+      - name: Upload IG QA and encoding diagnostics
+        if: ${{ always() && steps.build.outputs.mode == 'full' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ig-build-qa
+          path: |
+            output/qa.json
+            output/qa.min.html
+            ig-build-diagnostics/
+          retention-days: 7
+          if-no-files-found: warn
 
       - name: Template-repo self-check DEMO — render the version-comparison report
         # Demonstrates what a version delta looks like and where it lives,

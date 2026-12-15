@@ -2,6 +2,8 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0
 
+- `fix` IG Publisher an die zentrale Template-Werkzeugkette angeglichen (3.0.11, Prüfsumme verifiziert); Vertrauen auf das konkrete Template begrenzt und QA-/Kodierungsdiagnosen der Vorschau-Builds gesichert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 - `fix` Vendortes Rendering-Template aus der zentralen Quelle auf 1.4.2 (Basis-Template 1.1.1) aktualisiert, einschließlich Korrekturen an Sprachnavigation und übersetzten Seiten. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
 
 - `fix` Beide FiO2-Beispiele auf 30 % mit profilkonformen Messcodierungen korrigiert; Pupillenlichtreaktions- und Stuhlgang-Beispiele an ISiK 6 angeglichen. Publikationsantrag auf Version 2027.0.0 abgestimmt, Dokumentationslinks repariert und historische ValueSet-URL-Ausnahmen ohne Änderung der Canonicals deklariert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
