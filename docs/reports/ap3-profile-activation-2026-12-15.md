@@ -37,8 +37,8 @@ BPS, CAPD, COMFORT-B, KUSS and SOS remain draft despite Jira AP3 approval, as ex
 
 ## Release checks and supporting repairs
 
-- Canonicals and all differential element rules of the nine active profiles remain unchanged.
-- Development structural regression suite: 282 cases passed before scope reduction; clinical element rules and terminology codes are unchanged by this revision.
+- Canonicals remain unchanged. The score family additionally receives the coding-completeness constraints documented below; monitoring-family element rules are unchanged.
+- Development structural regression suite before the coding-completeness changes: 282 cases passed. The strengthened score-family rules are additionally checked below.
 - Release stripping removes the DGAI CodeSystem and all DGAI-coded profiles, while retaining the seven selected clinical profiles and their published examples.
 - Deduplicate overlapping generic/child intro globs to avoid deleting a file twice. Regression tests also distinguish FHIRPath system-URI comparisons from direct references to removed terminology.
 - Add the existing BMI example declaration required by strict draft stripping; BMI remains draft.
@@ -52,4 +52,19 @@ BPS, CAPD, COMFORT-B, KUSS and SOS remain draft despite Jira AP3 approval, as ex
 - Seven published examples validated in Bundles with the example patient: 7 cases, 0 unexpected results.
 - Release output contains neither the DGAI CodeSystem nor BPS, CAPD, COMFORT-B, KUSS, SOS, SOS-PD or CAM-ICU.
 - DGAI CodeSystem and the five withdrawn profile sources are byte-for-byte unchanged from dev.
-- Two release-stripper regression tests pass. Canonicals and differential element rules of the nine remaining active profiles are unchanged.
+- Two release-stripper regression tests pass. Canonicals remain unchanged. Score-family element-rule changes are documented below; monitoring-family rules are unchanged.
+
+## Score review NRA-485 / NRA-1241
+
+Both category slices explicitly require coding.system and coding.code. Each
+supplied Coding in clinical CodeableConcept fields requires system, code and
+version; display stays optional and no edition or display text is fixed.
+Optional concepts and text-only concepts remain permitted where specialised
+bindings and patterns allow them. Choice values use a conditional invariant,
+so numeric score values remain valid. This is an intentional tightening that
+can reject previously accepted incomplete codings; it is recorded as BREAKING.
+The implementation does not by itself grant Jira AP3 approval to the score base.
+
+The full structural suite after this score change passes 293 cases, including eleven new cases for optional text-only concepts, unsliced codings, component interpretation and typed values. The monitoring-family rules and all terminology codes remain unchanged. DGAI profiles remain draft; they inherit the common coding-completeness rules without receiving publication approval.
+
+The completeness invariant also protects additional codings in open slices; direct child cardinalities alone were insufficient in the pinned Java validator for that case. Final full suite: 293 cases, 0 unexpected results. Development SUSHI: 0 errors / 4 warnings; stripped-release SUSHI: 0 errors / 3 warnings.
