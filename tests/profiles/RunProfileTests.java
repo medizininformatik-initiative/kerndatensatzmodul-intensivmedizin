@@ -10,7 +10,7 @@ import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import org.hl7.fhir.validation.ValidationEngine;
 import org.hl7.fhir.model.utilities.formats.FhirFormat;
-import org.hl7.fhir.r5.model.OperationOutcome;
+import org.hl7.fhir.model.core.OperationOutcome;
 
 /** Structural regression tests. External terminology is checked by the online CI job. */
 public class RunProfileTests {
