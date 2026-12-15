@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Monitoring_Und_Vitaldaten |
+| Active as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Monitoring_Und_Vitaldaten |
 
  
 Independent counterpart of the ISiK 6.0.0 monitoring profile, with module-specific measurement-code value-set bindings and exactly one coding in the required vital-signs category slice. Terminology bindings are extensible: a suitable concept from the bound value set must be used when available; concepts outside the value set may be used when it does not cover the measurement. 
@@ -40,8 +40,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-monito
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_Monitoring_Und_Vitaldaten",
   "title" : "MII PR ICU Monitoring und Vitaldaten",
-  "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "status" : "active",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

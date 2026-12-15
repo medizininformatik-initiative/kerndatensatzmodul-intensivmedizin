@@ -39,7 +39,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
   "name" : "MII_PR_ICU_Score_GCS",
   "title" : "MII PR ICU Score GCS",
   "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -211,13 +211,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
     {
       "id" : "Observation.component:GCSeyes.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.component:GCSeyes.code.coding.code",
       "path" : "Observation.component.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {
@@ -263,13 +261,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
     {
       "id" : "Observation.component:GCSmotor.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.component:GCSmotor.code.coding.code",
       "path" : "Observation.component.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {
@@ -315,13 +311,11 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
     {
       "id" : "Observation.component:GCSverbal.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.component:GCSverbal.code.coding.code",
       "path" : "Observation.component.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {

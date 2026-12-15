@@ -46,7 +46,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 ** Summary **
 
-Mandatory: 3 elements(13 nested mandatory elements)
+Mandatory: 3 elements(7 nested mandatory elements)
  Must-Support: 16 elements
  Prohibited: 1 element
 
@@ -80,7 +80,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 ** Summary **
 
-Mandatory: 3 elements(13 nested mandatory elements)
+Mandatory: 3 elements(7 nested mandatory elements)
  Must-Support: 16 elements
  Prohibited: 1 element
 
@@ -107,7 +107,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_GCS",
   "title" : "MII PR ICU Score GCS",
   "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -279,13 +279,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.component:GCSeyes.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.component:GCSeyes.code.coding.code",
       "path" : "Observation.component.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {
@@ -331,13 +329,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.component:GCSmotor.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.component:GCSmotor.code.coding.code",
       "path" : "Observation.component.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {
@@ -383,13 +379,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.component:GCSverbal.code.coding.system",
       "path" : "Observation.component.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.component:GCSverbal.code.coding.code",
       "path" : "Observation.component.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {

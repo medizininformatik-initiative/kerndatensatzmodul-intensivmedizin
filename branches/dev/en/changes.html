@@ -345,6 +345,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h2 id="changes-in-202700-ballot">Changes in 2027.0.0-ballot</h2>
 
+<ul>
+  <li>
+    <p><strong><code class="language-plaintext highlighter-rouge">BREAKING</code></strong> Score-family coding completeness (NRA-485 / NRA-1241): each supplied clinical Coding requires system, code and version, including interpretation, absence reasons and component fields. Both category slices declare system and code explicitly. Optional concepts remain optional and text-only concepts remain allowed where other rules permit them. Conditional invariants preserve numeric value[x] alternatives; displays remain optional without fixed text or editions. Partial codings previously accepted by a score profile may now fail validation (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</p>
+  </li>
+  <li><code class="language-plaintext highlighter-rouge">feat</code> Publish seven Jira AP3-approved ICU profiles without DGAI measurement codes as active: FPS-R, NRS, VAS, birth weight, birth length, indirect-calorimetry energy expenditure and VCO2. Retain the required score/monitoring bases in releases; all DGAI-coded profiles and the DGAI CodeSystem remain draft. This is done without changing instance constraints or introducing new SHALL support obligations. Other drafts remain drafts; see the <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/blob/change/activate-ap3-approved-profiles/docs/reports/ap3-profile-activation-2026-12-15.md">approval mapping and exceptions</a> (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> Deduplicate overlapping draft intro-page removals, declare the existing BMI example for release stripping, add a published VCO2 example, and align NRS/VAS/FPS-R patient references with the shared example patient (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</li>
+</ul>
+
 <p>Ballot release — first formal publication of this module through the HL7 IG Publisher, based on the MII KDS module template.</p>
 
 <ul>
@@ -505,7 +513,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Tue, Dec 15, 2026 12:52+0000">2026-12-15</span>
+          Generated <span title="Tue, Dec 15, 2026 16:12+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

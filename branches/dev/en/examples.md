@@ -11,7 +11,7 @@ This page lists the example instances of the **Intensive Care** module. The temp
 
 > **Written during migration - review before release.** List generated from the build (the source carried no narrative here).
 
-The module ships **167 examples** (at least one per profile family, incl. complete ventilation, balance, ECT, monitoring, examination and score chains). Every example is listed on the [artifacts summary](artifacts.md) under its profile, and each profile page lists its own examples in the **Examples** section.
+The module ships **168 examples** (at least one per profile family, incl. complete ventilation, balance, ECT, monitoring, examination and score chains). Every example is listed on the [artifacts summary](artifacts.md) under its profile, and each profile page lists its own examples in the **Examples** section.
 
 #### Extracorporeal procedures (20)
 
@@ -110,7 +110,7 @@ The module ships **167 examples** (at least one per profile family, incl. comple
 | [Bilanz Kalorienbedarf Pro Tag](Observation-mii-exa-icu-bilanz-kalorienbedarf-pro-tag.md) | [MII PR ICU Bilanz Kalorienbedarf pro Tag](StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.md) |
 | [Bilanz Tagesbilanz Fluessigkeit](Observation-mii-exa-icu-bilanz-tagesbilanz-fluessigkeit.md) | [MII PR ICU Bilanz Tagesbilanz Fluessigkeit](extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.md)(ISiK) |
 
-#### Monitoring and vital signs (59)
+#### Monitoring and vital signs (60)
 
 | | |
 | :--- | :--- |
@@ -150,6 +150,7 @@ The module ships **167 examples** (at least one per profile family, incl. comple
 | [Muv Koerpertemperatur Trommelfell](Observation-mii-exa-icu-muv-koerpertemperatur-trommelfell.md) | [SD MII ICU Koerpertemperatur Trommelfell](extern-sd-mii-icu-koerpertemperatur-trommelfell.md)(ISiK) |
 | [Muv Koerpertemperatur Unter Der Zunge](Observation-mii-exa-icu-muv-koerpertemperatur-unter-der-zunge.md) | [SD MII ICU Koerpertemperatur unter der Zunge](extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.md)(ISiK) |
 | [Muv Koerpertemperatur Vaginal](Observation-mii-exa-icu-muv-koerpertemperatur-vaginal.md) | [SD MII ICU Koerpertemperatur vaginal](extern-sd-mii-icu-koerpertemperatur-vaginal.md)(ISiK) |
+| [Muv Kohlendioxid Produktion](Observation-mii-exa-icu-muv-kohlendioxid-produktion.md) | [MII PR ICU MUV Kohlendioxid Produktion](StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.md) |
 | [Muv Kopfumfang](Observation-mii-exa-icu-muv-kopfumfang.md) | [MII PR ICU MUV Kopfumfang](StructureDefinition-mii-pr-icu-muv-kopfumfang.md) |
 | [Muv Linksatrialer Druck](Observation-mii-exa-icu-muv-linksatrialer-druck.md) | [SD MII ICU Linksatrialer Druck](extern-sd-mii-icu-linksatrialer-druck.md)(ISiK) |
 | [Muv Linksventri Herzzeitvolumen Durch Indikatorverd](Observation-mii-exa-icu-muv-linksventri-herzzeitvolumen-durch-indikatorverd.md) | [SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung](extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.md)(ISiK) |

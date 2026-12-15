@@ -20,7 +20,7 @@ Profile: [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-ic
 
 **code**: Numeric Pain Rating Scale score
 
-**subject**: Identifier: `http://example.com`/1234
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2021-12-06 00:52:00+0100
 
@@ -62,11 +62,7 @@ Profile: [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-ic
     }]
   },
   "subject" : {
-    "type" : "Patient",
-    "identifier" : {
-      "system" : "http://example.com",
-      "value" : "1234"
-    }
+    "reference" : "Patient/mii-exa-icu-patient"
   },
   "effectiveDateTime" : "2021-12-06T00:52:00+01:00",
   "valueInteger" : 3

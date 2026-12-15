@@ -315,6 +315,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 <h2 id="änderungen-in-202700-ballot">Änderungen in 2027.0.0-ballot</h2>
 
+<ul>
+  <li>
+    <p><strong><code class="language-plaintext highlighter-rouge">BREAKING</code></strong> Vollständige Codierungen in der Score-Familie (NRA-485 / NRA-1241): Jede vorhandene klinische Codierung benötigt system, code und version, auch bei interpretation, Fehlgründen und Komponenten. Beide Kategorie-Slices weisen system und code ausdrücklich als Pflichtfelder aus. Optionale Konzepte bleiben optional; reine Textangaben bleiben zulässig, sofern andere Regeln sie erlauben. Bedingte Invarianten erhalten numerische value[x]-Alternativen. Displays bleiben optional; Displaytexte und Terminologieversionen werden nicht festgeschrieben. Bisher zulässige unvollständige Codierungen können nun bei der Validierung scheitern (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</p>
+  </li>
+  <li><code class="language-plaintext highlighter-rouge">feat</code> Sieben in Jira für AP3 freigegebene ICU-Profile ohne DGAI-Messcodes als aktiv veröffentlichen: FPS-R, NRS, VAS, Geburtsgewicht, Körperlänge bei Geburt, Energieverbrauch durch indirekte Kalorimetrie und VCO2. Benötigte Score-/Monitoring-Basen bleiben im Release erhalten. Alle DGAI-codierten Profile und das DGAI-CodeSystem bleiben Draft; Instanzregeln und bestehende Unterstützungspflichten bleiben unverändert. Andere Entwürfe bleiben Draft; siehe <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/blob/change/activate-ap3-approved-profiles/docs/reports/ap3-profile-activation-2026-12-15.md">Freigabezuordnung und Ausnahmen</a> (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</li>
+  <li><code class="language-plaintext highlighter-rouge">fix</code> Doppelte Löschversuche bei überlappenden Draft-Intro-Seiten verhindern, vorhandenes BMI-Beispiel für das Release-Stripping deklarieren, veröffentlichtes VCO2-Beispiel ergänzen und Patientenbezüge der NRS-/VAS-/FPS-R-Beispiele auf den gemeinsamen Beispielpatienten vereinheitlichen (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</li>
+</ul>
+
 <p>Ballot-Release — erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates.</p>
 
 <ul>
@@ -475,7 +483,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Tue, Dec 15, 2026 12:52+0000">2026-12-15</span>
+          Erstellt <span title="Tue, Dec 15, 2026 16:12+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

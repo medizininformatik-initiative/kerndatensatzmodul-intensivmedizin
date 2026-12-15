@@ -44,7 +44,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-s
   "name" : "MII_PR_ICU_VENT_Spontane_Mechanische_Atemfrequenz_Beatmet",
   "title" : "MII PR ICU Spontane Mechanische Atemfrequenz Beatmet",
   "status" : "active",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

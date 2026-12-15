@@ -46,7 +46,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 ** Summary **
 
-Mandatory: 4 elements
+Mandatory: 2 elements
  Must-Support: 3 elements
  Prohibited: 4 elements
 
@@ -72,7 +72,7 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 ** Summary **
 
-Mandatory: 4 elements
+Mandatory: 2 elements
  Must-Support: 3 elements
  Prohibited: 4 elements
 
@@ -93,7 +93,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_KUSS",
   "title" : "MII PR ICU Score KUSS",
   "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -191,13 +191,11 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.code.coding:dgai.system",
       "path" : "Observation.code.coding.system",
-      "min" : 1,
       "mustSupport" : true
     },
     {
       "id" : "Observation.code.coding:dgai.code",
       "path" : "Observation.code.coding.code",
-      "min" : 1,
       "mustSupport" : true
     },
     {

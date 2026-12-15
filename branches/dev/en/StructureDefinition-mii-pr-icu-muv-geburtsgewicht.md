@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-geburtsgewicht | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_MUV_Geburtsgewicht |
+| Active as of 2026-12-15 | *Computable Name*:MII_PR_ICU_MUV_Geburtsgewicht |
 
  
 Body weight measured at birth, expressed in grams. The effective time refers to the birth-weight measurement, even when documented later. 
@@ -17,6 +17,7 @@ Body weight measured at birth, expressed in grams. The effective time refers to 
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-icu-muv-geburtsgewicht](Observation-mii-exa-icu-muv-geburtsgewicht.md)
+* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-geburtsgewicht.json)
 
@@ -40,8 +41,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-muv-ge
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_MUV_Geburtsgewicht",
   "title" : "MII PR ICU MUV Geburtsgewicht",
-  "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "status" : "active",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -262,6 +262,7 @@ Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Sy
 | [ Kontraindikation Medikamentoese Thromboseprophylaxe  ](Observation-mii-exa-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md) | Beispiel: MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe |
 | [ Muv Arterieller Blutdruck  ](Observation-mii-exa-icu-muv-arterieller-blutdruck.md) | Beispiel: MII PR ICU MUV Arterieller Blutdruck |
 | [ Muv Atemfrequenz  ](Observation-mii-exa-icu-muv-atemfrequenz.md) | Beispiel: MII PR ICU MUV Atemfrequenz |
+| [ Muv Bmi  ](Observation-mii-exa-icu-muv-bmi.md) | Beispiel: MII PR ICU MUV Body Mass Index |
 | [ Muv Energieverbrauch Indirekte Kalorimetrie  ](Observation-mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie.md) | Beispiel: MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie |
 | [ Muv Geburtsgewicht  ](Observation-mii-exa-icu-muv-geburtsgewicht.md) | Beispiel: MII PR ICU MUV Geburtsgewicht |
 | [ Muv Herzfrequenz  ](Observation-mii-exa-icu-muv-herzfrequenz.md) | Beispiel: MII PR ICU MUV Herzfrequenz |
@@ -295,6 +296,7 @@ Dies sind Beispielinstanzen, die zeigen, wie Daten aussehen könnten, die von Sy
 | [ Muv Koerpertemperatur Trommelfell  ](Observation-mii-exa-icu-muv-koerpertemperatur-trommelfell.md) | Beispiel: SD MII ICU Koerpertemperatur Trommelfell |
 | [ Muv Koerpertemperatur Unter Der Zunge  ](Observation-mii-exa-icu-muv-koerpertemperatur-unter-der-zunge.md) | Beispiel: SD MII ICU Koerpertemperatur unter der Zunge |
 | [ Muv Koerpertemperatur Vaginal  ](Observation-mii-exa-icu-muv-koerpertemperatur-vaginal.md) | Beispiel: SD MII ICU Koerpertemperatur vaginal |
+| [ Muv Kohlendioxid Produktion  ](Observation-mii-exa-icu-muv-kohlendioxid-produktion.md) | Beispiel: MII PR ICU MUV Kohlendioxid Produktion |
 | [ Muv Kopfumfang  ](Observation-mii-exa-icu-muv-kopfumfang.md) | Beispiel: MII PR ICU MUV Kopfumfang |
 | [ Muv Linksatrialer Druck  ](Observation-mii-exa-icu-muv-linksatrialer-druck.md) | Beispiel: SD MII ICU Linksatrialer Druck |
 | [ Muv Linksventri Herzzeitvolumen Durch Indikatorverd  ](Observation-mii-exa-icu-muv-linksventri-herzzeitvolumen-durch-indikatorverd.md) | Beispiel: SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung |
@@ -386,6 +388,5 @@ Dies sind Ressourcen, die in diesem Implementierungsleitfaden verwendet werden, 
 
 | |
 | :--- |
-| [ mii-exa-icu-muv-bmi  ](Observation-mii-exa-icu-muv-bmi.md) |
 | [ mii-param-icu-manifest  ](Parameters-mii-param-icu-manifest.md) |
 

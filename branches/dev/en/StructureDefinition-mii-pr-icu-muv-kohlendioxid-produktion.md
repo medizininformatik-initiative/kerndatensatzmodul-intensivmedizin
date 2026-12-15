@@ -9,15 +9,15 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-kohlendioxid-produktion | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_MUV_Kohlendioxid_Produktion |
+| Active as of 2026-12-15 | *Computable Name*:MII_PR_ICU_MUV_Kohlendioxid_Produktion |
 
  
 Carbon dioxide production (VCO2): the volume of carbon dioxide the body produces per minute. 
 
 **Usages:**
 
+* Examples for this Profile: [Observation/mii-exa-icu-muv-kohlendioxid-produktion](Observation-mii-exa-icu-muv-kohlendioxid-produktion.md)
 * CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.json)
 
@@ -41,8 +41,8 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-muv-ko
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_MUV_Kohlendioxid_Produktion",
   "title" : "MII PR ICU MUV Kohlendioxid Produktion",
-  "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "status" : "active",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

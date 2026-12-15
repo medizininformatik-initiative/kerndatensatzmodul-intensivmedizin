@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Score |
+| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Score |
 
  
 Parent profile for ICU scoring systems. Scores are represented as Observations with the total score in value[x] and their respective items as components. If subitems of observations have independent medical applications or usage, hasMember can be used to implement these. This profile defines common constraints for all ICU scales and scores including sedation, pain, delirium both pediatric and adult as well as Assessments. 
@@ -48,8 +48,8 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 ** Summary **
 
-Mandatory: 8 elements(15 nested mandatory elements)
- Must-Support: 49 elements
+Mandatory: 12 elements(48 nested mandatory elements)
+ Must-Support: 63 elements
  Prohibited: 1 element
 
 **Slices**
@@ -81,8 +81,8 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 ** Summary **
 
-Mandatory: 8 elements(15 nested mandatory elements)
- Must-Support: 49 elements
+Mandatory: 12 elements(48 nested mandatory elements)
+ Must-Support: 63 elements
  Prohibited: 1 element
 
 **Slices**
@@ -108,8 +108,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_Score",
   "title" : "MII PR ICU Score",
-  "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "status" : "active",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -199,13 +199,30 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
         "rules" : "open"
       },
       "min" : 2,
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.system",
+      "path" : "Observation.category.coding.system",
+      "min" : 1
     },
     {
       "id" : "Observation.category.coding.version",
       "path" : "Observation.category.coding.version",
       "min" : 1,
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.code",
+      "path" : "Observation.category.coding.code",
+      "min" : 1
     },
     {
       "id" : "Observation.category.coding.display",
@@ -235,10 +252,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.category:survey.coding.system",
+      "path" : "Observation.category.coding.system",
+      "min" : 1
+    },
+    {
       "id" : "Observation.category:survey.coding.version",
       "path" : "Observation.category.coding.version",
       "min" : 1,
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:survey.coding.code",
+      "path" : "Observation.category.coding.code",
+      "min" : 1
     },
     {
       "id" : "Observation.category:survey.coding.display",
@@ -267,10 +294,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.category:assessment-scale.coding.system",
+      "path" : "Observation.category.coding.system",
+      "min" : 1
+    },
+    {
       "id" : "Observation.category:assessment-scale.coding.version",
       "path" : "Observation.category.coding.version",
       "min" : 1,
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:assessment-scale.coding.code",
+      "path" : "Observation.category.coding.code",
+      "min" : 1
     },
     {
       "id" : "Observation.category:assessment-scale.coding.display",
@@ -287,6 +324,13 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
         "human" : "Es muss mindestens ein LOINC, SnomedCT, IEEE-11073 oder DGAI Code vorhanden sein",
         "expression" : "coding.where(system='http://loinc.org').exists() or coding.where(system='http://snomed.info/sct').exists() or coding.where(system='urn:iso:std:iso:11073:10101').exists() or coding.where(system='https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai').exists()",
         "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      },
+      {
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
       }]
     },
     {
@@ -302,10 +346,20 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.code.coding.system",
+      "path" : "Observation.code.coding.system",
+      "min" : 1
+    },
+    {
       "id" : "Observation.code.coding.version",
       "path" : "Observation.code.coding.version",
       "min" : 1,
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.code.coding.code",
+      "path" : "Observation.code.coding.code",
+      "min" : 1
     },
     {
       "id" : "Observation.code.coding.display",
@@ -464,18 +518,42 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       {
         "code" : "integer"
       }],
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
     },
     {
       "id" : "Observation.dataAbsentReason",
       "path" : "Observation.dataAbsentReason",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.dataAbsentReason.coding.system",
+      "path" : "Observation.dataAbsentReason.coding.system",
+      "min" : 1
     },
     {
       "id" : "Observation.dataAbsentReason.coding.version",
       "path" : "Observation.dataAbsentReason.coding.version",
       "min" : 1,
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.dataAbsentReason.coding.code",
+      "path" : "Observation.dataAbsentReason.coding.code",
+      "min" : 1
     },
     {
       "id" : "Observation.dataAbsentReason.coding.display",
@@ -486,7 +564,19 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       "id" : "Observation.interpretation",
       "path" : "Observation.interpretation",
       "max" : "1",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.interpretation.coding.system",
+      "path" : "Observation.interpretation.coding.system",
+      "min" : 1
     },
     {
       "id" : "Observation.interpretation.coding.version",
@@ -495,8 +585,77 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.interpretation.coding.code",
+      "path" : "Observation.interpretation.coding.code",
+      "min" : 1
+    },
+    {
       "id" : "Observation.interpretation.coding.display",
       "path" : "Observation.interpretation.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.bodySite",
+      "path" : "Observation.bodySite",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.bodySite.coding.system",
+      "path" : "Observation.bodySite.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.bodySite.coding.version",
+      "path" : "Observation.bodySite.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.bodySite.coding.code",
+      "path" : "Observation.bodySite.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.bodySite.coding.display",
+      "path" : "Observation.bodySite.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.method",
+      "path" : "Observation.method",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.method.coding.system",
+      "path" : "Observation.method.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.method.coding.version",
+      "path" : "Observation.method.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.method.coding.code",
+      "path" : "Observation.method.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.method.coding.display",
+      "path" : "Observation.method.coding.display",
       "mustSupport" : true
     },
     {
@@ -507,6 +666,70 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.device",
       "path" : "Observation.device",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.referenceRange.type",
+      "path" : "Observation.referenceRange.type",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.referenceRange.type.coding.system",
+      "path" : "Observation.referenceRange.type.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.referenceRange.type.coding.version",
+      "path" : "Observation.referenceRange.type.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.referenceRange.type.coding.code",
+      "path" : "Observation.referenceRange.type.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.referenceRange.type.coding.display",
+      "path" : "Observation.referenceRange.type.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.referenceRange.appliesTo",
+      "path" : "Observation.referenceRange.appliesTo",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.referenceRange.appliesTo.coding.system",
+      "path" : "Observation.referenceRange.appliesTo.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.referenceRange.appliesTo.coding.version",
+      "path" : "Observation.referenceRange.appliesTo.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.referenceRange.appliesTo.coding.code",
+      "path" : "Observation.referenceRange.appliesTo.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.referenceRange.appliesTo.coding.display",
+      "path" : "Observation.referenceRange.appliesTo.coding.display",
       "mustSupport" : true
     },
     {
@@ -535,13 +758,30 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
     {
       "id" : "Observation.component.code",
       "path" : "Observation.component.code",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.code.coding.system",
+      "path" : "Observation.component.code.coding.system",
+      "min" : 1
     },
     {
       "id" : "Observation.component.code.coding.version",
       "path" : "Observation.component.code.coding.version",
       "min" : 1,
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.code.coding.code",
+      "path" : "Observation.component.code.coding.code",
+      "min" : 1
     },
     {
       "id" : "Observation.component.code.coding.display",
@@ -560,12 +800,31 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       {
         "code" : "integer"
       }],
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
     },
     {
       "id" : "Observation.component.dataAbsentReason",
       "path" : "Observation.component.dataAbsentReason",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }],
       "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.dataAbsentReason.coding.system",
+      "path" : "Observation.component.dataAbsentReason.coding.system",
+      "min" : 1
     },
     {
       "id" : "Observation.component.dataAbsentReason.coding.version",
@@ -574,8 +833,116 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
       "mustSupport" : true
     },
     {
+      "id" : "Observation.component.dataAbsentReason.coding.code",
+      "path" : "Observation.component.dataAbsentReason.coding.code",
+      "min" : 1
+    },
+    {
       "id" : "Observation.component.dataAbsentReason.coding.display",
       "path" : "Observation.component.dataAbsentReason.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.interpretation",
+      "path" : "Observation.component.interpretation",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.component.interpretation.coding.system",
+      "path" : "Observation.component.interpretation.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component.interpretation.coding.version",
+      "path" : "Observation.component.interpretation.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.interpretation.coding.code",
+      "path" : "Observation.component.interpretation.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component.interpretation.coding.display",
+      "path" : "Observation.component.interpretation.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.referenceRange",
+      "path" : "Observation.component.referenceRange",
+      "type" : [{
+        "code" : "BackboneElement"
+      }]
+    },
+    {
+      "id" : "Observation.component.referenceRange.type",
+      "path" : "Observation.component.referenceRange.type",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.component.referenceRange.type.coding.system",
+      "path" : "Observation.component.referenceRange.type.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component.referenceRange.type.coding.version",
+      "path" : "Observation.component.referenceRange.type.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.referenceRange.type.coding.code",
+      "path" : "Observation.component.referenceRange.type.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component.referenceRange.type.coding.display",
+      "path" : "Observation.component.referenceRange.type.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.referenceRange.appliesTo",
+      "path" : "Observation.component.referenceRange.appliesTo",
+      "constraint" : [{
+        "key" : "mii-icu-score-coding-complete",
+        "severity" : "error",
+        "human" : "Each supplied coding in a clinical CodeableConcept must include system, code and version. Numeric values and text-only concepts are permitted.",
+        "expression" : "ofType(CodeableConcept).coding.all(system.exists() and code.exists() and version.exists())",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
+      }]
+    },
+    {
+      "id" : "Observation.component.referenceRange.appliesTo.coding.system",
+      "path" : "Observation.component.referenceRange.appliesTo.coding.system",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component.referenceRange.appliesTo.coding.version",
+      "path" : "Observation.component.referenceRange.appliesTo.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.component.referenceRange.appliesTo.coding.code",
+      "path" : "Observation.component.referenceRange.appliesTo.coding.code",
+      "min" : 1
+    },
+    {
+      "id" : "Observation.component.referenceRange.appliesTo.coding.display",
+      "path" : "Observation.component.referenceRange.appliesTo.coding.display",
       "mustSupport" : true
     }]
   }

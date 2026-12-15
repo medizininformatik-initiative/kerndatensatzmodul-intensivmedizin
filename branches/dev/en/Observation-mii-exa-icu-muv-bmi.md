@@ -1,10 +1,10 @@
-# mii-exa-icu-muv-bmi - MII IG ICU v2027.0.0
+# Muv Bmi - MII IG ICU v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **mii-exa-icu-muv-bmi**
+* **Muv Bmi**
 
-## Observation: mii-exa-icu-muv-bmi
+## Example Observation: Muv Bmi
 
 -------
 

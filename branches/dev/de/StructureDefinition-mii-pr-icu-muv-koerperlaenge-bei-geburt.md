@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Koerperlaenge_Bei_Geburt |
+| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Koerperlaenge_Bei_Geburt |
 
  
 Body length measured at birth, expressed in centimetres. The effective time refers to the measurement at birth, even when the result is documented later. 
@@ -17,6 +17,7 @@ Body length measured at birth, expressed in centimetres. The effective time refe
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-icu-muv-koerperlaenge-bei-geburt](Observation-mii-exa-icu-muv-koerperlaenge-bei-geburt.md)
+* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt.json)
 
@@ -104,8 +105,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_MUV_Koerperlaenge_Bei_Geburt",
   "title" : "MII PR ICU MUV Koerperlaenge Bei Geburt",
-  "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "status" : "active",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -3143,16 +3143,6 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Observation"/>
-      </extension>
-      <reference>
-        <reference value="Observation/mii-exa-icu-muv-bmi"/>
-      </reference>
-      <name value="mii-exa-icu-muv-bmi"/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Parameters"/>
       </extension>
       <reference>
@@ -3302,6 +3292,17 @@
       </reference>
       <name value="Muv Atemfrequenz"/>
       <description value="Beispiel: MII PR ICU MUV Atemfrequenz"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-icu-muv-bmi"/>
+      </reference>
+      <name value="Muv Bmi"/>
+      <description value="Beispiel: MII PR ICU MUV Body Mass Index"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>
@@ -3665,6 +3666,17 @@
       </reference>
       <name value="Muv Koerpertemperatur Vaginal"/>
       <description value="Beispiel: SD MII ICU Koerpertemperatur vaginal"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-icu-muv-kohlendioxid-produktion"/>
+      </reference>
+      <name value="Muv Kohlendioxid Produktion"/>
+      <description value="Beispiel: MII PR ICU MUV Kohlendioxid Produktion"/>
       <exampleBoolean value="true"/>
     </resource>
     <resource>

@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Energieverbrauch_Indirekte_Kalorimetrie |
+| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Energieverbrauch_Indirekte_Kalorimetrie |
 
  
 Body-weight-normalised energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method. 
@@ -17,6 +17,7 @@ Body-weight-normalised energy expenditure assessed by indirect calorimetry over 
 **Usages:**
 
 * Examples for this Profile: [Observation/mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie](Observation-mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie.md)
+* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie.json)
 
@@ -104,8 +105,8 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_MUV_Energieverbrauch_Indirekte_Kalorimetrie",
   "title" : "MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie",
-  "status" : "draft",
-  "date" : "2026-12-15T12:52:52+00:00",
+  "status" : "active",
+  "date" : "2026-12-15T16:12:48+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

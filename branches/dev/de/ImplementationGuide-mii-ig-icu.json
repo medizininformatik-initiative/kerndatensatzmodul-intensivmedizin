@@ -3700,17 +3700,6 @@
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Observation"
-      }],
-      "reference" : {
-        "reference" : "Observation/mii-exa-icu-muv-bmi"
-      },
-      "name" : "mii-exa-icu-muv-bmi",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "Parameters"
       }],
       "reference" : {
@@ -3873,6 +3862,18 @@
       },
       "name" : "Muv Atemfrequenz",
       "description" : "Beispiel: MII PR ICU MUV Atemfrequenz",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-muv-bmi"
+      },
+      "name" : "Muv Bmi",
+      "description" : "Beispiel: MII PR ICU MUV Body Mass Index",
       "exampleBoolean" : true
     },
     {
@@ -4269,6 +4270,18 @@
       },
       "name" : "Muv Koerpertemperatur Vaginal",
       "description" : "Beispiel: SD MII ICU Koerpertemperatur vaginal",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-muv-kohlendioxid-produktion"
+      },
+      "name" : "Muv Kohlendioxid Produktion",
+      "description" : "Beispiel: MII PR ICU MUV Kohlendioxid Produktion",
       "exampleBoolean" : true
     },
     {
