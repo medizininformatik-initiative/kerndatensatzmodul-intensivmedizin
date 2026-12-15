@@ -12,7 +12,7 @@
 
 -------
 
-Profile: [MII PR ICU Dynamische Compliance](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md)
+Profile: [MII PR ICU Dynamische Compliance (Legacy)](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md)
 
 **partOf**: [Procedure Positive pressure airway ventilation (regime/therapy)](Procedure-mii-exa-icu-vent-beatmung.md)
 

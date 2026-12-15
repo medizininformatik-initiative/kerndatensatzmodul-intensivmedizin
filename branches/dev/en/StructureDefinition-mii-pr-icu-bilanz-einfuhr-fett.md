@@ -9,7 +9,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-fett | *Version*:2027.0.0 |
-| Draft as of 2026-12-09 | *Computable Name*:MII_PR_ICU_Bilanz_Einfuhr_Fett |
+| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Bilanz_Einfuhr_Fett |
 
  
 Fat intake as an accumulated mass in grams over the documented interval. This is distinct from fat requirements, prescribed targets, energy intake and fat intake rates. 
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Bilanz Einfuhr Fett",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-09T10:34:33+00:00",
+  "date" : "2026-12-15T12:18:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

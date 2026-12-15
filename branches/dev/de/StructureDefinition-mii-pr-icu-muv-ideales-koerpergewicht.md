@@ -9,10 +9,10 @@
 | | |
 | :--- | :--- |
 | *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-ideales-koerpergewicht | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-09 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Ideales_Koerpergewicht |
+| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Ideales_Koerpergewicht |
 
  
-Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight. 
+Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight. 
 
 **Usages:**
 
@@ -110,7 +110,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Ideales_Koerpergewicht",
   "title" : "MII PR ICU MUV Ideales Koerpergewicht",
   "status" : "draft",
-  "date" : "2026-12-09T10:34:33+00:00",
+  "date" : "2026-12-15T12:18:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -119,7 +119,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight.",
+  "description" : "Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

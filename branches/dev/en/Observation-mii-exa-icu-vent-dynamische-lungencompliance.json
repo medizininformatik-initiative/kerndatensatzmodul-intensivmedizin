@@ -1,0 +1,39 @@
+{
+  "resourceType" : "Observation",
+  "id" : "mii-exa-icu-vent-dynamische-lungencompliance",
+  "meta" : {
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance"]
+  },
+  "language" : "en",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><p class=\"res-header-id\"><b>Generated Narrative: Observation mii-exa-icu-vent-dynamische-lungencompliance</b></p><a name=\"mii-exa-icu-vent-dynamische-lungencompliance\"> </a><a name=\"hcmii-exa-icu-vent-dynamische-lungencompliance\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html\">MII PR ICU Dynamische Lungencompliance</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title=\"Codes:{http://snomed.info/sct 40617009}\">Artificial ventilation</span></p><p><b>code</b>: <span title=\"Codes:{http://loinc.org 60827-3}\">Dynamic lung compliance</span></p><p><b>subject</b>: <a href=\"Patient-mii-exa-icu-patient.html\">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)</a></p><p><b>effective</b>: 2026-12-11 09:00:00+0100</p><p><b>value</b>: 70 mL/cm[H2O]<span style=\"background: LightGoldenRodYellow\"> (Details: UCUM  codemL/cm[H2O] = 'mL/cm[H2O]')</span></p></div>"
+  },
+  "status" : "final",
+  "category" : [{
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "code" : "40617009",
+      "display" : "Artificial ventilation"
+    }]
+  }],
+  "code" : {
+    "coding" : [{
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "code" : "60827-3",
+      "display" : "Dynamic lung compliance"
+    }]
+  },
+  "subject" : {
+    "reference" : "Patient/mii-exa-icu-patient"
+  },
+  "effectiveDateTime" : "2026-12-11T09:00:00+01:00",
+  "valueQuantity" : {
+    "value" : 70,
+    "unit" : "mL/cm[H2O]",
+    "system" : "http://unitsofmeasure.org",
+    "code" : "mL/cm[H2O]"
+  }
+}

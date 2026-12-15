@@ -7,7 +7,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>MII PR ICU Dynamische Compliance - MII IG ICU v2027.0.0</title>
+    <title>MII PR ICU Dynamische Compliance (Legacy) - MII IG ICU v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -257,7 +257,7 @@
     <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
-          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>MII PR ICU Dynamische Compliance</b></li>
+          <li><a href='toc.html'><b>Inhaltsverzeichnis</b></a></li><li><a href='artifacts.html'><b>Artefaktübersicht</b></a></li><li><b>MII PR ICU Dynamische Compliance (Legacy)</b></li>
 
         </ul>
       </div>  <!-- /container -->
@@ -333,7 +333,7 @@
 
   <h2 id="root">Ressourcenprofil:
 
-MII PR ICU Dynamische Compliance
+MII PR ICU Dynamische Compliance (Legacy)
 
 
 
@@ -341,7 +341,7 @@ MII PR ICU Dynamische Compliance
 
   </h2>
 
-  <table class="colsi">
+  <table class="colsdp">
 
     <tr>
       <td colspan="4"><i>Offizielle URL</i>: <span class="copy-text">https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance<button title="Klicken zum Kopieren der URL" class="btn-copy" data-clipboard-text="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance"/></span>
@@ -361,11 +361,11 @@ MII PR ICU Dynamische Compliance
 
       <td colspan="4">
         
-          Active
+          Retired
           
 
             Stand: 
-2026-12-09
+2026-12-15
 
           
         
@@ -382,7 +382,7 @@ MII PR ICU Dynamische Compliance
   </table>
 
 <p>
-<p>Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow.</p>
+<p>Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.</p>
 
 </p>
 
@@ -394,8 +394,47 @@ MII PR ICU Dynamische Compliance
 
 <div style="display:inline-block" markdown="1">
 
-<!-- Migrated from the Simplifier guide page https://simplifier.net/guide/MIIIGIntensivmedizin-DE/MIIIGModulICU/TechnischeImplementierung/FHIR-Profile/Beatmungswerte/ParametervonBeatmungObservation/DynamischeKomplianceObservation.page.md?version=current (harvested 2026-08-27, spec 5.1d); the generated profile rendering was NOT copied - the IG Publisher regenerates it on the artifact page below. -->
-<p>Dies ist eine Ausprägung des generischen Profils zu <a href="StructureDefinition-mii-pr-icu-parameter-von-beatmung.html">Parameter von Beatmung (Observation)</a>. Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.</p>
+<h2 id="fachliche-abgrenzung">Fachliche Abgrenzung</h2>
+
+<p>Die Nachfolgeprofile sind Entwürfe und werden in Release-Builds nicht mitveröffentlicht. Ihr Entwicklungsstand und ihre Profilseiten sind über die <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/branches/dev/de/profiles.html">Profilübersicht des DEV-IG</a> erreichbar.</p>
+
+<p>Die Profile trennen zwei beabsichtigte Messgrößen:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Profil</th>
+      <th>Messgröße</th>
+      <th>Zulässige Messcodierung</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Totale dynamische Compliance</td>
+      <td>Gesamtes respiratorisches System aus Lunge und Thoraxwand; Druckbasis über das respiratorische System</td>
+      <td>Nur SNOMED CT <code class="language-plaintext highlighter-rouge">250823005</code></td>
+    </tr>
+    <tr>
+      <td>Dynamische Lungencompliance</td>
+      <td>Lunge allein; Druckbasis über die Lunge (transpulmonaler Druck)</td>
+      <td>Nur LOINC <code class="language-plaintext highlighter-rouge">60827-3</code></td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Die Codes kennzeichnen Konzepte; ihre Namen belegen nicht, welchen Druck ein Gerät zur Berechnung verwendet. Vor der Profilzuordnung müssen ursprüngliche Messgröße, Druckbasis und Berechnungsverfahren geprüft werden. Die Profile schreiben keinen bestimmten Berechnungsalgorithmus vor. Eine Geräteanzeige „Lungencompliance“ allein belegt keine isolierte pulmonale Messung. Ein bekanntes Verfahren soll in <code class="language-plaintext highlighter-rouge">method</code>, verfügbare zugrunde liegende Beobachtungen sollen in <code class="language-plaintext highlighter-rouge">derivedFrom</code> dokumentiert werden.</p>
+
+<p>Beide neuen Profile beschreiben dynamische Messungen, keine statische Compliance. Sie erlauben genau einen Quantity-Wert in <code class="language-plaintext highlighter-rouge">mL/cm[H2O]</code> oder <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>, niemals beides. Zusätzliche Messcodierungen einschließlich IEEE <code class="language-plaintext highlighter-rouge">151692</code> und <code class="language-plaintext highlighter-rouge">152600</code> sind ausgeschlossen. Insbesondere wird IEEE <code class="language-plaintext highlighter-rouge">151692</code> nicht als exakt gleichbedeutend behandelt: Die Ref-ID verweist auf dynamische Lungencompliance, die Definition auf transthorakalen Druck und die gebräuchliche Bezeichnung auf Thoraxcompliance. Die von LOINC aufgeführten IEEE-Beziehungen lösen diesen Widerspruch allein nicht auf.</p>
+
+<h2 id="bestandsdaten-und-migration">Bestandsdaten und Migration</h2>
+
+<p>Das <a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html">bisherige gemischt kodierte Profil</a> ist als veraltet (<code class="language-plaintext highlighter-rouge">retired</code>) gekennzeichnet. Canonical und bisherige Instanz-Constraints bleiben unverändert, damit bestehende Referenzen erhalten bleiben. Das bisherige Beispiel illustriert Bestandsdaten, keine empfohlene neue Zuordnung.</p>
+
+<p>Aus der Kombination der drei alten Codes darf die ursprüngliche Messgröße nicht abgeleitet werden. Ein Altwert darf weder auf beide neuen Profile dupliziert noch durch bloßes Entfernen der unerwünschten Codes migriert werden. Zuerst müssen Gerätebeschreibung und ursprüngliche Messdokumentation geprüft werden. Ist die Messgröße eindeutig, wird genau das passende neue Profil verwendet. Andernfalls bleibt der historische Datensatz erhalten und die Unsicherheit wird dokumentiert. Neu zugeordnete Beobachtungen werden gegen das ausgewählte Profil validiert.</p>
+
+<p>Für die beiden neuen Profile ist die IEEE-Unklarheit durch den Ausschluss der IEEE-Messcodierungen gelöst. Eine Klärung der IEEE-Terminologiedefinition ist keine Voraussetzung für ihre Nutzung oder Freigabe. Die beiden Profile bleiben Entwürfe zur fachlichen Prüfung.</p>
+
+<p>Quellen: <a href="https://tx.fhir.org/r4/CodeSystem/$lookup?system=http%3A%2F%2Fsnomed.info%2Fsct&amp;code=250823005">SNOMED-CT-Auskunft</a>, <a href="https://loinc.org/60827-3/">LOINC 60827-3</a>, <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/201">Issue #201</a>, <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/206">PR #206</a>.</p>
 
 
 </div>
@@ -786,7 +825,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html">MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung</a>)</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">(Measurement) Device</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2da7162b-f68c-4297-bfd0-09e71c9cda53
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // b14916eb-f0b7-45a4-bd23-15a37aefdfd3
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceK'), 'binding', document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceK-binding').checked, document.getElementById('ppmii-pr-icu-vent-dynamische-komplianceK'));
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1196,7 +1235,7 @@ filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceK'), 'o
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">0</span><span style="opacity: 0.5">..</span><span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#Quantity">Quantity</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">Actual result</span><br/><span style="font-weight:bold">Required Pattern: </span><span style="color: darkgreen">At least the following</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2da7162b-f68c-4297-bfd0-09e71c9cda53
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // b14916eb-f0b7-45a4-bd23-15a37aefdfd3
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceD'), 'binding', document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceD-binding').checked, document.getElementById('ppmii-pr-icu-vent-dynamische-komplianceD'));
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1891,7 +1930,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..*</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">See <a href="http://hl7.org/fhir/R4/observation.html#Observation.referenceRange" title="Observation.referenceRange">referenceRange (Observation)</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Provides guide for interpretation of component result<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2da7162b-f68c-4297-bfd0-09e71c9cda53
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // b14916eb-f0b7-45a4-bd23-15a37aefdfd3
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceS'), 'binding', document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceS-binding').checked, document.getElementById('ppmii-pr-icu-vent-dynamische-komplianceS'));
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2347,7 +2386,7 @@ filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceS'), 'o
     <div id="tabs-json">
       <div id="json">
         <div id="json-inner">
-           // <span style="color: navy; opacity: 0.8">MII PR ICU Dynamische Compliance</span>
+           // <span style="color: navy; opacity: 0.8">MII PR ICU Dynamische Compliance (Legacy)</span>
  {
    "resourceType" : "Observation",
     "<a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html#Observation.id" title="The logical id of the resource, as used in the URL for the resource. Once assigned, this value never changes" class="dict"><span style="text-decoration: underline">id</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#id">id</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Logical id of this artifact</span>
@@ -2857,7 +2896,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..1</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html">MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung</a>)</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">(Measurement) Device</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2da7162b-f68c-4297-bfd0-09e71c9cda53
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // b14916eb-f0b7-45a4-bd23-15a37aefdfd3
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceKA'), 'binding', document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceKA-binding').checked, document.getElementById('ppmii-pr-icu-vent-dynamische-komplianceKA'));
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3266,7 +3305,7 @@ filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceKA'), '
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">0</span><span style="opacity: 0.5">..</span><span style="opacity: 0.5">1</span></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><a style="opacity: 0.5; opacity: 0.5" href="http://hl7.org/fhir/R4/datatypes.html#Quantity">Quantity</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: white; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy"><span style="opacity: 0.5">Actual result</span><br/><span style="font-weight:bold">Required Pattern: </span><span style="color: darkgreen">At least the following</span></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2da7162b-f68c-4297-bfd0-09e71c9cda53
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // b14916eb-f0b7-45a4-bd23-15a37aefdfd3
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceDA'), 'binding', document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceDA-binding').checked, document.getElementById('ppmii-pr-icu-vent-dynamische-komplianceDA'));
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -3958,7 +3997,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">0..*</td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">See <a href="http://hl7.org/fhir/R4/observation.html#Observation.referenceRange" title="Observation.referenceRange">referenceRange (Observation)</a></td>
 <td style="vertical-align: top; text-align : var(--ig-left,left); background-color: #F7F7F7; border: 0px #F0F0F0 solid; padding:0px 4px 0px 4px" class="hierarchy">Provides guide for interpretation of component result<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 2da7162b-f68c-4297-bfd0-09e71c9cda53
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // b14916eb-f0b7-45a4-bd23-15a37aefdfd3
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceSA'), 'binding', document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceSA-binding').checked, document.getElementById('ppmii-pr-icu-vent-dynamische-komplianceSA'));
 document.getElementById('cbmii-pr-icu-vent-dynamische-komplianceSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -4412,7 +4451,7 @@ filterDesc(document.getElementById('mii-pr-icu-vent-dynamische-komplianceSA'), '
           <b>JSON-Template</b>
         </p>
         <div id="all-json-inner">
-           // <span style="color: navy; opacity: 0.8">MII PR ICU Dynamische Compliance</span>
+           // <span style="color: navy; opacity: 0.8">MII PR ICU Dynamische Compliance (Legacy)</span>
  {
    "resourceType" : "Observation",
     "<a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html#Observation.id" title="The logical id of the resource, as used in the URL for the resource. Once assigned, this value never changes" class="dict"><span style="text-decoration: underline">id</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#id">id</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: navy; opacity: 0.8">Logical id of this artifact</span>
@@ -4617,7 +4656,7 @@ Summary
 
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Wed, Dec 9, 2026 10:34+0000">2026-12-09</span>
+          Erstellt <span title="Tue, Dec 15, 2026 12:18+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -9,14 +9,17 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-arterieller-druck | *Version*:2027.0.0 |
-| Active as of 2026-12-09 | *Computable Name*:MII_PR_ICU_ECT_Arterieller_Druck |
+| Active as of 2026-12-15 | *Computable Name*:MII_PR_ICU_ECT_Arterieller_Druck |
 
  
-Pressure measured in the device in the line that carries blood away from the pump back to the patient (arterial limb) during an extracorporeal procedure. 
+Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient. 
 
 Observation "arterial pressure" is a characteristic of the generic profile for [parameters of extracorporeal procedures (Observation)](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md). See there for more information regarding explanations of the items, or reference of the entries in the FHIR resource to the logical model.
 
-In extracorporeal procedures, the "arterial pressure" describes a pressure measured in the device of a tube leading away from the pump and transporting blood ("leading away limb"), whereas the "venous pressure" describes the path to the pump of the device ("leading towards limb", measurement also takes place in the device). The venous/arterial nomenclature is therefore analogous to the cardiovascular system.
+Both pressures are measured in the device. The meaning of "arterial" and "venous" depends on the procedure and follows the usual device labelling:
+
+* **Extracorporeal gas exchange (e.g. ECMO):** the "venous pressure" is measured in the drainage line from the patient to the pump, the "arterial pressure" in the line returning blood to the patient.
+* **Renal replacement therapy (e.g. haemodialysis, CRRT):** the "arterial pressure" is measured in the access line drawing blood from the patient to the pump, the "venous pressure" in the line returning blood to the patient.
 
 **Usages:**
 
@@ -46,7 +49,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-ect-ar
   "name" : "MII_PR_ICU_ECT_Arterieller_Druck",
   "title" : "MII PR ICU Arterieller Druck",
   "status" : "active",
-  "date" : "2026-12-09T10:34:33+00:00",
+  "date" : "2026-12-15T12:18:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -55,7 +58,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-ect-ar
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Pressure measured in the device in the line that carries blood away from the pump back to the patient (arterial limb) during an extracorporeal procedure.",
+  "description" : "Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

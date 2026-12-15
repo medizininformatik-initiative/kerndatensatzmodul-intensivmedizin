@@ -1,20 +1,43 @@
-# MII PR ICU Dynamische Compliance - MII IG ICU v2027.0.0
+# MII PR ICU Dynamische Compliance (Legacy) - MII IG ICU v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Dynamische Compliance**
+* **MII PR ICU Dynamische Compliance (Legacy)**
 
-## Resource Profile: MII PR ICU Dynamische Compliance 
+## Resource Profile: MII PR ICU Dynamische Compliance (Legacy) 
 
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance | *Version*:2027.0.0 |
-| Active as of 2026-12-09 | *Computable Name*:MII_PR_ICU_VENT_Dynamische_Kompliance |
+| Retired as of 2026-12-15 | *Computable Name*:MII_PR_ICU_VENT_Dynamische_Kompliance |
 
  
-Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow. 
+Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone. 
 
-"Dynamic compliance" is a characteristic of the generic profile for [parameters of ventilation (Observation)](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md). See there for more information regarding explanations of the items, or reference of the entries in the FHIR resource to the Logical Model.
+## Clinical distinction
+
+The replacement profiles are drafts and are omitted from release builds. Their development status and profile pages are available through the [development IG profile overview](https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/branches/dev/en/profiles.html).
+
+These profiles separate two intended measurands:
+
+| | | |
+| :--- | :--- | :--- |
+| Total dynamic compliance | Combined respiratory system (lung and chest wall); pressure basis is across the respiratory system | SNOMED CT`250823005`only |
+| Dynamic lung compliance | Lung alone; pressure basis is across the lung (transpulmonary pressure) | LOINC`60827-3`only |
+
+The codes identify concepts; their names do not prove which pressure a device used. Confirm the source measurement, pressure basis and calculation method before choosing a profile. No particular calculation algorithm is imposed by these profiles. An ordinary ventilator compliance label alone does not establish that isolated pulmonary compliance was measured. Record the known method in `method` and source observations in `derivedFrom` when available.
+
+Both new profiles describe dynamic measurements, not static compliance. They support one Quantity in `mL/cm[H2O]` or `dataAbsentReason`, never both. Additional measurement codings are excluded, including IEEE `151692` and `152600`. In particular, IEEE `151692` is not treated as an exact equivalent: its refid suggests dynamic lung compliance, while its definition refers to transthoracic pressure and its common term is thoracic compliance. LOINC lists IEEE relationships, but this alone does not resolve that definitional ambiguity.
+
+## Existing data and migration
+
+The [former mixed-coded profile](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md) is retired. Its canonical and historical instance constraints remain unchanged so existing references are retained. The legacy example illustrates historical data, not a recommended new mapping.
+
+Do not infer the original measurand from the three mixed legacy codings, copy a legacy value to both new profiles, or simply delete the unwanted codings. Check the original device documentation and measurement record. Choose exactly the appropriate new profile once the measurand is known; otherwise retain the legacy record and document the uncertainty. Validate newly mapped observations against the selected profile.
+
+For the two new profiles, the IEEE ambiguity is resolved by excluding IEEE measurement codings. Clarification of the IEEE terminology definition is not a prerequisite for their use or approval. The two profiles remain drafts pending clinical review.
+
+Sources: [SNOMED CT lookup](https://tx.fhir.org/r4/CodeSystem/$lookup?system=http%3A%2F%2Fsnomed.info%2Fsct&code=250823005), [LOINC 60827-3](https://loinc.org/60827-3/), [issue #201](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/201), [PR #206](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/206).
 
 **Usages:**
 
@@ -42,9 +65,9 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-d
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance",
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance",
-  "title" : "MII PR ICU Dynamische Compliance",
-  "status" : "active",
-  "date" : "2026-12-09T10:34:33+00:00",
+  "title" : "MII PR ICU Dynamische Compliance (Legacy)",
+  "status" : "retired",
+  "date" : "2026-12-15T12:18:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -53,7 +76,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-d
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow.",
+  "description" : "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

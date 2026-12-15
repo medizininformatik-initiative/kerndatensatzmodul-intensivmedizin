@@ -65,7 +65,7 @@
   <name value="MII_PR_ICU_MUV_Ideales_Koerpergewicht"/>
   <title value="MII PR ICU MUV Ideales Koerpergewicht"/>
   <status value="draft"/>
-  <date value="2026-12-09T10:34:33+00:00"/>
+  <date value="2026-12-15T12:18:47+00:00"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -74,7 +74,7 @@
       <value value="https://www.medizininformatik-initiative.de/"/>
     </telecom>
   </contact>
-  <description value="Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight."/>
+  <description value="Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

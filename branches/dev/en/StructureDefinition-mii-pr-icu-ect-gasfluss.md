@@ -9,12 +9,12 @@
 | | |
 | :--- | :--- |
 | *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-gasfluss | *Version*:2027.0.0 |
-| Active as of 2026-12-09 | *Computable Name*:MII_PR_ICU_ECT_Gasfluss |
+| Active as of 2026-12-15 | *Computable Name*:MII_PR_ICU_ECT_Gasfluss |
 
  
-Flow of fresh gas (sweep gas) through the oxygenator of an extracorporeal gas exchange. 
+Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange. 
 
-Observation "Oxygen gas flow" is a characteristic of the generic profile for [parameters of extracorporeal procedures (Observation)](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md). See there for more information regarding explanations of the items, or reference of the entries in the FHIR resource to the logical model.
+Observation "gas flow" (sweep gas: oxygen or an air/oxygen blend) is a characteristic of the generic profile for [parameters of extracorporeal procedures (Observation)](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md). See there for more information regarding explanations of the items, or reference of the entries in the FHIR resource to the logical model.
 
 **Usages:**
 
@@ -44,7 +44,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-ect-ga
   "name" : "MII_PR_ICU_ECT_Gasfluss",
   "title" : "MII PR ICU Gasfluss",
   "status" : "active",
-  "date" : "2026-12-09T10:34:33+00:00",
+  "date" : "2026-12-15T12:18:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -53,7 +53,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-ect-ga
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Flow of fresh gas (sweep gas) through the oxygenator of an extracorporeal gas exchange.",
+  "description" : "Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

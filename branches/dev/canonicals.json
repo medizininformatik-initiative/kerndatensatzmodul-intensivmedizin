@@ -615,6 +615,13 @@
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance"
 },
 {
+  "id" : "mii-pr-icu-vent-dynamische-lungencompliance",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance",
+  "version" : "2027.0.0",
+  "name" : "MII_PR_ICU_VENT_Dynamische_Lungencompliance"
+},
+{
   "id" : "mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss",
@@ -760,6 +767,13 @@
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontanes-mechanisches-atemzugvolumen-waehrend-beatmung",
   "version" : "2027.0.0",
   "name" : "MII_PR_ICU_VENT_Spontanes_Plus_Mechanisches_Atemzugvolumen"
+},
+{
+  "id" : "mii-pr-icu-vent-totale-dynamische-compliance",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance",
+  "version" : "2027.0.0",
+  "name" : "MII_PR_ICU_VENT_Totale_Dynamische_Compliance"
 },
 {
   "id" : "mii-pr-icu-vent-unterstuetzungsdruck-beatmung",

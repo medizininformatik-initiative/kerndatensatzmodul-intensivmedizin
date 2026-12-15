@@ -58,7 +58,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 
 | | |
 | :--- | :--- |
-| [ MII PR ICU Arterieller Druck  ](StructureDefinition-mii-pr-icu-ect-arterieller-druck.md) | Pressure measured in the device in the line that carries blood away from the pump back to the patient (arterial limb) during an extracorporeal procedure. |
+| [ MII PR ICU Arterieller Druck  ](StructureDefinition-mii-pr-icu-ect-arterieller-druck.md) | Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient. |
 | [ MII PR ICU Atemwegsdruck Bei Mittlerem Expiratorischem Gasfluss  ](StructureDefinition-mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss.md) | Airway pressure on the ventilator measured at mean expiratory gas flow. |
 | [ MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss  ](StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.md) | Airway pressure on a ventilator measured at zero inspiratory gas flow. |
 | [ MII PR ICU Atemzugvolumen Einstellung  ](StructureDefinition-mii-pr-icu-vent-atemzugvolumen-einstellung.md) | Tidal volume set on the ventilator: the volume of gas to be delivered with each mechanical breath. |
@@ -81,7 +81,8 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung  ](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.md) | A metric of a ventilator that states whether a ventilation parameter was set on the device or measured by it. It links a ventilation Observation to the device that produced it. |
 | [ MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahren  ](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.md) | A metric of a device for an extracorporeal procedure that states whether a parameter was set on the device or measured by it. It links an Observation of the procedure to the device that produced it. |
 | [ MII PR ICU Druckdifferenz Beatmung  ](StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.md) | Difference between the upper and lower airway pressure during a ventilator breath, for example between peak or plateau pressure and PEEP. |
-| [ MII PR ICU Dynamische Compliance  ](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md) | Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow. |
+| [ MII PR ICU Dynamische Compliance (Legacy)  ](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md) | Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone. |
+| [ MII PR ICU Dynamische Lungencompliance  ](StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.md) | Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis. |
 | [ MII PR ICU Eingestellter Inspiratorischer Gasfluss  ](StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.md) | Inspiratory gas flow set on the ventilator. |
 | [ MII PR ICU Einstellung Ausatmungszeit Beatmung  ](StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.md) | Expiratory time set on the ventilator: the duration of the expiratory phase of a mechanical breath. |
 | [ MII PR ICU Einstellung Einatmungszeit Beatmung  ](StructureDefinition-mii-pr-icu-vent-einstellung-einatmungszeit-beatmung.md) | Inspiratory time set on the ventilator: the duration of the inspiratory phase of a mechanical breath. |
@@ -90,7 +91,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR ICU Exspiratorischer Gasfluss  ](StructureDefinition-mii-pr-icu-vent-exspiratorischer-gasfluss.md) | Expiratory gas flow in the airway measured by the ventilator. |
 | [ MII PR ICU Exspiratorischer Sauerstoffpartialdruck  ](StructureDefinition-mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck.md) | Partial pressure of oxygen in the exhaled gas. |
 | [ MII PR ICU Extrakorporales Verfahren  ](StructureDefinition-mii-pr-icu-extrakorporales-verfahren.md) | An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, haemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles. |
-| [ MII PR ICU Gasfluss  ](StructureDefinition-mii-pr-icu-ect-gasfluss.md) | Flow of fresh gas (sweep gas) through the oxygenator of an extracorporeal gas exchange. |
+| [ MII PR ICU Gasfluss  ](StructureDefinition-mii-pr-icu-ect-gasfluss.md) | Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange. |
 | [ MII PR ICU Haemodialyse Blutfluss  ](StructureDefinition-mii-pr-icu-ect-haemodialyse-blutfluss.md) | Blood flow through the extracorporeal circuit during haemodialysis. |
 | [ MII PR ICU Horowitz In Arteriellem Blut  ](StructureDefinition-mii-pr-icu-vent-horowitz-in-arteriellem-blut.md) | Horowitz index (oxygenation index): the arterial oxygen partial pressure divided by the inspiratory oxygen fraction (PaO2/FiO2). |
 | [ MII PR ICU Inspiratorische Sauerstofffraktion  ](StructureDefinition-mii-pr-icu-vent-inspiratorische-sauerstofffraktion.md) | Inspiratory oxygen fraction (FiO2): the proportion of oxygen in the inspired gas. |
@@ -107,7 +108,7 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR ICU MUV Geburtsgewicht  ](StructureDefinition-mii-pr-icu-muv-geburtsgewicht.md) | Body weight measured at birth, expressed in grams. The effective time refers to the birth-weight measurement, even when documented later. |
 | [ MII PR ICU MUV Herzfrequenz  ](StructureDefinition-mii-pr-icu-muv-herzfrequenz.md) |  |
 | [ MII PR ICU MUV Herzzeitvolumen  ](StructureDefinition-mii-pr-icu-muv-herzzeitvolumen.md) | Cardiac output: the volume of blood the heart pumps per minute. |
-| [ MII PR ICU MUV Ideales Koerpergewicht  ](StructureDefinition-mii-pr-icu-muv-ideales-koerpergewicht.md) | Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight. |
+| [ MII PR ICU MUV Ideales Koerpergewicht  ](StructureDefinition-mii-pr-icu-muv-ideales-koerpergewicht.md) | Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight. |
 | [ MII PR ICU MUV Intrakranieller Druck (ICP)  ](StructureDefinition-mii-pr-icu-muv-intrakranieller-druck.md) | Intracranial pressure (ICP): the pressure inside the skull. |
 | [ MII PR ICU MUV Koerpergewicht  ](StructureDefinition-mii-pr-icu-muv-koerpergewicht.md) | Body weight of the patient. |
 | [ MII PR ICU MUV Koerpergewicht Perzentil (altersabhaengig)  ](StructureDefinition-mii-pr-icu-muv-koerpergewicht-perzentil.md) | Body weight of a child expressed as a percentile for age, compared with a reference population. |
@@ -148,8 +149,9 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen  ](StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.md) | Tidal volume of spontaneous and mechanical breaths together during ventilation. |
 | [ MII PR ICU Substituatfluss  ](StructureDefinition-mii-pr-icu-ect-substituatfluss.md) | Flow rate of the substitution fluid given during a renal replacement procedure such as haemofiltration. |
 | [ MII PR ICU Substituatvolumen  ](StructureDefinition-mii-pr-icu-ect-substituatvolumen.md) | Volume of substitution fluid given during a renal replacement procedure such as haemofiltration. |
+| [ MII PR ICU Totale Dynamische Compliance  ](StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.md) | Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed. |
 | [ MII PR ICU Unterstuetzungsdruck Beatmung  ](StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.md) | Pressure support set on the ventilator: the pressure above PEEP with which spontaneous breaths are supported. |
-| [ MII PR ICU Venoeser Druck  ](StructureDefinition-mii-pr-icu-ect-venoeser-druck.md) | Pressure measured in the device in the line that carries blood from the patient to the pump (venous limb) during an extracorporeal procedure. |
+| [ MII PR ICU Venoeser Druck  ](StructureDefinition-mii-pr-icu-ect-venoeser-druck.md) | Pressure measured in the device in the venous limb of an extracorporeal circuit: in extracorporeal gas exchange the line draining blood from the patient, in renal replacement therapy the line returning blood to the patient. |
 | [ MII PR ICU Zeitverhaeltnis Ein Ausatmung  ](StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.md) | Inspiration to expiration time ratio (I:E ratio) of a ventilator breath. |
 
 ### Terminology: Value Sets 
@@ -346,7 +348,8 @@ These are example instances that show what data produced and consumed by systems
 | [ Vent Beatmungszeit Auf Hohem Druck  ](Observation-mii-exa-icu-vent-beatmungszeit-auf-hohem-druck.md) | Beispiel: MII PR ICU Beatmungszeit Hohem Druck |
 | [ Vent Beatmungszeit Auf Niedrigem Druck  ](Observation-mii-exa-icu-vent-beatmungszeit-auf-niedrigem-druck.md) | Beispiel: MII PR ICU Beatmungszeit Niedrigem Druck |
 | [ Vent Druckdifferenz Beatmung  ](Observation-mii-exa-icu-vent-druckdifferenz-beatmung.md) | Beispiel: MII PR ICU Druckdifferenz Beatmung |
-| [ Vent Dynamische Compliance  ](Observation-mii-exa-icu-vent-dynamische-kompliance.md) | Beispiel: MII PR ICU Dynamische Compliance |
+| [ Vent Dynamische Compliance  ](Observation-mii-exa-icu-vent-dynamische-kompliance.md) | Beispiel: MII PR ICU Dynamische Compliance (Legacy) |
+| [ Vent Dynamische Lungencompliance  ](Observation-mii-exa-icu-vent-dynamische-lungencompliance.md) | Beispiel: MII PR ICU Dynamische Lungencompliance |
 | [ Vent Eingestellte Parameter Beatmung  ](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.md) | Beispiel: MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung |
 | [ Vent Eingestellter Inspiratorischer Gasfluss  ](Observation-mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss.md) | Beispiel: MII PR ICU Eingestellter Inspiratorischer Gasfluss |
 | [ Vent Einstellung Ausatmungszeit Beatmung  ](Observation-mii-exa-icu-vent-einstellung-ausatmungszeit-beatmung.md) | Beispiel: MII PR ICU Einstellung Ausatmungszeit Beatmung |
@@ -371,6 +374,7 @@ These are example instances that show what data produced and consumed by systems
 | [ Vent Spontane Mechanische Atemfrequenz Beatmet  ](Observation-mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet.md) | Beispiel: MII PR ICU Spontane Mechanische Atemfrequenz Beatmet |
 | [ Vent Spontanes Atemzugvolumen  ](Observation-mii-exa-icu-vent-spontanes-atemzugvolumen.md) | Beispiel: MII PR ICU Spontanes Atemzugvolumen |
 | [ Vent Spontanes Plus Mechanisches Atemzugvolumen  ](Observation-mii-exa-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.md) | Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen |
+| [ Vent Totale Dynamische Compliance  ](Observation-mii-exa-icu-vent-totale-dynamische-compliance.md) | Beispiel: MII PR ICU Totale Dynamische Compliance |
 | [ Vent Unterstuetzungsdruck Beatmung  ](Observation-mii-exa-icu-vent-unterstuetzungsdruck-beatmung.md) | Beispiel: MII PR ICU Unterstuetzungsdruck Beatmung |
 | [ Vent Zeitverhaeltnis Ein Ausatmung  ](Observation-mii-exa-icu-vent-zeitverhaeltnis-ein-ausatmung.md) | Beispiel: MII PR ICU Zeitverhaeltnis Ein Ausatmung |
 

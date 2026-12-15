@@ -2094,7 +2094,7 @@
         "reference" : "StructureDefinition/mii-pr-icu-ect-arterieller-druck"
       },
       "name" : "MII PR ICU Arterieller Druck",
-      "description" : "Pressure measured in the device in the line that carries blood away from the pump back to the patient (arterial limb) during an extracorporeal procedure.",
+      "description" : "Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient.",
       "exampleBoolean" : false
     },
     {
@@ -2381,8 +2381,20 @@
       "reference" : {
         "reference" : "StructureDefinition/mii-pr-icu-vent-dynamische-kompliance"
       },
-      "name" : "MII PR ICU Dynamische Compliance",
-      "description" : "Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow.",
+      "name" : "MII PR ICU Dynamische Compliance (Legacy)",
+      "description" : "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance"
+      },
+      "name" : "MII PR ICU Dynamische Lungencompliance",
+      "description" : "Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis.",
       "exampleBoolean" : false
     },
     {
@@ -2490,7 +2502,7 @@
         "reference" : "StructureDefinition/mii-pr-icu-ect-gasfluss"
       },
       "name" : "MII PR ICU Gasfluss",
-      "description" : "Flow of fresh gas (sweep gas) through the oxygenator of an extracorporeal gas exchange.",
+      "description" : "Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange.",
       "exampleBoolean" : false
     },
     {
@@ -2789,7 +2801,7 @@
         "reference" : "StructureDefinition/mii-pr-icu-muv-ideales-koerpergewicht"
       },
       "name" : "MII PR ICU MUV Ideales Koerpergewicht",
-      "description" : "Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight.",
+      "description" : "Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight.",
       "exampleBoolean" : false
     },
     {
@@ -3217,6 +3229,18 @@
         "valueString" : "StructureDefinition:resource"
       }],
       "reference" : {
+        "reference" : "StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance"
+      },
+      "name" : "MII PR ICU Totale Dynamische Compliance",
+      "description" : "Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      }],
+      "reference" : {
         "reference" : "StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung"
       },
       "name" : "MII PR ICU Unterstuetzungsdruck Beatmung",
@@ -3232,7 +3256,7 @@
         "reference" : "StructureDefinition/mii-pr-icu-ect-venoeser-druck"
       },
       "name" : "MII PR ICU Venoeser Druck",
-      "description" : "Pressure measured in the device in the line that carries blood from the patient to the pump (venous limb) during an extracorporeal procedure.",
+      "description" : "Pressure measured in the device in the venous limb of an extracorporeal circuit: in extracorporeal gas exchange the line draining blood from the patient, in renal replacement therapy the line returning blood to the patient.",
       "exampleBoolean" : false
     },
     {
@@ -4916,7 +4940,19 @@
         "reference" : "Observation/mii-exa-icu-vent-dynamische-kompliance"
       },
       "name" : "Vent Dynamische Compliance",
-      "description" : "Beispiel: MII PR ICU Dynamische Compliance",
+      "description" : "Beispiel: MII PR ICU Dynamische Compliance (Legacy)",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-vent-dynamische-lungencompliance"
+      },
+      "name" : "Vent Dynamische Lungencompliance",
+      "description" : "Beispiel: MII PR ICU Dynamische Lungencompliance",
       "exampleBoolean" : true
     },
     {
@@ -5205,6 +5241,18 @@
       },
       "name" : "Vent Spontanes Plus Mechanisches Atemzugvolumen",
       "description" : "Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-vent-totale-dynamische-compliance"
+      },
+      "name" : "Vent Totale Dynamische Compliance",
+      "description" : "Beispiel: MII PR ICU Totale Dynamische Compliance",
       "exampleBoolean" : true
     },
     {

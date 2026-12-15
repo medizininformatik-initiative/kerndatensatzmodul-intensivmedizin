@@ -578,7 +578,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Pressure measured in the device in the line that carries blood away from the pump back to the patient (arterial limb) during an extracorporeal procedure.</p>
+<p>Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient.</p>
 </td>
          </tr>
          <tr>
@@ -849,12 +849,24 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             <td style="column-width:30%">
                <a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html"
                   title="StructureDefinition/mii-pr-icu-vent-dynamische-kompliance">
-                  <span title="StructureDefinition/mii-pr-icu-vent-dynamische-kompliance">MII PR ICU Dynamische Compliance
+                  <span title="StructureDefinition/mii-pr-icu-vent-dynamische-kompliance">MII PR ICU Dynamische Compliance (Legacy)
 </span>
                </a>
             </td>
             <td>
-<p>Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow.</p>
+<p>Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html"
+                  title="StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance">
+                  <span title="StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance">MII PR ICU Dynamische Lungencompliance
+</span>
+               </a>
+            </td>
+            <td>
+<p>Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis.</p>
 </td>
          </tr>
          <tr>
@@ -962,7 +974,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Flow of fresh gas (sweep gas) through the oxygenator of an extracorporeal gas exchange.</p>
+<p>Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange.</p>
 </td>
          </tr>
          <tr>
@@ -1166,7 +1178,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                </a>
             </td>
             <td>
-<p>Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight.</p>
+<p>Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight.</p>
 </td>
          </tr>
          <tr>
@@ -1654,6 +1666,18 @@ Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html"
+                  title="StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance">
+                  <span title="StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance">MII PR ICU Totale Dynamische Compliance
+</span>
+               </a>
+            </td>
+            <td>
+<p>Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.html"
                   title="StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung">
                   <span title="StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung">MII PR ICU Unterstuetzungsdruck Beatmung
@@ -1673,7 +1697,7 @@ Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.
                </a>
             </td>
             <td>
-<p>Pressure measured in the device in the line that carries blood from the patient to the pump (venous limb) during an extracorporeal procedure.</p>
+<p>Pressure measured in the device in the venous limb of an extracorporeal circuit: in extracorporeal gas exchange the line draining blood from the patient, in renal replacement therapy the line returning blood to the patient.</p>
 </td>
          </tr>
          <tr>
@@ -3809,7 +3833,19 @@ Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.
                </a>
             </td>
             <td>
-<p>Beispiel: MII PR ICU Dynamische Compliance</p>
+<p>Beispiel: MII PR ICU Dynamische Compliance (Legacy)</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Observation-mii-exa-icu-vent-dynamische-lungencompliance.html"
+                  title="Observation/mii-exa-icu-vent-dynamische-lungencompliance">
+                  <span title="Observation/mii-exa-icu-vent-dynamische-lungencompliance">Vent Dynamische Lungencompliance
+</span>
+               </a>
+            </td>
+            <td>
+<p>Beispiel: MII PR ICU Dynamische Lungencompliance</p>
 </td>
          </tr>
          <tr>
@@ -4102,6 +4138,18 @@ Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="Observation-mii-exa-icu-vent-totale-dynamische-compliance.html"
+                  title="Observation/mii-exa-icu-vent-totale-dynamische-compliance">
+                  <span title="Observation/mii-exa-icu-vent-totale-dynamische-compliance">Vent Totale Dynamische Compliance
+</span>
+               </a>
+            </td>
+            <td>
+<p>Beispiel: MII PR ICU Totale Dynamische Compliance</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="Observation-mii-exa-icu-vent-unterstuetzungsdruck-beatmung.html"
                   title="Observation/mii-exa-icu-vent-unterstuetzungsdruck-beatmung">
                   <span title="Observation/mii-exa-icu-vent-unterstuetzungsdruck-beatmung">Vent Unterstuetzungsdruck Beatmung
@@ -4176,7 +4224,7 @@ Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.
 
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Wed, Dec 9, 2026 10:34+0000">2026-12-09</span>
+          Erstellt <span title="Tue, Dec 15, 2026 12:18+0000">2026-12-15</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
