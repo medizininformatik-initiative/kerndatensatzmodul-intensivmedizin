@@ -59,6 +59,7 @@
 <a href="StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.html">Beatmungszeit Niedrigem Druck</a>
 <a href="StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.html">Druckdifferenz Beatmung</a>
 <a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html">Dynamische Compliance (Legacy)</a>
+<a href="StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html">Dynamische Lungencompliance</a>
 <a href="StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.html">Eingestellter Inspiratorischer Gasfluss</a>
 <a href="StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.html">Einstellung Ausatmungszeit Beatmung</a>
 <a href="StructureDefinition-mii-pr-icu-vent-einstellung-einatmungszeit-beatmung.html">Einstellung Einatmungszeit Beatmung</a>
@@ -80,14 +81,13 @@
 <a href="StructureDefinition-mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet.html">Spontane Mechanische Atemfrequenz Beatmet</a>
 <a href="StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.html">Spontanes Atemzugvolumen</a>
 <a href="StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.html">Spontanes Plus Mechanisches Atemzugvolumen</a>
-<a href="StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html">Dynamische Lungencompliance</a>
 <a href="StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html">Totale Dynamische Compliance</a>
 <a href="StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.html">Unterstuetzungsdruck Beatmung</a>
 <a href="StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.html">Zeitverhaeltnis Ein Ausatmung</a>
 </div>
 </div></details>
 <details>
-<summary>Balances<span class="cnt">6</span></summary><div class="body">
+<summary>Balances<span class="cnt">7</span></summary><div class="body">
 <div class="items">
 <a href="StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss.html">Einfuhr Eiweiß</a>
 <a href="StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.html">Einfuhr Fett</a>
@@ -95,14 +95,16 @@
 <a href="StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.html">Einfuhr Kohlenhydrate</a>
 <a href="StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.html">Ernährung Generisch</a>
 <a href="StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.html">Kalorienbedarf pro Tag</a>
+<a href="StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.html">Kalorienziel pro Tag</a>
 </div>
 </div></details>
 <details>
-<summary>Monitoring and vital signs (module-owned)<span class="cnt">19</span></summary><div class="body">
+<summary>Monitoring and vital signs (module-owned)<span class="cnt">20</span></summary><div class="body">
 <p class="generic"><b>Generic:</b> <a href="StructureDefinition-mii-pr-icu-monitoring-und-vitaldaten.html">Monitoring und Vitaldaten</a></p>
 <div class="items">
 <a href="StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.html">Arterieller Blutdruck</a>
 <a href="StructureDefinition-mii-pr-icu-muv-atemfrequenz.html">Atemfrequenz</a>
+<a href="StructureDefinition-mii-pr-icu-muv-bmi.html">Body Mass Index</a>
 <a href="StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie.html">Energieverbrauch Indirekte Kalorimetrie</a>
 <a href="StructureDefinition-mii-pr-icu-muv-geburtsgewicht.html">Geburtsgewicht</a>
 <a href="StructureDefinition-mii-pr-icu-muv-herzfrequenz.html">Herzfrequenz</a>
