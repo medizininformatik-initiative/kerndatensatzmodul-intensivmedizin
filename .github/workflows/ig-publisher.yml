@@ -389,8 +389,12 @@ jobs:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
           # @190a3a18). Inert on the tx.fhir.org fallback path.
+          # -trust-template: publisher 3.x refuses a local template that ships
+          # scripts (.js) until it is trusted. ig-template/ is this repo's
+          # vendored, drift-checked mirror, so trust exactly that folder.
           java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -ig ig.ini -tx "${TX_URL}" \
-            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
+            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json" \
+            -trust-template "${GITHUB_WORKSPACE}/ig-template"
           test -s output/index.html
           jq empty output/qa.json
 
