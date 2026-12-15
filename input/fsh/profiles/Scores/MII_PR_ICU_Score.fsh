@@ -9,7 +9,7 @@ Description: "Parent profile for ICU scoring systems. Scores are represented as 
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"
 * ^version = "2026.0.0"
-* ^status = #draft
+* ^status = #active
 * ^abstract = true
 
 * obeys mii-icu-val-xor-dar and mii-icu-enc-or-sub and mii-icu-comp-xor-val

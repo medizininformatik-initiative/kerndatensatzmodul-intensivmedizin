@@ -8,7 +8,7 @@ Description: "Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonv
 * component 0..0
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-comfort-b"
 * ^version = "2027.0.0"
-* ^status = #draft
+* ^status = #active
 
 // Kein SNOMED/LOINC-Code fuer COMFORT-B bekannt -> sct/loinc-Slices aus Basis bleiben leer
 * code.coding ^slicing.rules = #open

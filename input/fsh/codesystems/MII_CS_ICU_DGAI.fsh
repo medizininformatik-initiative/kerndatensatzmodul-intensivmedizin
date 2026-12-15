@@ -1,12 +1,12 @@
 CodeSystem: MII_CS_ICU_DGAI
 Id: mii-cs-icu-dgai
 Title: "MII CS ICU DGAI"
-Description: "Placeholder codes for intensive care concepts without an established international code (drafts only)."
+Description: "Module-specific codes for intensive care concepts without an established international code. Individual profiles using these codes have their own publication status."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 * ^content = #complete
 * ^caseSensitive = true
 
@@ -17,7 +17,7 @@ Description: "Placeholder codes for intensive care concepts without an establish
 * #ped-cbs "pediatric COMFORT-B-Scale" "COMFORT-Behavior Scale (COMFORT-B)"
 * #ped-kuss "pediatric KUSS" "Child discomfort and pain scale (KUSS)"
 * #ped-sos "pediatric SOS" """Sophia Observation withdrawal Symptoms-scale (SOS). This profile covers withdrawal symptoms.
-For pediatric delirium use MII_PR_ICU_Score_SOS_PD."""
+Pediatric delirium requires a separate assessment; it is not represented by this withdrawal score."""
 
 * #ped-sos-pd "pediatric SOS-PD" """Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium (SOS-PD).
 This profile covers only the pediatric delirium assessment score, although the instrument also includes SOS.

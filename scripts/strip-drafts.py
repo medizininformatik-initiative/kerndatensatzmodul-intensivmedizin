@@ -84,8 +84,9 @@ def main():
             drop_examples.append((f, f"{d['resourceType']}/{d['id']}"))
 
     # 4. Intro-/Notes-Seiten
-    drop_intro = [p for i in sorted(sd_ids) for dd in INTRO_DIRS
-                  for p in glob.glob(f'{dd}/StructureDefinition-{i}-*.md')]
+    # Generic ids can prefix child ids, so overlapping globs may find a page twice.
+    drop_intro = sorted({p for i in sorted(sd_ids) for dd in INTRO_DIRS
+                         for p in glob.glob(f'{dd}/StructureDefinition-{i}-*.md')})
 
     # 5. SupportProfile-Zeilen (CapabilityStatement) zu entfernten Profilen
     keep = [f for f in glob.glob('input/fsh/**/*.fsh', recursive=True) if f not in drop_files]

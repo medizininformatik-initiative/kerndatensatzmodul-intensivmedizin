@@ -13,7 +13,7 @@ examples.
 > **Written during migration - review before release.** List generated from the build (the source carried no narrative here).
 {: .ig-highlight .ig-highlight-blue}
 
-The module ships **167 examples** (at least one per profile family, incl. complete ventilation, balance, ECT, monitoring, examination and score chains). Every example is listed on the [artifacts summary](artifacts.html) under its profile, and each profile page lists its own examples in the *Examples* section.
+The module ships **168 examples** (at least one per profile family, incl. complete ventilation, balance, ECT, monitoring, examination and score chains). Every example is listed on the [artifacts summary](artifacts.html) under its profile, and each profile page lists its own examples in the *Examples* section.
 
 <!-- BEGIN generiert: scripts/gen-examples-page.py -->
 
@@ -114,12 +114,13 @@ The module ships **167 examples** (at least one per profile family, incl. comple
 | [Bilanz Kalorienbedarf Pro Tag](Observation-mii-exa-icu-bilanz-kalorienbedarf-pro-tag.html) | [MII PR ICU Bilanz Kalorienbedarf pro Tag](StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.html) |
 | [Bilanz Tagesbilanz Fluessigkeit](Observation-mii-exa-icu-bilanz-tagesbilanz-fluessigkeit.html) | [MII PR ICU Bilanz Tagesbilanz Fluessigkeit](extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html) (ISiK) |
 
-#### Monitoring and vital signs (58)
+#### Monitoring and vital signs (60)
 
 | Example | illustrates profile |
 |---|---|
 | [Muv Arterieller Blutdruck](Observation-mii-exa-icu-muv-arterieller-blutdruck.html) | [MII PR ICU MUV Arterieller Blutdruck](StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.html) |
 | [Muv Atemfrequenz](Observation-mii-exa-icu-muv-atemfrequenz.html) | [MII PR ICU MUV Atemfrequenz](StructureDefinition-mii-pr-icu-muv-atemfrequenz.html) |
+| [Muv Bmi](Observation-mii-exa-icu-muv-bmi.html) | [MII PR ICU MUV Body Mass Index](StructureDefinition-mii-pr-icu-muv-bmi.html) |
 | [Muv Energieverbrauch Indirekte Kalorimetrie](Observation-mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie.html) | [MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie](StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie.html) |
 | [Muv Geburtsgewicht](Observation-mii-exa-icu-muv-geburtsgewicht.html) | [MII PR ICU MUV Geburtsgewicht](StructureDefinition-mii-pr-icu-muv-geburtsgewicht.html) |
 | [Muv Herzfrequenz](Observation-mii-exa-icu-muv-herzfrequenz.html) | [MII PR ICU MUV Herzfrequenz](StructureDefinition-mii-pr-icu-muv-herzfrequenz.html) |
@@ -153,6 +154,7 @@ The module ships **167 examples** (at least one per profile family, incl. comple
 | [Muv Koerpertemperatur Trommelfell](Observation-mii-exa-icu-muv-koerpertemperatur-trommelfell.html) | [SD MII ICU Koerpertemperatur Trommelfell](extern-sd-mii-icu-koerpertemperatur-trommelfell.html) (ISiK) |
 | [Muv Koerpertemperatur Unter Der Zunge](Observation-mii-exa-icu-muv-koerpertemperatur-unter-der-zunge.html) | [SD MII ICU Koerpertemperatur unter der Zunge](extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html) (ISiK) |
 | [Muv Koerpertemperatur Vaginal](Observation-mii-exa-icu-muv-koerpertemperatur-vaginal.html) | [SD MII ICU Koerpertemperatur vaginal](extern-sd-mii-icu-koerpertemperatur-vaginal.html) (ISiK) |
+| [Muv Kohlendioxid Produktion](Observation-mii-exa-icu-muv-kohlendioxid-produktion.html) | [MII PR ICU MUV Kohlendioxid Produktion](StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.html) |
 | [Muv Kopfumfang](Observation-mii-exa-icu-muv-kopfumfang.html) | [MII PR ICU MUV Kopfumfang](StructureDefinition-mii-pr-icu-muv-kopfumfang.html) |
 | [Muv Linksatrialer Druck](Observation-mii-exa-icu-muv-linksatrialer-druck.html) | [SD MII ICU Linksatrialer Druck](extern-sd-mii-icu-linksatrialer-druck.html) (ISiK) |
 | [Muv Linksventri Herzzeitvolumen Durch Indikatorverd](Observation-mii-exa-icu-muv-linksventri-herzzeitvolumen-durch-indikatorverd.html) | [SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung](extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html) (ISiK) |

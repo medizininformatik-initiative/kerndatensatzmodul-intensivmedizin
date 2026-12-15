@@ -512,6 +512,10 @@ resources:
     name: "Muv Energieverbrauch Indirekte Kalorimetrie"
     description: "Beispiel: MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie"
     exampleBoolean: true
+  Observation/mii-exa-icu-muv-bmi:
+    name: "Muv Bmi"
+    description: "Beispiel: MII PR ICU MUV Body Mass Index"
+    exampleBoolean: true
   Observation/mii-exa-icu-muv-geburtsgewicht:
     name: "Muv Geburtsgewicht"
     description: "Beispiel: MII PR ICU MUV Geburtsgewicht"
@@ -639,6 +643,10 @@ resources:
   Observation/mii-exa-icu-muv-koerpertemperatur-vaginal:
     name: "Muv Koerpertemperatur Vaginal"
     description: "Beispiel: SD MII ICU Koerpertemperatur vaginal"
+    exampleBoolean: true
+  Observation/mii-exa-icu-muv-kohlendioxid-produktion:
+    name: "Muv Kohlendioxid Produktion"
+    description: "Beispiel: MII PR ICU MUV Kohlendioxid Produktion"
     exampleBoolean: true
   Observation/mii-exa-icu-muv-kopfumfang:
     name: "Muv Kopfumfang"
