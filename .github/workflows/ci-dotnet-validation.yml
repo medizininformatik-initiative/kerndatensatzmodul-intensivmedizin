@@ -103,5 +103,8 @@ jobs:
         with:
           committer_name: GitHub Actions Bot
           committer_email: ActionBot@github.com
+          # Checkout already fetched this branch. Avoid fetching ~5 GB of other
+          # branches/tags (including Pages history) merely to commit build output.
+          fetch: 'false'
           add: 'fsh-generated/resources/'
           message: auto-generated FHIR files by GitHub Actions (CI FSH to FHIR)
