@@ -1,11 +1,11 @@
 {
   "resourceType": "CodeSystem",
-  "status": "active",
+  "status": "draft",
   "content": "complete",
   "name": "MII_CS_ICU_DGAI",
   "id": "mii-cs-icu-dgai",
   "title": "MII CS ICU DGAI",
-  "description": "Module-specific codes for intensive care concepts without an established international code. Individual profiles using these codes have their own publication status.",
+  "description": "Placeholder codes for intensive care concepts without an established international code (drafts only).",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai",
   "concept": [
     {
@@ -26,7 +26,7 @@
     {
       "code": "ped-sos",
       "display": "pediatric SOS",
-      "definition": "Sophia Observation withdrawal Symptoms-scale (SOS). This profile covers withdrawal symptoms.\nPediatric delirium requires a separate assessment; it is not represented by this withdrawal score."
+      "definition": "Sophia Observation withdrawal Symptoms-scale (SOS). This profile covers withdrawal symptoms.\nFor pediatric delirium use MII_PR_ICU_Score_SOS_PD."
     },
     {
       "code": "ped-sos-pd",
@@ -81,7 +81,7 @@
       ]
     }
   ],
-  "experimental": false,
+  "experimental": true,
   "caseSensitive": true,
   "count": 12
 }

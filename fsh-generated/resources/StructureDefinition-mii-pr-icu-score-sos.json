@@ -5,7 +5,7 @@
   "version": "2027.0.0",
   "name": "MII_PR_ICU_Score_SOS",
   "title": "MII PR ICU Score SOS",
-  "status": "active",
+  "status": "draft",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -17,7 +17,7 @@
       ]
     }
   ],
-  "description": "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, die Delirbeurteilung ist ein eigenständiger Anwendungsfall des SOS-PD-Instruments. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
+  "description": "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
