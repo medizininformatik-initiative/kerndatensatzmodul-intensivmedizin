@@ -5,6 +5,8 @@
 
 ## Profile
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Interaktive Profilübersicht
 
 ℹ️ Die Basisprofile der Familie **Monitoring und Vitaldaten** werden im gematik-Package `de.gematik.isik 6.0.0` gepflegt — die vollständige, versionsgenaue Liste steht unten in der bernsteinfarbenen Sektion [ISiK-gehostete Profile](#isik-hosted-profiles).

@@ -6,6 +6,8 @@
 
 ## Anleitung für Implementierende
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 ### Kompatibilität
 
 Das vorliegende Modul soll im Rahmen von MII-Projekten nutzbare und umfangreiche Profile bereitstellen und darüber hinaus eine Grundlage bieten für tiefer-/weitergehende Profilierungsarbeiten auf dieser Basis. Darüber hinaus soll jedoch im Sinne der Interoperabilität - wo möglich - eine Kompatibilität zu bestehenden nationalen wie internationalen Vorgaben gewährleiset werden.

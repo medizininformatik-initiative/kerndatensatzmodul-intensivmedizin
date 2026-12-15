@@ -6,6 +6,8 @@
 
 ## MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Dies ist eine Ausprägung des generischen Profils zu [Bilanz (Observation)](extern-mii-pr-icu-bilanz.md). Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.
 
 Der Zeitraum, auf den sich die gesamte Flüssigkeitseinfuhr bezieht, muss in `effectivePeriod` dokumentiert werden. Nur wenn dieser Zeitraum unbekannt ist, darf der Feststellungszeitpunkt in `effectiveDateTime` angegeben werden.
