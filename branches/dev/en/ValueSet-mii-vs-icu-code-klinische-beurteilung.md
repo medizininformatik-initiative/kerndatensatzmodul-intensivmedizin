@@ -42,7 +42,7 @@ Clinical assessment questions, including contraindications and current therapy s
   "title" : "MII VS ICU Code Klinische Beurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T12:18:47+00:00",
+  "date" : "2026-12-15T12:52:52+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

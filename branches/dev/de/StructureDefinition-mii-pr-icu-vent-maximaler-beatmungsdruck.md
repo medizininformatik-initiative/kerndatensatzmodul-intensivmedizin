@@ -88,7 +88,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Maximaler_Beatmungsdruck",
   "title" : "MII PR ICU Maximaler Beatmungsdruck",
   "status" : "active",
-  "date" : "2026-12-15T12:18:47+00:00",
+  "date" : "2026-12-15T12:52:52+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

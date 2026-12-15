@@ -48,7 +48,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
   "title" : "MII PR ICU Kategoriale Klinische Beurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T12:18:47+00:00",
+  "date" : "2026-12-15T12:52:52+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
