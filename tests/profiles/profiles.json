@@ -592,6 +592,21 @@
           "source": "invalid/icu-gcs-no-value-or-reason.json",
           "description": "Missing total requires dataAbsentReason",
           "valid": false
+        },
+        {
+          "source": "valid/icu-gcs-additional-component-value-text.json",
+          "description": "Conditional coding completeness preserves CodeableConcept and numeric choice alternatives",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-gcs-additional-component-value-coding.json",
+          "description": "Conditional coding completeness preserves CodeableConcept and numeric choice alternatives",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-gcs-additional-component-value-missing-version.json",
+          "description": "Conditional coding completeness preserves CodeableConcept and numeric choice alternatives",
+          "valid": false
         }
       ]
     },
@@ -667,6 +682,21 @@
           "source": "invalid/icu-sofa-component-quantity.json",
           "description": "SOFA totals and organ subscores must use integer values",
           "valid": false
+        },
+        {
+          "source": "invalid/icu-sofa-component-interpretation-missing-system.json",
+          "description": "Component interpretation inherits coding completeness: system",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-sofa-component-interpretation-missing-code.json",
+          "description": "Component interpretation inherits coding completeness: code",
+          "valid": false
+        },
+        {
+          "source": "valid/icu-sofa-component-complete-interpretation.json",
+          "description": "Complete component interpretation is allowed",
+          "valid": true
         }
       ]
     },
@@ -757,6 +787,31 @@
           "source": "invalid/icu-score-numerische-ratingskala-with-component.json",
           "valid": false,
           "description": "mii-pr-icu-score-numerische-ratingskala: total result only; components prohibited"
+        },
+        {
+          "source": "valid/icu-nrs-optional-concepts-text-only.json",
+          "description": "Optional interpretation and method may remain text-only",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-nrs-complete-interpretation.json",
+          "description": "Complete supplied interpretation coding is valid",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-nrs-interpretation-missing-system.json",
+          "description": "Supplied interpretation coding must contain system",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-nrs-interpretation-missing-code.json",
+          "description": "Supplied interpretation coding must contain code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-nrs-additional-coding-missing-code.json",
+          "description": "Completeness also applies to codings outside named slices",
+          "valid": false
         }
       ]
     },
@@ -1512,6 +1567,166 @@
           "source": "invalid/icu-calorie-goal-comparator.json",
           "description": "Daily calorie target: comparator",
           "valid": false
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance",
+      "tests": [
+        {
+          "source": "valid/icu-totale-dynamische-compliance-measured.json",
+          "valid": true,
+          "description": "Single unambiguous measurement code"
+        },
+        {
+          "source": "valid/icu-totale-dynamische-compliance-absent.json",
+          "valid": true,
+          "description": "Absent result is allowed instead of a quantity"
+        },
+        {
+          "source": "valid/icu-totale-dynamische-compliance-period.json",
+          "valid": true,
+          "description": "Clinically relevant measurement period"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-other-measurand.json",
+          "valid": false,
+          "description": "Other compliance measurand cannot replace the required code"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-mixed-codes.json",
+          "valid": false,
+          "description": "Total and pulmonary measurement codings cannot be mixed"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-ieee-code.json",
+          "valid": false,
+          "description": "Ambiguous IEEE coding is excluded"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-code-version.json",
+          "valid": false,
+          "description": "Measurement code version is mandatory"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-code.json",
+          "valid": false,
+          "description": "A measurement coding is mandatory"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-wrong-unit.json",
+          "valid": false,
+          "description": "A volume alone is not compliance"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-number.json",
+          "valid": false,
+          "description": "Quantity requires a numerical result"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-no-result.json",
+          "valid": false,
+          "description": "A value or dataAbsentReason is required"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-value-and-absent.json",
+          "valid": false,
+          "description": "A value and absent reason are mutually exclusive"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-component.json",
+          "valid": false,
+          "description": "This profile represents one scalar compliance measurement"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-wrong-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance",
+      "tests": [
+        {
+          "source": "valid/icu-dynamische-lungencompliance-measured.json",
+          "valid": true,
+          "description": "Single unambiguous measurement code"
+        },
+        {
+          "source": "valid/icu-dynamische-lungencompliance-absent.json",
+          "valid": true,
+          "description": "Absent result is allowed instead of a quantity"
+        },
+        {
+          "source": "valid/icu-dynamische-lungencompliance-period.json",
+          "valid": true,
+          "description": "Clinically relevant measurement period"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-other-measurand.json",
+          "valid": false,
+          "description": "Other compliance measurand cannot replace the required code"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-mixed-codes.json",
+          "valid": false,
+          "description": "Total and pulmonary measurement codings cannot be mixed"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-ieee-code.json",
+          "valid": false,
+          "description": "Ambiguous IEEE coding is excluded"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-code-version.json",
+          "valid": false,
+          "description": "Measurement code version is mandatory"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-code.json",
+          "valid": false,
+          "description": "A measurement coding is mandatory"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-wrong-unit.json",
+          "valid": false,
+          "description": "A volume alone is not compliance"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-number.json",
+          "valid": false,
+          "description": "Quantity requires a numerical result"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-no-result.json",
+          "valid": false,
+          "description": "A value or dataAbsentReason is required"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-value-and-absent.json",
+          "valid": false,
+          "description": "A value and absent reason are mutually exclusive"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-component.json",
+          "valid": false,
+          "description": "This profile represents one scalar compliance measurement"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-wrong-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
         }
       ]
     }

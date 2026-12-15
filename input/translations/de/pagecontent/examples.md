@@ -11,7 +11,7 @@ Patientendaten in Beispielen verwenden.
 > **Written during migration - review before release.** Aus dem Build generierte Liste (Quelle hatte hier kein Narrativ).
 {: .ig-highlight .ig-highlight-blue}
 
-Das Modul liefert **166 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.html) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt *Examples*.
+Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.html) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt *Examples*.
 
 <!-- BEGIN generiert: scripts/gen-examples-page.py -->
 
@@ -40,7 +40,7 @@ Das Modul liefert **166 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Ect Substituatvolumen](Observation-mii-exa-icu-ect-substituatvolumen.html) | [MII PR ICU Substituatvolumen](StructureDefinition-mii-pr-icu-ect-substituatvolumen.html) |
 | [Ect Venoeser Druck](Observation-mii-exa-icu-ect-venoeser-druck.html) | [MII PR ICU Venoeser Druck](StructureDefinition-mii-pr-icu-ect-venoeser-druck.html) |
 
-#### Beatmungswerte (37)
+#### Beatmungswerte (39)
 
 | Beispiel | illustriert das Profil |
 |---|---|
@@ -54,7 +54,7 @@ Das Modul liefert **166 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Vent Beatmungszeit Auf Hohem Druck](Observation-mii-exa-icu-vent-beatmungszeit-auf-hohem-druck.html) | [MII PR ICU Beatmungszeit Hohem Druck](StructureDefinition-mii-pr-icu-vent-beatmungszeit-hohem-druck.html) |
 | [Vent Beatmungszeit Auf Niedrigem Druck](Observation-mii-exa-icu-vent-beatmungszeit-auf-niedrigem-druck.html) | [MII PR ICU Beatmungszeit Niedrigem Druck](StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.html) |
 | [Vent Druckdifferenz Beatmung](Observation-mii-exa-icu-vent-druckdifferenz-beatmung.html) | [MII PR ICU Druckdifferenz Beatmung](StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.html) |
-| [Vent Dynamische Compliance](Observation-mii-exa-icu-vent-dynamische-kompliance.html) | [MII PR ICU Dynamische Compliance](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html) |
+| [Vent Dynamische Compliance](Observation-mii-exa-icu-vent-dynamische-kompliance.html) | [MII PR ICU Dynamische Compliance (Legacy)](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html) |
 | [Vent Eingestellte Parameter Beatmung](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.html) | [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html) |
 | [Vent Eingestellter Inspiratorischer Gasfluss](Observation-mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss.html) | [MII PR ICU Eingestellter Inspiratorischer Gasfluss](StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.html) |
 | [Vent Einstellung Ausatmungszeit Beatmung](Observation-mii-exa-icu-vent-einstellung-ausatmungszeit-beatmung.html) | [MII PR ICU Einstellung Ausatmungszeit Beatmung](StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.html) |
@@ -79,6 +79,8 @@ Das Modul liefert **166 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Vent Spontane Mechanische Atemfrequenz Beatmet](Observation-mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet.html) | [MII PR ICU Spontane Mechanische Atemfrequenz Beatmet](StructureDefinition-mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet.html) |
 | [Vent Spontanes Atemzugvolumen](Observation-mii-exa-icu-vent-spontanes-atemzugvolumen.html) | [MII PR ICU Spontanes Atemzugvolumen](StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.html) |
 | [Vent Spontanes Plus Mechanisches Atemzugvolumen](Observation-mii-exa-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.html) | [MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen](StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.html) |
+| [Vent Dynamische Lungencompliance](Observation-mii-exa-icu-vent-dynamische-lungencompliance.html) | [MII PR ICU Dynamische Lungencompliance](StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html) |
+| [Vent Totale Dynamische Compliance](Observation-mii-exa-icu-vent-totale-dynamische-compliance.html) | [MII PR ICU Totale Dynamische Compliance](StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html) |
 | [Vent Unterstuetzungsdruck Beatmung](Observation-mii-exa-icu-vent-unterstuetzungsdruck-beatmung.html) | [MII PR ICU Unterstuetzungsdruck Beatmung](StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.html) |
 | [Vent Zeitverhaeltnis Ein Ausatmung](Observation-mii-exa-icu-vent-zeitverhaeltnis-ein-ausatmung.html) | [MII PR ICU Zeitverhaeltnis Ein Ausatmung](StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.html) |
 
@@ -111,12 +113,13 @@ Das Modul liefert **166 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Bilanz Kalorienziel Pro Tag](Observation-mii-exa-icu-bilanz-kalorienziel-pro-tag.html) | [MII PR ICU Kalorienziel pro Tag](StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.html) |
 | [Bilanz Tagesbilanz Fluessigkeit](Observation-mii-exa-icu-bilanz-tagesbilanz-fluessigkeit.html) | [MII PR ICU Bilanz Tagesbilanz Fluessigkeit](extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html) (ISiK) |
 
-#### Monitoring und Vitaldaten (58)
+#### Monitoring und Vitaldaten (60)
 
 | Beispiel | illustriert das Profil |
 |---|---|
 | [Muv Arterieller Blutdruck](Observation-mii-exa-icu-muv-arterieller-blutdruck.html) | [MII PR ICU MUV Arterieller Blutdruck](StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.html) |
 | [Muv Atemfrequenz](Observation-mii-exa-icu-muv-atemfrequenz.html) | [MII PR ICU MUV Atemfrequenz](StructureDefinition-mii-pr-icu-muv-atemfrequenz.html) |
+| [Muv Bmi](Observation-mii-exa-icu-muv-bmi.html) | [MII PR ICU MUV Body Mass Index](StructureDefinition-mii-pr-icu-muv-bmi.html) |
 | [Muv Energieverbrauch Indirekte Kalorimetrie](Observation-mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie.html) | [MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie](StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie.html) |
 | [Muv Geburtsgewicht](Observation-mii-exa-icu-muv-geburtsgewicht.html) | [MII PR ICU MUV Geburtsgewicht](StructureDefinition-mii-pr-icu-muv-geburtsgewicht.html) |
 | [Muv Herzfrequenz](Observation-mii-exa-icu-muv-herzfrequenz.html) | [MII PR ICU MUV Herzfrequenz](StructureDefinition-mii-pr-icu-muv-herzfrequenz.html) |
@@ -150,6 +153,7 @@ Das Modul liefert **166 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Muv Koerpertemperatur Trommelfell](Observation-mii-exa-icu-muv-koerpertemperatur-trommelfell.html) | [SD MII ICU Koerpertemperatur Trommelfell](extern-sd-mii-icu-koerpertemperatur-trommelfell.html) (ISiK) |
 | [Muv Koerpertemperatur Unter Der Zunge](Observation-mii-exa-icu-muv-koerpertemperatur-unter-der-zunge.html) | [SD MII ICU Koerpertemperatur unter der Zunge](extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html) (ISiK) |
 | [Muv Koerpertemperatur Vaginal](Observation-mii-exa-icu-muv-koerpertemperatur-vaginal.html) | [SD MII ICU Koerpertemperatur vaginal](extern-sd-mii-icu-koerpertemperatur-vaginal.html) (ISiK) |
+| [Muv Kohlendioxid Produktion](Observation-mii-exa-icu-muv-kohlendioxid-produktion.html) | [MII PR ICU MUV Kohlendioxid Produktion](StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.html) |
 | [Muv Kopfumfang](Observation-mii-exa-icu-muv-kopfumfang.html) | [MII PR ICU MUV Kopfumfang](StructureDefinition-mii-pr-icu-muv-kopfumfang.html) |
 | [Muv Linksatrialer Druck](Observation-mii-exa-icu-muv-linksatrialer-druck.html) | [SD MII ICU Linksatrialer Druck](extern-sd-mii-icu-linksatrialer-druck.html) (ISiK) |
 | [Muv Linksventri Herzzeitvolumen Durch Indikatorverd](Observation-mii-exa-icu-muv-linksventri-herzzeitvolumen-durch-indikatorverd.html) | [SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung](extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html) (ISiK) |
