@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-vent-maximaler-beatmungsdruck",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-maximaler-beatmungsdruck",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Maximaler_Beatmungsdruck",
   "title": "MII PR ICU Maximaler Beatmungsdruck",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Maximum airway pressure measured by the ventilator during a breath (peak pressure).",
   "purpose": "Das Profil bezieht sich auf die Einstellung des maximalen Beatmungsdrucks am Beatmungsgerät als Druckbegrenzung.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
@@ -36,8 +37,7 @@
           "coding": [
             {
               "code": "40617009",
-              "system": "http://snomed.info/sct",
-              "display": "Artificial ventilation (regime/therapy)"
+              "system": "http://snomed.info/sct"
             }
           ]
         }
@@ -55,7 +55,7 @@
         "max": "1",
         "patternCoding": {
           "code": "76531-3",
-          "display": "Pressure.max Respiratory system airway --on ventilator"
+          "system": "http://loinc.org"
         }
       },
       {
@@ -66,7 +66,7 @@
         "max": "1",
         "patternCoding": {
           "code": "151957",
-          "display": "Maximum airway pressure during mechanical ventilation."
+          "system": "urn:iso:std:iso:11073:10101"
         }
       },
       {

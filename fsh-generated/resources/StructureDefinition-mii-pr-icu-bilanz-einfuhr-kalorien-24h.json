@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-bilanz-einfuhr-kalorien-24h",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-kalorien-24h",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h",
   "title": "MII PR ICU Bilanz Einfuhr Kalorien 24h",
   "status": "draft",
@@ -17,27 +17,92 @@
       ]
     }
   ],
+  "description": "Calorie intake over 24 hours, as part of the fluid and nutrition balance. The period it covers is required.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
   "type": "Observation",
-  "baseDefinition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz",
+  "baseDefinition": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch",
   "derivation": "constraint",
   "differential": {
     "element": [
       {
+        "id": "Observation.category",
+        "path": "Observation.category",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding",
+        "path": "Observation.category.coding",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "pattern",
+              "path": "$this"
+            }
+          ],
+          "rules": "open"
+        },
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding.version",
+        "path": "Observation.category.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding.display",
+        "path": "Observation.category.coding.display",
+        "mustSupport": true
+      },
+      {
         "id": "Observation.category.coding:hl7-category",
         "path": "Observation.category.coding",
-        "sliceName": "hl7-category"
+        "sliceName": "hl7-category",
+        "min": 0,
+        "max": "1",
+        "patternCoding": {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category"
+        },
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding:hl7-category.system",
+        "path": "Observation.category.coding.system",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding:hl7-category.version",
+        "path": "Observation.category.coding.version",
+        "min": 1,
+        "mustSupport": true
       },
       {
         "id": "Observation.category.coding:hl7-category.code",
         "path": "Observation.category.coding.code",
-        "patternCode": "exam"
+        "min": 1,
+        "patternCode": "exam",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.category.coding:hl7-category.display",
+        "path": "Observation.category.coding.display",
+        "mustSupport": true
       },
       {
         "id": "Observation.code.coding",
         "path": "Observation.code.coding",
+        "slicing": {
+          "discriminator": [
+            {
+              "type": "pattern",
+              "path": "$this"
+            }
+          ],
+          "rules": "closed"
+        },
         "min": 2
       },
       {
@@ -48,9 +113,9 @@
         "max": "1",
         "patternCoding": {
           "system": "http://snomed.info/sct",
-          "code": "787787004",
-          "display": "Energy intake (observable entity)"
-        }
+          "code": "787787004"
+        },
+        "mustSupport": true
       },
       {
         "id": "Observation.code.coding:loinc",
@@ -60,15 +125,9 @@
         "max": "1",
         "patternCoding": {
           "system": "http://loinc.org",
-          "code": "9057-1",
-          "display": "Calorie intake total 24 hour"
-        }
-      },
-      {
-        "id": "Observation.code.coding:IEEE-11073",
-        "path": "Observation.code.coding",
-        "sliceName": "IEEE-11073",
-        "max": "0"
+          "code": "9057-1"
+        },
+        "mustSupport": true
       },
       {
         "id": "Observation.effective[x]",
@@ -89,9 +148,72 @@
         }
       },
       {
-        "id": "Observation.value[x].code",
-        "path": "Observation.value[x].code",
+        "id": "Observation.dataAbsentReason.coding.version",
+        "path": "Observation.dataAbsentReason.coding.version",
         "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.dataAbsentReason.coding.display",
+        "path": "Observation.dataAbsentReason.coding.display",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.interpretation",
+        "path": "Observation.interpretation",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.interpretation.coding.version",
+        "path": "Observation.interpretation.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.interpretation.coding.display",
+        "path": "Observation.interpretation.coding.display",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.bodySite",
+        "path": "Observation.bodySite",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.bodySite.coding.version",
+        "path": "Observation.bodySite.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.bodySite.coding.display",
+        "path": "Observation.bodySite.coding.display",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.method.coding.version",
+        "path": "Observation.method.coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.method.coding.display",
+        "path": "Observation.method.coding.display",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.specimen",
+        "path": "Observation.specimen",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.device",
+        "path": "Observation.device",
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.referenceRange",
+        "path": "Observation.referenceRange",
         "mustSupport": true
       }
     ]

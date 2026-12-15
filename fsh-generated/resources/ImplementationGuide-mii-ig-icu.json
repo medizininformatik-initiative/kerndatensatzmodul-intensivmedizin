@@ -27,6 +27,7 @@
         "coding": [
           {
             "system": "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version": "3.0.0",
             "code": "package",
             "display": "Package"
           }
@@ -155,7 +156,7 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ImplementationGuide/mii-ig-icu",
-  "version": "2027.0.0-ballot.3",
+  "version": "2027.0.0",
   "name": "MII_IG_ICU",
   "title": "MII IG ICU",
   "status": "draft",
@@ -346,6 +347,14 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-bilanz-einfuhr-eiweiss"
+        },
+        "description": "Beispiel: MII PR ICU Bilanz Einfuhr Eiweiß",
+        "exampleBoolean": true,
+        "name": "Bilanz Einfuhr Eiweiss"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-bilanz-einfuhr-enterale-fluessigkeit"
         },
         "description": "Beispiel: MII PR ICU Bilanz Einfuhr Enterale Fluessigkeit",
@@ -354,11 +363,27 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-bilanz-einfuhr-fett"
+        },
+        "description": "Beispiel: MII PR ICU Bilanz Einfuhr Fett",
+        "exampleBoolean": true,
+        "name": "Bilanz Einfuhr Fett"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-bilanz-einfuhr-fluessigkeit-gesamt"
         },
         "description": "Beispiel: MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt",
         "exampleBoolean": true,
         "name": "Bilanz Einfuhr Fluessigkeit Gesamt"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-bilanz-einfuhr-kohlenhydrate"
+        },
+        "description": "Beispiel: MII PR ICU Bilanz Einfuhr Kohlenhydrate",
+        "exampleBoolean": true,
+        "name": "Bilanz Einfuhr Kohlenhydrate"
       },
       {
         "reference": {
@@ -391,6 +416,14 @@
         "description": "Beispiel: MII PR ICU Bilanz Einfuhr Spendermilch",
         "exampleBoolean": true,
         "name": "Bilanz Einfuhr Spendermilch"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-bilanz-kalorienbedarf-pro-tag"
+        },
+        "description": "Beispiel: MII PR ICU Bilanz Kalorienbedarf pro Tag",
+        "exampleBoolean": true,
+        "name": "Bilanz Kalorienbedarf Pro Tag"
       },
       {
         "reference": {
@@ -562,10 +595,50 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-klinische-beurteilung-parenterale-ernaehrung"
+        },
+        "description": "Beispiel: MII PR ICU Klinische Beurteilung Parenterale Ernaehrung",
+        "exampleBoolean": true,
+        "name": "Klinische Beurteilung Parenterale Ernaehrung"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-kontraindikation-bauchlage"
+        },
+        "description": "Beispiel: MII PR ICU Kontraindikation Bauchlage",
+        "exampleBoolean": true,
+        "name": "Kontraindikation Bauchlage"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-kontraindikation-enterale-ernaehrung"
+        },
+        "description": "Beispiel: MII PR ICU Kontraindikation Enterale Ernaehrung",
+        "exampleBoolean": true,
+        "name": "Kontraindikation Enterale Ernaehrung"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-kontraindikation-medikamentoese-thromboseprophylaxe"
+        },
+        "description": "Beispiel: MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe",
+        "exampleBoolean": true,
+        "name": "Kontraindikation Medikamentoese Thromboseprophylaxe"
+      },
+      {
+        "reference": {
           "reference": "CapabilityStatement/mii-cps-icu-capabilitystatement"
         },
         "name": "MII CPS Intensivmedizin CapabilityStatement",
         "description": "Das vorliegende CapabilityStatement beschreibt alle verpflichtenden Interaktionen die ein konformes System unterstützen muss, um das Modul Intensivmedizin der Medizininformatik Initiative zu implementieren.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "CodeSystem/mii-cs-icu-dgai"
+        },
+        "name": "MII CS ICU DGAI",
+        "description": "Placeholder codes for intensive care concepts without an established international code (drafts only).",
         "exampleBoolean": false
       },
       {
@@ -581,6 +654,15 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-arterieller-druck"
         },
         "name": "MII PR ICU Arterieller Druck",
+        "description": "Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss"
+        },
+        "name": "MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss",
+        "description": "Airway pressure on a ventilator measured at zero inspiratory gas flow.",
         "exampleBoolean": false
       },
       {
@@ -588,13 +670,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss"
         },
         "name": "MII PR ICU Atemwegsdruck Bei Mittlerem Expiratorischem Gasfluss",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-expiratorischem-gasfluss"
-        },
-        "name": "MII PR ICU Atemwegsdruck Bei Null Expiratorischem Gasfluss",
+        "description": "Airway pressure on the ventilator measured at mean expiratory gas flow.",
         "exampleBoolean": false
       },
       {
@@ -602,6 +678,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-atemzugvolumen-einstellung"
         },
         "name": "MII PR ICU Atemzugvolumen Einstellung",
+        "description": "Tidal volume set on the ventilator: the volume of gas to be delivered with each mechanical breath.",
         "exampleBoolean": false
       },
       {
@@ -609,6 +686,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-atemzugvolumen-waehrend-beatmung"
         },
         "name": "MII PR ICU Atemzugvolumen Waehrend Beatmung",
+        "description": "Tidal volume delivered by the ventilator: the measured volume of gas per breath during mechanical ventilation.",
         "exampleBoolean": false
       },
       {
@@ -616,6 +694,7 @@
           "reference": "StructureDefinition/mii-pr-icu-beatmung"
         },
         "name": "MII PR ICU Beatmung",
+        "description": "Ventilation as a procedure: the period during which a patient receives invasive or non-invasive respiratory support. Individual ventilation settings and measurements are recorded with the Parameter von Beatmung profiles.",
         "exampleBoolean": false
       },
       {
@@ -623,6 +702,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-beatmungsvolumen-min-maschineller-beatmung"
         },
         "name": "MII PR ICU Beatmungsvolumen Pro Minute Maschineller Beatmung",
+        "description": "Minute volume of mechanical ventilation: the volume of gas the ventilator delivers per minute.",
         "exampleBoolean": false
       },
       {
@@ -630,6 +710,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-beatmungszeit-hohem-druck"
         },
         "name": "MII PR ICU Beatmungszeit Hohem Druck",
+        "description": "Set duration of the high pressure level in pressure-controlled ventilation with two pressure levels, such as BIPAP or APRV.",
         "exampleBoolean": false
       },
       {
@@ -637,111 +718,55 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-beatmungszeit-niedrigem-druck"
         },
         "name": "MII PR ICU Beatmungszeit Niedrigem Druck",
+        "description": "Set duration of the low pressure level in pressure-controlled ventilation with two pressure levels, such as BIPAP or APRV.",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz"
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-einfuhr-eiweiss"
         },
-        "name": "MII PR ICU Bilanz",
+        "name": "MII PR ICU Bilanz Einfuhr Eiweiß",
+        "description": "Protein intake as an accumulated mass in grams over the documented interval. This is distinct from protein requirements, prescribed targets, energy intake and protein intake rates.",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-blutverlust"
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-einfuhr-fett"
         },
-        "name": "MII PR ICU Bilanz Ausfuhr Blutverlust",
+        "name": "MII PR ICU Bilanz Einfuhr Fett",
+        "description": "Fat intake as an accumulated mass in grams over the documented interval. This is distinct from fat requirements, prescribed targets, energy intake and fat intake rates.",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-drainage-generisch"
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-einfuhr-kalorien-24h"
         },
-        "name": "MII PR ICU Bilanz Ausfuhr Drainage Generisch",
+        "name": "MII PR ICU Bilanz Einfuhr Kalorien 24h",
+        "description": "Calorie intake over 24 hours, as part of the fluid and nutrition balance. The period it covers is required.",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt"
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-einfuhr-kohlenhydrate"
         },
-        "name": "MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt",
+        "name": "MII PR ICU Bilanz Einfuhr Kohlenhydrate",
+        "description": "Carbohydrate intake as an accumulated mass in grams over the documented interval. This is distinct from carbohydrate requirements, prescribed targets, energy intake and carbohydrate intake rates.",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit"
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch"
         },
-        "name": "MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit",
+        "name": "MII PR ICU Bilanz Ernährung Generisch",
+        "description": "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte"
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-kalorienbedarf-pro-tag"
         },
-        "name": "MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-magensonde"
-        },
-        "name": "MII PR ICU Bilanz Ausfuhr Magensonde",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-op-drainage"
-        },
-        "name": "MII PR ICU Bilanz Ausfuhr OP Drainage",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-pankreasdrainage"
-        },
-        "name": "MII PR ICU Bilanz Ausfuhr Pankreasdrainage",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-stuhlgang"
-        },
-        "name": "MII PR ICU Bilanz Ausfuhr Stuhlgang",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-urin"
-        },
-        "name": "MII PR ICU Bilanz Ausfuhr Urin",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-ausfuhr-wunddrainage"
-        },
-        "name": "MII PR ICU Bilanz Ausfuhr Wunddrainage",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit"
-        },
-        "name": "MII PR ICU Bilanz Einfuhr Enterale Fluessigkeit",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt"
-        },
-        "name": "MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "StructureDefinition/mii-pr-icu-bilanz-tagesbilanz-fluessigkeit"
-        },
-        "name": "MII PR ICU Bilanz Tagesbilanz Fluessigkeit",
+        "name": "MII PR ICU Bilanz Kalorienbedarf pro Tag",
+        "description": "Estimated daily energy requirement. This is distinct from measured calorie intake, measured energy expenditure and a prescribed nutrition target.",
         "exampleBoolean": false
       },
       {
@@ -749,6 +774,23 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet"
         },
         "name": "MII PR ICU Blutfluss Cardiovasculaeres Geraet",
+        "description": "Blood flow through a cardiovascular device, such as a ventricular assist device or an extracorporeal circuit.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch"
+        },
+        "name": "MII PR ICU Blutfluss Extrakorporaler Gasaustausch",
+        "description": "Blood flow through the circuit of an extracorporeal gas exchange, such as ECMO or ECCO2R.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-ect-blutflussindex-extrakorporaler-gasaustausch"
+        },
+        "name": "MII PR ICU Blutflussindex Extrakorporaler Gasaustausch",
+        "description": "Blood flow through the circuit of an extracorporeal gas exchange, indexed to the patient's body surface area.",
         "exampleBoolean": false
       },
       {
@@ -756,6 +798,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-dauer-extrakorporaler-gasaustausch"
         },
         "name": "MII PR ICU Dauer Extrakorporaler Gasaustausch",
+        "description": "Duration of an extracorporeal gas exchange, such as ECMO or ECCO2R.",
         "exampleBoolean": false
       },
       {
@@ -763,6 +806,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung"
         },
         "name": "MII PR ICU Dauer Haemodialysesitzung",
+        "description": "Duration of a single haemodialysis session.",
         "exampleBoolean": false
       },
       {
@@ -770,6 +814,7 @@
           "reference": "StructureDefinition/mii-pr-icu-device"
         },
         "name": "MII PR ICU Device",
+        "description": "A medical device used in intensive care, such as a ventilator or a device for an extracorporeal procedure, to which recorded settings and measurements can be attributed.",
         "exampleBoolean": false
       },
       {
@@ -777,6 +822,7 @@
           "reference": "StructureDefinition/mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung"
         },
         "name": "MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung",
+        "description": "A metric of a ventilator that states whether a ventilation parameter was set on the device or measured by it. It links a ventilation Observation to the device that produced it.",
         "exampleBoolean": false
       },
       {
@@ -784,6 +830,7 @@
           "reference": "StructureDefinition/mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren"
         },
         "name": "MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahren",
+        "description": "A metric of a device for an extracorporeal procedure that states whether a parameter was set on the device or measured by it. It links an Observation of the procedure to the device that produced it.",
         "exampleBoolean": false
       },
       {
@@ -791,13 +838,23 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-druckdifferenz-beatmung"
         },
         "name": "MII PR ICU Druckdifferenz Beatmung",
+        "description": "Difference between the upper and lower airway pressure during a ventilator breath, for example between peak or plateau pressure and PEEP.",
         "exampleBoolean": false
       },
       {
         "reference": {
           "reference": "StructureDefinition/mii-pr-icu-vent-dynamische-kompliance"
         },
-        "name": "MII PR ICU Dynamische Kompliance",
+        "name": "MII PR ICU Dynamische Compliance (Legacy)",
+        "description": "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance"
+        },
+        "name": "MII PR ICU Dynamische Lungencompliance",
+        "description": "Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis.",
         "exampleBoolean": false
       },
       {
@@ -805,6 +862,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss"
         },
         "name": "MII PR ICU Eingestellter Inspiratorischer Gasfluss",
+        "description": "Inspiratory gas flow set on the ventilator.",
         "exampleBoolean": false
       },
       {
@@ -812,6 +870,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung"
         },
         "name": "MII PR ICU Einstellung Ausatmungszeit Beatmung",
+        "description": "Expiratory time set on the ventilator: the duration of the expiratory phase of a mechanical breath.",
         "exampleBoolean": false
       },
       {
@@ -819,6 +878,15 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-einstellung-einatmungszeit-beatmung"
         },
         "name": "MII PR ICU Einstellung Einatmungszeit Beatmung",
+        "description": "Inspiratory time set on the ventilator: the duration of the inspiratory phase of a mechanical breath.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-einstellung-inspirationsdruck"
+        },
+        "name": "MII PR ICU Einstellung Inspirationsdruck",
+        "description": "Inspiratory pressure set on the ventilator (pInsp) for pressure-controlled breaths.",
         "exampleBoolean": false
       },
       {
@@ -826,6 +894,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-endexpiratorischer-kohlendioxidpartialdruck"
         },
         "name": "MII PR ICU Endexpiratorischer Kohlendioxidpartialdruck",
+        "description": "End-tidal carbon dioxide partial pressure (etCO2): the partial pressure of carbon dioxide in the exhaled gas at the end of expiration.",
         "exampleBoolean": false
       },
       {
@@ -833,6 +902,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-exspiratorischer-gasfluss"
         },
         "name": "MII PR ICU Exspiratorischer Gasfluss",
+        "description": "Expiratory gas flow in the airway measured by the ventilator.",
         "exampleBoolean": false
       },
       {
@@ -840,6 +910,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck"
         },
         "name": "MII PR ICU Exspiratorischer Sauerstoffpartialdruck",
+        "description": "Partial pressure of oxygen in the exhaled gas.",
         "exampleBoolean": false
       },
       {
@@ -847,6 +918,7 @@
           "reference": "StructureDefinition/mii-pr-icu-extrakorporales-verfahren"
         },
         "name": "MII PR ICU Extrakorporales Verfahren",
+        "description": "An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, haemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.",
         "exampleBoolean": false
       },
       {
@@ -854,6 +926,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-gasfluss"
         },
         "name": "MII PR ICU Gasfluss",
+        "description": "Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange.",
         "exampleBoolean": false
       },
       {
@@ -861,6 +934,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss"
         },
         "name": "MII PR ICU Haemodialyse Blutfluss",
+        "description": "Blood flow through the extracorporeal circuit during haemodialysis.",
         "exampleBoolean": false
       },
       {
@@ -868,6 +942,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-horowitz-in-arteriellem-blut"
         },
         "name": "MII PR ICU Horowitz In Arteriellem Blut",
+        "description": "Horowitz index (oxygenation index): the arterial oxygen partial pressure divided by the inspiratory oxygen fraction (PaO2/FiO2).",
         "exampleBoolean": false
       },
       {
@@ -875,6 +950,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-inspiratorische-sauerstofffraktion"
         },
         "name": "MII PR ICU Inspiratorische Sauerstofffraktion",
+        "description": "Inspiratory oxygen fraction (FiO2): the proportion of oxygen in the inspired gas.",
         "exampleBoolean": false
       },
       {
@@ -882,6 +958,63 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-inspiratorischer-gasfluss"
         },
         "name": "MII PR ICU Inspiratorischer Gasfluss",
+        "description": "Inspiratory gas flow in the airway measured by the ventilator.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren"
+        },
+        "name": "MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren",
+        "description": "Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-klinische-beurteilung"
+        },
+        "name": "MII PR ICU Kategoriale Klinische Beurteilung",
+        "description": "Reusable categorical clinical assessment with explicit question, patient, effective time and assessor. Concrete profiles define the clinical question and permitted result values. Observation.status represents the documentation status, not the clinical result.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung"
+        },
+        "name": "MII PR ICU Klinische Beurteilung Parenterale Ernaehrung",
+        "description": "Assessment of whether parenteral nutrition is actually being administered at a specified time or throughout a specified period. Present means administration is in progress; known absent means it was assessed as not in progress. This is not an order, indication or contraindication, and does not replace the underlying administration record.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-kontraindikation-bauchlage"
+        },
+        "name": "MII PR ICU Kontraindikation Bauchlage",
+        "description": "Assessment of contraindications to prone positioning. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung"
+        },
+        "name": "MII PR ICU Kontraindikation Enterale Ernaehrung",
+        "description": "Assessment of contraindications to enteral nutrition. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe"
+        },
+        "name": "MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe",
+        "description": "Assessment of contraindications to pharmacological thromboprophylaxis. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-kontraindikationsbeurteilung"
+        },
+        "name": "MII PR ICU Kontraindikationsbeurteilung",
+        "description": "Assessment of the presence or absence of contraindications to one specified intervention. The assessment code identifies the intervention. The result does not itself state whether treatment was performed or whether a contraindication is absolute or relative.",
         "exampleBoolean": false
       },
       {
@@ -889,6 +1022,15 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-maximaler-beatmungsdruck"
         },
         "name": "MII PR ICU Maximaler Beatmungsdruck",
+        "description": "Maximum airway pressure measured by the ventilator during a breath (peak pressure).",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-maximaler-inspiratorischer-beatmungsdruck"
+        },
+        "name": "MII PR ICU Maximaler Inspiratorischer Beatmungsdruck",
+        "description": "Maximum airway pressure during the inspiratory phase of a ventilator breath.",
         "exampleBoolean": false
       },
       {
@@ -896,6 +1038,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-mechanische-atemfrequenz-beatmet"
         },
         "name": "MII PR ICU Mechanische Atemfrequenz Beatmet",
+        "description": "Mechanical breath rate: the number of breaths per minute delivered by the ventilator.",
         "exampleBoolean": false
       },
       {
@@ -903,6 +1046,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-mittlerer-beatmungsdruck"
         },
         "name": "MII PR ICU Mittlerer Beatmungsdruck",
+        "description": "Retired. Mean airway pressure on the ventilator. Use Mittlerer inspiratorischer Beatmungsdruck or Plateau Beatmungsdruck instead.",
         "exampleBoolean": false
       },
       {
@@ -910,6 +1054,15 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-mittlerer-inspiratorischer-beatmungsdruck"
         },
         "name": "MII PR ICU Mittlerer Inspiratorischer Beatmungsdruck",
+        "description": "Mean airway pressure during the inspiratory phase of a ventilator breath.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten"
+        },
+        "name": "MII PR ICU Monitoring und Vitaldaten",
+        "description": "Independent counterpart of the ISiK 6.0.0 monitoring profile, with module-specific measurement-code value-set bindings and exactly one coding in the required vital-signs category slice. Terminology bindings are extensible: a suitable concept from the bound value set must be used when available; concepts outside the value set may be used when it does not cover the measurement.",
         "exampleBoolean": false
       },
       {
@@ -917,6 +1070,7 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-arterieller-blutdruck"
         },
         "name": "MII PR ICU MUV Arterieller Blutdruck",
+        "description": "Arterial blood pressure with systolic, diastolic and mean pressure as components, measured invasively or non-invasively.",
         "exampleBoolean": false
       },
       {
@@ -924,6 +1078,62 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-atemfrequenz"
         },
         "name": "MII PR ICU MUV Atemfrequenz",
+        "description": "Respiratory rate of the patient: the number of breaths per minute.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-bmi"
+        },
+        "name": "MII PR ICU MUV Body Mass Index",
+        "description": "Body mass index (BMI) calculated from body weight and height, expressed in kg/m2.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie"
+        },
+        "name": "MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie",
+        "description": "Body-weight-normalised energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-geburtsgewicht"
+        },
+        "name": "MII PR ICU MUV Geburtsgewicht",
+        "description": "Body weight measured at birth, expressed in grams. The effective time refers to the birth-weight measurement, even when documented later.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-herzfrequenz"
+        },
+        "name": "MII PR ICU MUV Herzfrequenz",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-herzzeitvolumen"
+        },
+        "name": "MII PR ICU MUV Herzzeitvolumen",
+        "description": "Cardiac output: the volume of blood the heart pumps per minute.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-ideales-koerpergewicht"
+        },
+        "name": "MII PR ICU MUV Ideales Koerpergewicht",
+        "description": "Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-intrakranieller-druck"
+        },
+        "name": "MII PR ICU MUV Intrakranieller Druck (ICP)",
+        "description": "Intracranial pressure (ICP): the pressure inside the skull.",
         "exampleBoolean": false
       },
       {
@@ -931,6 +1141,15 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-koerpergewicht"
         },
         "name": "MII PR ICU MUV Koerpergewicht",
+        "description": "Body weight of the patient.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-koerpergewicht-perzentil"
+        },
+        "name": "MII PR ICU MUV Koerpergewicht Perzentil (altersabhaengig)",
+        "description": "Body weight of a child expressed as a percentile for age, compared with a reference population.",
         "exampleBoolean": false
       },
       {
@@ -938,6 +1157,15 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-koerpergroesse"
         },
         "name": "MII PR ICU MUV Koerpergroesse",
+        "description": "Body height, expressed in centimetres. Recumbent body length and birth length are represented by their dedicated profiles.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-koerpergroesse-perzentil"
+        },
+        "name": "MII PR ICU MUV Koerpergroesse Perzentil (altersabhaengig)",
+        "description": "Body height of a child expressed as a percentile for age, compared with a reference population.",
         "exampleBoolean": false
       },
       {
@@ -945,6 +1173,23 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-koerperlaenge"
         },
         "name": "MII PR ICU MUV Koerperlaenge",
+        "description": "Recumbent body length, expressed in centimetres. Measurements specifically recorded as birth length use the dedicated birth-length profile.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt"
+        },
+        "name": "MII PR ICU MUV Koerperlaenge Bei Geburt",
+        "description": "Body length measured at birth, expressed in centimetres. The effective time refers to the measurement at birth, even when the result is documented later.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-kohlendioxid-produktion"
+        },
+        "name": "MII PR ICU MUV Kohlendioxid Produktion",
+        "description": "Carbon dioxide production (VCO2): the volume of carbon dioxide the body produces per minute.",
         "exampleBoolean": false
       },
       {
@@ -952,6 +1197,23 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-kopfumfang"
         },
         "name": "MII PR ICU MUV Kopfumfang",
+        "description": "Head circumference, measured as the largest circumference of the head.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-pulmonalarterieller-wedge-druck"
+        },
+        "name": "MII PR ICU MUV Pulmonalarterieller Wedge-Druck",
+        "description": "Pulmonary artery wedge pressure: the pressure measured with a pulmonary artery catheter in the wedged position, an estimate of the left atrial pressure.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-muv-pulmonalvaskulaerer-widerstandsindex"
+        },
+        "name": "MII PR ICU MUV Pulmonalvaskulaerer Widerstandsindex",
+        "description": "Pulmonary vascular resistance index: the resistance of the pulmonary circulation, indexed to the body surface area.",
         "exampleBoolean": false
       },
       {
@@ -959,6 +1221,7 @@
           "reference": "StructureDefinition/mii-pr-icu-parameter-von-beatmung"
         },
         "name": "MII PR ICU Parameter von Beatmung",
+        "description": "Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialised ventilation profiles derive from it.",
         "exampleBoolean": false
       },
       {
@@ -966,6 +1229,7 @@
           "reference": "StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren"
         },
         "name": "MII PR ICU Parameter von Extrakorporalen Verfahren",
+        "description": "Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialised profiles for extracorporeal procedures derive from it.",
         "exampleBoolean": false
       },
       {
@@ -973,6 +1237,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-plateau-beatmungsdruck"
         },
         "name": "MII PR ICU Plateau Beatmungsdruck",
+        "description": "Plateau pressure: the airway pressure at the end of inspiration while the gas flow is paused.",
         "exampleBoolean": false
       },
       {
@@ -980,6 +1245,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-positiv-endexpiratorischer-druck"
         },
         "name": "MII PR ICU Positiv Endexpiratorischer Druck",
+        "description": "Positive end-expiratory pressure (PEEP): the airway pressure that remains at the end of expiration during ventilation.",
         "exampleBoolean": false
       },
       {
@@ -992,10 +1258,42 @@
       },
       {
         "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-bps"
+        },
+        "name": "MII PR ICU Score BPS",
+        "description": "Total score of the Behavioral Pain Scale (BPS) for mechanically ventilated adults. The total ranges from 3 to 12.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-cam-icu"
+        },
+        "name": "MII PR ICU Score CAM-ICU",
+        "description": "Overall result of the Confusion Assessment Method for the ICU (CAM-ICU) delirium screening, recorded as positive or negative.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-capd"
+        },
+        "name": "MII PR ICU Score CAPD",
+        "description": "Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbale und entwicklungsverzögerte Kinder. Voraussetzung RASS >= -3",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-comfort-b"
+        },
+        "name": "MII PR ICU Score COMFORT-B",
+        "description": "Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B).",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised"
         },
         "name": "MII PR ICU Score Faces Pain Scale Revised",
-        "description": "Erfassung der globalen Schmerzintensitaet mittels Faces Pain Scale Revised (FPS-R).\nDer Score wird als quantitativer Wert dokumentiert.",
+        "description": "Erfassung der globalen Schmerzintensitaet mittels Faces Pain Scale Revised (FPS-R).\nDer Score wird als quantitativer Wert dokumentiert. Im interdisziplinaeren Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden.",
         "exampleBoolean": false
       },
       {
@@ -1007,10 +1305,50 @@
       },
       {
         "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-icdsc"
+        },
+        "name": "MII PR ICU Score ICDSC",
+        "description": "Intensive Care Delirium Screening Checklist (ICDSC) for delirium assessment. Evaluates 8 items over a shift (usually 8-12 hours). Each item scores 0 (absent) or 1 (present). Total score ranges from 0-8. A score of 4 or higher indicates a positive delirium screen.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-kuss"
+        },
+        "name": "MII PR ICU Score KUSS",
+        "description": "Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-pr-icu-score-numerische-ratingskala"
         },
         "name": "MII PR ICU Score Numerische Ratingskala",
         "description": "Erfassung der globalen Schmerzintensitaet mittels Numerischer Ratingskala (NRS) von 0 bis 10.\n0 = kein Schmerz, 10 = staerkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-sofa"
+        },
+        "name": "MII PR ICU Score SOFA",
+        "description": "Sequential Organ Failure Assessment (SOFA) score for assessing organ dysfunction in critically ill patients. Evaluates six organ systems (respiratory, cardiovascular, hepatic, coagulation, renal, neurological), each scored 0-4 points. Total score ranges from 0 to 24, with higher scores indicating more severe organ dysfunction.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-sos"
+        },
+        "name": "MII PR ICU Score SOS",
+        "description": "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-score-sos-pd"
+        },
+        "name": "MII PR ICU Score SOS-PD",
+        "description": "Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores.",
         "exampleBoolean": false
       },
       {
@@ -1026,6 +1364,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-spontane-atemfrequenz-beatmet"
         },
         "name": "MII PR ICU Spontane Atemfrequenz Beatmet",
+        "description": "Spontaneous breath rate of a ventilated patient: the number of breaths per minute the patient initiates.",
         "exampleBoolean": false
       },
       {
@@ -1033,6 +1372,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet"
         },
         "name": "MII PR ICU Spontane Mechanische Atemfrequenz Beatmet",
+        "description": "Total breath rate of a ventilated patient: the number of spontaneous and mechanical breaths per minute.",
         "exampleBoolean": false
       },
       {
@@ -1040,6 +1380,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-spontanes-atemzugvolumen"
         },
         "name": "MII PR ICU Spontanes Atemzugvolumen",
+        "description": "Spontaneous tidal volume: the volume of gas per breath the patient breathes without mechanical support.",
         "exampleBoolean": false
       },
       {
@@ -1047,6 +1388,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen"
         },
         "name": "MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen",
+        "description": "Tidal volume of spontaneous and mechanical breaths together during ventilation.",
         "exampleBoolean": false
       },
       {
@@ -1054,6 +1396,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-substituatfluss"
         },
         "name": "MII PR ICU Substituatfluss",
+        "description": "Flow rate of the substitution fluid given during a renal replacement procedure such as haemofiltration.",
         "exampleBoolean": false
       },
       {
@@ -1061,6 +1404,15 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-substituatvolumen"
         },
         "name": "MII PR ICU Substituatvolumen",
+        "description": "Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance"
+        },
+        "name": "MII PR ICU Totale Dynamische Compliance",
+        "description": "Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed.",
         "exampleBoolean": false
       },
       {
@@ -1068,6 +1420,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung"
         },
         "name": "MII PR ICU Unterstuetzungsdruck Beatmung",
+        "description": "Pressure support set on the ventilator: the pressure above PEEP with which spontaneous breaths are supported.",
         "exampleBoolean": false
       },
       {
@@ -1075,6 +1428,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-venoeser-druck"
         },
         "name": "MII PR ICU Venoeser Druck",
+        "description": "Pressure measured in the device in the venous limb of an extracorporeal circuit: in extracorporeal gas exchange the line draining blood from the patient, in renal replacement therapy the line returning blood to the patient.",
         "exampleBoolean": false
       },
       {
@@ -1082,6 +1436,7 @@
           "reference": "StructureDefinition/mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung"
         },
         "name": "MII PR ICU Zeitverhaeltnis Ein Ausatmung",
+        "description": "Inspiration to expiration time ratio (I:E ratio) of a ventilator breath.",
         "exampleBoolean": false
       },
       {
@@ -1126,17 +1481,17 @@
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-icu-category-observation-bilanzen-hl7"
+          "reference": "ValueSet/mii-vs-icu-category-procedure-beatmung-snomed"
         },
-        "name": "MII VS ICU Category Observation Bilanzen HL7",
-        "description": "ValueSet defining HL7 observation categories for ICU Bilanzen",
+        "name": "MII VS ICU Category Procedure Beatmung SNOMED",
         "exampleBoolean": false
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-icu-category-procedure-beatmung-snomed"
+          "reference": "ValueSet/mii-vs-icu-code-ernaehrungszufuhr"
         },
-        "name": "MII VS ICU Category Procedure Beatmung SNOMED",
+        "name": "MII VS ICU Code Ernährungszufuhr",
+        "description": "Nutritional intake observables for the generic ICU nutrition-intake base. Extensible to additional nutrients and appropriate intake codes. Not a value set of requirements or prescribed targets.",
         "exampleBoolean": false
       },
       {
@@ -1145,6 +1500,22 @@
         },
         "name": "MII VS ICU Code Extrakorporale Verfahren",
         "description": "Mögliche Codes für extrakorporale Verfahren. Für die Einteilung und Interpretation in Bezug auf unterschiedliche Detail-Level beachte den zugehörigen implementationguide.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-icu-code-klinische-beurteilung"
+        },
+        "name": "MII VS ICU Code Klinische Beurteilung",
+        "description": "Clinical assessment questions, including contraindications and current therapy status.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-icu-code-kontraindikation"
+        },
+        "name": "MII VS ICU Code Kontraindikation",
+        "description": "Assessment questions identifying whether a contraindication to the specified intervention has been found.",
         "exampleBoolean": false
       },
       {
@@ -1197,30 +1568,6 @@
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-icu-code-observation-bilanzen-iso11073"
-        },
-        "name": "MII VS ICU Code Observation Bilanzen ISO11073",
-        "description": "Dieses ValueSet enthaelt Codes fuer die im Kontext einer Bilanz verwendeten ISO/IEEE 11073-Parameter.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-icu-code-observation-bilanzen-loinc"
-        },
-        "name": "MII VS ICU Code Observation Bilanzen LOINC",
-        "description": "Dieses ValueSet enthaelt Codes fuer die im Kontext einer Bilanz verwendeten LOINC-Parameter.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-icu-code-observation-bilanzen-snomed"
-        },
-        "name": "MII VS ICU Code Observation Bilanzen SNOMED",
-        "description": "Dieses ValueSet enthaelt Codes fuer die im Kontext einer Bilanz verwendeten SNOMED-Parameter.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
           "reference": "ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-iso11073"
         },
         "name": "MII VS ICU Code Observation extrakorporale Verfahren ISO11073",
@@ -1241,20 +1588,6 @@
         },
         "name": "MII VS ICU Code Observation extrakorporale Verfahren SNOMED",
         "description": "Dieses ValueSet enthält Codes für die im Kontext von extrakoralen Verfahren eingestellten oder gemessenen Parametern.",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-icu-code-observation-pupillengroesse"
-        },
-        "name": "MII VS ICU Code Observation Pupillengroesse",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "ValueSet/mii-vs-icu-code-observation-pupillensymmetrie"
-        },
-        "name": "MII VS ICU Code Observation Pupillensymmetrie",
         "exampleBoolean": false
       },
       {
@@ -1294,6 +1627,14 @@
       },
       {
         "reference": {
+          "reference": "ValueSet/mii-vs-icu-method-kalorienbedarf"
+        },
+        "name": "MII VS ICU Method Kalorienbedarf",
+        "description": "SNOMED CT qualifiers for how daily energy requirement was determined. The codes do not identify particular equations.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "ValueSet/mii-vs-icu-method-observation-blutdruck"
         },
         "name": "MII VS ICU Method Observation Blutdruck",
@@ -1314,6 +1655,14 @@
         },
         "name": "MII VS ICU Score Category",
         "description": "Value set for ICU score observation categories",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "ValueSet/mii-vs-icu-score-loinc"
+        },
+        "name": "MII VS ICU Score LOINC",
+        "description": "Value set for scores - LOINC codes",
         "exampleBoolean": false
       },
       {
@@ -1366,10 +1715,10 @@
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-icu-unit-equivalent-ucum-milliliter"
+          "reference": "ValueSet/mii-vs-icu-score-snomed"
         },
-        "name": "MII VS ICU Unit equivalent UCUM milliliter",
-        "description": "Dieses ValueSet enthält äquivalente Codes für Milliliter.",
+        "name": "MII VS Score SNOMED CT",
+        "description": "Value set for cores - SNOMED CT codes",
         "exampleBoolean": false
       },
       {
@@ -1485,6 +1834,30 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-muv-bmi"
+        },
+        "description": "Beispiel: MII PR ICU MUV Body Mass Index",
+        "exampleBoolean": true,
+        "name": "Muv Bmi"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie"
+        },
+        "description": "Beispiel: MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie",
+        "exampleBoolean": true,
+        "name": "Muv Energieverbrauch Indirekte Kalorimetrie"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-geburtsgewicht"
+        },
+        "description": "Beispiel: MII PR ICU MUV Geburtsgewicht",
+        "exampleBoolean": true,
+        "name": "Muv Geburtsgewicht"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-muv-herzfrequenz"
         },
         "description": "Beispiel: MII PR ICU MUV Herzfrequenz",
@@ -1554,6 +1927,14 @@
         "description": "Beispiel: MII PR ICU MUV Koerperlaenge",
         "exampleBoolean": true,
         "name": "Muv Koerperlaenge"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-koerperlaenge-bei-geburt"
+        },
+        "description": "Beispiel: MII PR ICU MUV Koerperlaenge Bei Geburt",
+        "exampleBoolean": true,
+        "name": "Muv Koerperlaenge Bei Geburt"
       },
       {
         "reference": {
@@ -1722,6 +2103,14 @@
         "description": "Beispiel: SD MII ICU Koerpertemperatur vaginal",
         "exampleBoolean": true,
         "name": "Muv Koerpertemperatur Vaginal"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-kohlendioxid-produktion"
+        },
+        "description": "Beispiel: MII PR ICU MUV Kohlendioxid Produktion",
+        "exampleBoolean": true,
+        "name": "Muv Kohlendioxid Produktion"
       },
       {
         "reference": {
@@ -1925,6 +2314,46 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-score-bps"
+        },
+        "description": "Beispiel: MII PR ICU Score BPS",
+        "exampleBoolean": true,
+        "name": "Score Bps"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-cam-icu"
+        },
+        "description": "Beispiel: MII PR ICU Score CAM-ICU",
+        "exampleBoolean": true,
+        "name": "Score Cam Icu"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-cam-icu-absent"
+        },
+        "description": "Beispiel: MII PR ICU Score CAM-ICU",
+        "exampleBoolean": true,
+        "name": "Score Cam Icu Absent"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-capd"
+        },
+        "description": "Beispiel: MII PR ICU Score CAPD",
+        "exampleBoolean": true,
+        "name": "Score Capd"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-comfort-b"
+        },
+        "description": "Beispiel: MII PR ICU Score COMFORT-B",
+        "exampleBoolean": true,
+        "name": "Score Comfort B"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-score-faces-pain-scale-revised"
         },
         "description": "Beispiel: MII PR ICU Score Faces Pain Scale Revised",
@@ -1941,6 +2370,22 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-score-icdsc"
+        },
+        "description": "Beispiel: MII PR ICU Score ICDSC",
+        "exampleBoolean": true,
+        "name": "Score Icdsc"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-kuss"
+        },
+        "description": "Beispiel: MII PR ICU Score KUSS",
+        "exampleBoolean": true,
+        "name": "Score Kuss"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-score-numerische-ratingskala"
         },
         "description": "Beispiel: MII PR ICU Score Numerische Ratingskala",
@@ -1954,6 +2399,22 @@
         "description": "Beispiel: MII PR ICU Score RASS",
         "exampleBoolean": true,
         "name": "Score Rass"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-sos"
+        },
+        "description": "Beispiel: MII PR ICU Score SOS",
+        "exampleBoolean": true,
+        "name": "Score Sos"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-score-sos-pd"
+        },
+        "description": "Beispiel: MII PR ICU Score SOS-PD",
+        "exampleBoolean": true,
+        "name": "Score Sos Pd"
       },
       {
         "reference": {
@@ -2021,19 +2482,19 @@
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-exspiratori-gasf-eingest"
+          "reference": "Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-eingest"
         },
-        "description": "Beispiel: MII PR ICU Atemwegsdruck Bei Null Expiratorischem Gasfluss",
+        "description": "Beispiel: MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss",
         "exampleBoolean": true,
-        "name": "Vent Atemwegsdruck Bei Null Exspiratori Gasf Eingest"
+        "name": "Vent Atemwegsdruck Bei Null Inspiratori Gasf Eingest"
       },
       {
         "reference": {
-          "reference": "Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-exspiratori-gasf-gemess"
+          "reference": "Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-gemess"
         },
-        "description": "Beispiel: MII PR ICU Atemwegsdruck Bei Null Expiratorischem Gasfluss",
+        "description": "Beispiel: MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss",
         "exampleBoolean": true,
-        "name": "Vent Atemwegsdruck Bei Null Exspiratori Gasf Gemess"
+        "name": "Vent Atemwegsdruck Bei Null Inspiratori Gasf Gemess"
       },
       {
         "reference": {
@@ -2095,9 +2556,17 @@
         "reference": {
           "reference": "Observation/mii-exa-icu-vent-dynamische-kompliance"
         },
-        "description": "Beispiel: MII PR ICU Dynamische Kompliance",
+        "description": "Beispiel: MII PR ICU Dynamische Compliance (Legacy)",
         "exampleBoolean": true,
-        "name": "Vent Dynamische Kompliance"
+        "name": "Vent Dynamische Compliance"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-vent-dynamische-lungencompliance"
+        },
+        "description": "Beispiel: MII PR ICU Dynamische Lungencompliance",
+        "exampleBoolean": true,
+        "name": "Vent Dynamische Lungencompliance"
       },
       {
         "reference": {
@@ -2293,6 +2762,14 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-vent-totale-dynamische-compliance"
+        },
+        "description": "Beispiel: MII PR ICU Totale Dynamische Compliance",
+        "exampleBoolean": true,
+        "name": "Vent Totale Dynamische Compliance"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-vent-unterstuetzungsdruck-beatmung"
         },
         "description": "Beispiel: MII PR ICU Unterstuetzungsdruck Beatmung",
@@ -2343,7 +2820,394 @@
         {
           "nameUrl": "profiles.html",
           "title": "Profiles",
-          "generation": "markdown"
+          "generation": "markdown",
+          "page": [
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz.html",
+              "title": "MII PR ICU Bilanz",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-blutverlust.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Blutverlust",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Drainage Generisch",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-magensonde.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Magensonde",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-op-drainage.html",
+              "title": "MII PR ICU Bilanz Ausfuhr OP Drainage",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Pankreasdrainage",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-stuhlgang.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Stuhlgang",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-urin.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Urin",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-ausfuhr-wunddrainage.html",
+              "title": "MII PR ICU Bilanz Ausfuhr Wunddrainage",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch.html",
+              "title": "MII PR ICU Bilanz Einfuhr Abgepumpte Muttermilch",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.html",
+              "title": "MII PR ICU Bilanz Einfuhr Enterale Fluessigkeit",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.html",
+              "title": "MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-muttermilch.html",
+              "title": "MII PR ICU Bilanz Einfuhr Muttermilch",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit.html",
+              "title": "MII PR ICU Bilanz Einfuhr Orale Fluessigkeit",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.html",
+              "title": "MII PR ICU Bilanz Einfuhr Saeuglingsnahrung",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-einfuhr-spendermilch.html",
+              "title": "MII PR ICU Bilanz Einfuhr Spendermilch",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html",
+              "title": "MII PR ICU Bilanz Tagesbilanz Fluessigkeit",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html",
+              "title": "MII PR ICU MUV zerebraler Perfusionsdruck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-score-rass.html",
+              "title": "MII PR ICU Score RASS",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-untersuchung-pupillenbefund.html",
+              "title": "MII PR ICU Untersuchung Pupillenbefund",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-untersuchung-pupillenform.html",
+              "title": "MII PR ICU Untersuchung Pupillenform",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-untersuchung-pupillengroesse.html",
+              "title": "MII PR ICU Untersuchung Pupillengroesse",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html",
+              "title": "MII PR ICU Untersuchung Pupillenlichtreaktion Direkt",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html",
+              "title": "MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-mii-pr-icu-untersuchung-pupillensymmetrie.html",
+              "title": "MII PR ICU Untersuchung Pupillensymmetrie",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-herzzeitvolumen.html",
+              "title": "SD MII ICU Herzzeitvolumen",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-ideales-koerpergewicht.html",
+              "title": "SD MII ICU Ideales Koerpergewicht",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-intrakranieller-druck-icp.html",
+              "title": "SD MII ICU Intrakranieller Druck ICP",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpergewicht-percentil-altersabhaengig.html",
+              "title": "SD MII ICU Koerpergewicht Percentil Altersabhaengig",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpergroesse-percentil-altersabhaengig.html",
+              "title": "SD MII ICU Koerpergroesse Percentil",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerperkerntemperatur-stirn.html",
+              "title": "SD MII ICU Koerperkerntemperatur Stirn",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-achsel.html",
+              "title": "SD MII ICU Koerpertemperatur Achsel",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-atemwege.html",
+              "title": "SD MII ICU Koerpertemperatur Atemwege",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-blut.html",
+              "title": "SD MII ICU Koerpertemperatur Blut",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-brust.html",
+              "title": "SD MII ICU Koerpertemperatur Brust",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-brustwirbelsaeule.html",
+              "title": "SD MII ICU Koerpertemperatur Brustwirbelsaeule",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-gelenk.html",
+              "title": "SD MII ICU Koerpertemperatur Gelenk",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-generisch.html",
+              "title": "SD MII ICU Koerpertemperatur Generisch",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-halswirbelsaeule.html",
+              "title": "SD MII ICU Koerpertemperatur Halswirbelsaeule",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-harnblase.html",
+              "title": "SD MII ICU Koerpertemperatur Harnblase",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-kern.html",
+              "title": "SD MII ICU Koerpertemperatur Kern",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-leiste.html",
+              "title": "SD MII ICU Koerpertemperatur Leiste",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-lendenwirbelsaeule.html",
+              "title": "SD MII ICU Koerpertemperatur Lendenwirbelsaeule",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-myokard.html",
+              "title": "SD MII ICU Koerpertemperatur Myokard",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-nasal.html",
+              "title": "SD MII ICU Koerpertemperatur nasal",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-nasen-rachen-raum.html",
+              "title": "SD MII ICU Koerpertemperatur Nasen-Rachen-Raum",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-rektal.html",
+              "title": "SD MII ICU Koerpertemperatur rektal",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-speiseroehre.html",
+              "title": "SD MII ICU Koerpertemperatur Speiseroehre",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-stirn.html",
+              "title": "SD MII ICU Koerpertemperatur Stirn",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-trommelfell.html",
+              "title": "SD MII ICU Koerpertemperatur Trommelfell",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html",
+              "title": "SD MII ICU Koerpertemperatur unter der Zunge",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-koerpertemperatur-vaginal.html",
+              "title": "SD MII ICU Koerpertemperatur vaginal",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksatrialer-druck.html",
+              "title": "SD MII ICU Linksatrialer Druck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung.html",
+              "title": "SD MII ICU Linksventrikulaerer Herzindex durch Indikatorverduennung",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung.html",
+              "title": "SD MII ICU Linksventrikulaeres Schlagvolumen Durch Indikatorverduennung",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventri-schlagvolumenindex-durch-indikatorverd.html",
+              "title": "SD MII ICU Linksventrikulaerer Schlagvolumenindex Durch Indikatorverduennung",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventrikulaerer-druck.html",
+              "title": "SD MII ICU Linksventrikulaerer Druck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventrikulaerer-herzindex.html",
+              "title": "SD MII ICU Linksventrikulaerer Herzindex",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventrikulaeres-schlagvolumen.html",
+              "title": "SD MII ICU Linksventrikulaeres Schlagvolumen",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-linksventrikulaeres-schlagvolumenindex.html",
+              "title": "SD MII ICU Linksventrikulaeres Schlagvolumenindex",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html",
+              "title": "SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-monitoring-und-vitaldaten.html",
+              "title": "SD MII ICU Monitoring und Vitaldaten",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-o2saettigung-im-arteriellen-blut-durch-pulsoxymetrie.html",
+              "title": "SD MII ICU Sauerstoffsaettigung Im Arteriellen Blut Durch Pulsoxymetrie",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-o2saettigung-im-blut-postduktal-durch-pulsoxymetrie.html",
+              "title": "SD MII ICU Sauerstoffsaettigung Im Blut Postduktal Durch Pulsoxymetrie",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-o2saettigung-im-blut-preduktal-durch-pulsoxymetrie.html",
+              "title": "SD MII ICU Sauerstoffsaettigung Im Blut Preduktal Durch Pulsoxymetrie",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-pulmonalarterieller-blutdruck.html",
+              "title": "SD MII ICU Pulmonalarterieller Blutdruck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-pulmonalarterieller-wedge-druck.html",
+              "title": "SD MII ICU Pulmonalarterieller Wedge Druck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-pulmonalvaskulaerer-widerstandsindex.html",
+              "title": "SD MII ICU Pulmonalvaskulaerer Widerstandsindex",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-puls.html",
+              "title": "SD MII ICU Puls",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-rechtsatrialer-druck.html",
+              "title": "SD MII ICU Rechtsatrialer Druck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-rechtsventrikulaerer-druck.html",
+              "title": "SD MII ICU Rechtsventrikulaerer Druck",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-sonstige-pulsatile-druecke-generisch.html",
+              "title": "SD MII ICU Sonstige pulsatile Druecke Generisch",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-systemischer-vaskulaerer-widerstandsindex.html",
+              "title": "SD MII ICU Systemischer Vaskulaerer Widerstandsindex",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "extern-sd-mii-icu-zentralvenoeser-blutdruck.html",
+              "title": "SD MII ICU Zentralvenoeser Blutdruck",
+              "generation": "markdown"
+            }
+          ]
         },
         {
           "nameUrl": "capability-statements.html",
@@ -2417,6 +3281,10 @@
       {
         "code": "path-pages",
         "value": "input/intro-notes"
+      },
+      {
+        "code": "path-data",
+        "value": "input/data"
       },
       {
         "code": "i18n-default-lang",

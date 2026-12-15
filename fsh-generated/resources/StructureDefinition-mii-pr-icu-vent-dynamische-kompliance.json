@@ -2,10 +2,10 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-vent-dynamische-kompliance",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Dynamische_Kompliance",
-  "title": "MII PR ICU Dynamische Kompliance",
-  "status": "active",
+  "title": "MII PR ICU Dynamische Compliance (Legacy)",
+  "status": "retired",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -35,8 +36,7 @@
           "coding": [
             {
               "code": "40617009",
-              "system": "http://snomed.info/sct",
-              "display": "Artificial ventilation (regime/therapy)"
+              "system": "http://snomed.info/sct"
             }
           ]
         }
@@ -54,7 +54,7 @@
         "max": "1",
         "patternCoding": {
           "code": "250823005",
-          "display": "Total dynamic compliance (observable entity)"
+          "system": "http://snomed.info/sct"
         }
       },
       {
@@ -65,7 +65,7 @@
         "max": "1",
         "patternCoding": {
           "code": "60827-3",
-          "display": "Compliance.dynamic"
+          "system": "http://loinc.org"
         }
       },
       {
@@ -76,7 +76,7 @@
         "max": "1",
         "patternCoding": {
           "code": "151692",
-          "display": "Change of tidal volume per unit change of transthoracic pressure."
+          "system": "urn:iso:std:iso:11073:10101"
         }
       },
       {

@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-vent-einstellung-inspirationsdruck",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-einstellung-inspirationsdruck",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Einstellung_Inspirationsdruck",
   "title": "MII PR ICU Einstellung Inspirationsdruck",
   "status": "draft",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Inspiratory pressure set on the ventilator (pInsp) for pressure-controlled breaths.",
   "purpose": "Das Profil bezieht sich auf die Einstellung des inspiratorischen Beatmungsdrucks am Beatmungsgerät.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
@@ -36,8 +37,7 @@
           "coding": [
             {
               "code": "40617009",
-              "system": "http://snomed.info/sct",
-              "display": "Artificial ventilation (regime/therapy)"
+              "system": "http://snomed.info/sct"
             }
           ]
         }
@@ -61,7 +61,7 @@
         "max": "1",
         "patternCoding": {
           "code": "76003-3",
-          "display": "Pressure Respiratory system airway --during inspiration on ventilator"
+          "system": "http://loinc.org"
         }
       },
       {
@@ -72,7 +72,7 @@
         "max": "1",
         "patternCoding": {
           "code": "151972",
-          "display": "Airway pressure, primarily during an inspiratory phase"
+          "system": "urn:iso:std:iso:11073:10101"
         }
       },
       {

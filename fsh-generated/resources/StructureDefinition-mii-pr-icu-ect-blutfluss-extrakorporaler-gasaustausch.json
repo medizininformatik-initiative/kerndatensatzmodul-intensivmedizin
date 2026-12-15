@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch",
-  "version": "2027.0.0-ballot.rc1",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_ECT_Blutfluss_Extrakorporaler_Gasaustausch",
   "title": "MII PR ICU Blutfluss Extrakorporaler Gasaustausch",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Blood flow through the circuit of an extracorporeal gas exchange, such as ECMO or ECCO2R.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

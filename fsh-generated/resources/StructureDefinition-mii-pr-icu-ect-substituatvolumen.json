@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-ect-substituatvolumen",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-substituatvolumen",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_ECT_Substituatvolumen",
   "title": "MII PR ICU Substituatvolumen",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,

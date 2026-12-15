@@ -2,6 +2,7 @@ Profile: MII_PR_ICU_Parameter_Von_Beatmung
 Parent: Observation
 Id: mii-pr-icu-parameter-von-beatmung
 Title: "MII PR ICU Parameter von Beatmung"
+Description: "Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialised ventilation profiles derive from it."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-beatmung"
@@ -33,21 +34,24 @@ Title: "MII PR ICU Parameter von Beatmung"
 * code.coding ^slicing.ordered = false
 * code.coding ^slicing.rules = #open
 * code.coding contains sct 0..
-* code.coding[sct] from mii-vs-icu-code-observation-beatmung-snomed  (required)
+* code.coding[sct] from mii-vs-icu-code-observation-beatmung-snomed  (extensible)
+* code.coding[sct] ^patternCoding.system = $sct  // Diskriminator pattern:$this braucht ein Muster am Slice (#114)
 * code.coding[sct].system = $sct
 * code.coding[sct] MS
 * code.coding[sct].system 1..1 MS
 * code.coding[sct].code 1..1 MS
 * code.coding[sct].display MS
 * code.coding contains loinc 0..
-* code.coding[loinc] from mii-vs-icu-code-observation-beatmung-loinc  (required)
+* code.coding[loinc] from mii-vs-icu-code-observation-beatmung-loinc  (extensible)
+* code.coding[loinc] ^patternCoding.system = $loinc  // Diskriminator pattern:$this braucht ein Muster am Slice (#114)
 * code.coding[loinc].system = $loinc
 * code.coding[loinc] MS
 * code.coding[loinc].system 1..1 MS
 * code.coding[loinc].code 1..1 MS
 * code.coding[loinc].display MS
 * code.coding contains IEEE-11073 0..
-* code.coding[IEEE-11073] from mii-vs-icu-code-observation-beatmung-iso11073 (required)
+* code.coding[IEEE-11073] from mii-vs-icu-code-observation-beatmung-iso11073 (extensible)
+* code.coding[IEEE-11073] ^patternCoding.system = $ieee-11073  // Diskriminator pattern:$this braucht ein Muster am Slice (#114)
 * code.coding[IEEE-11073].system = $ieee-11073
 * code.coding[IEEE-11073] MS
 * code.coding[IEEE-11073].system 1..1 MS
@@ -73,3 +77,17 @@ Title: "MII PR ICU Parameter von Beatmung"
 * bodySite from mii-vs-icu-body-site-observation-beatmung (extensible)
 * device only Reference(MII_PR_ICU_Devicemetric_Eingestellte_Gemessene_Parameter_Beatmung)
 * device MS
+
+// Terminologie-Versionierung: Coding.version 1..1 MS, Coding.display 0..1 MS (Best Practice "Umgang mit Terminologien")
+* bodySite.coding.display 0..1 MS
+* bodySite.coding.version 1..1 MS
+* category.coding.display 0..1 MS
+* category.coding.version 1..1 MS
+* code.coding.display 0..1 MS
+* code.coding.version 1..1 MS
+* code.coding[IEEE-11073].display 0..1 MS
+* code.coding[IEEE-11073].version 1..1 MS
+* code.coding[loinc].version 1..1 MS
+* code.coding[sct].version 1..1 MS
+* dataAbsentReason.coding.display 0..1 MS
+* dataAbsentReason.coding.version 1..1 MS

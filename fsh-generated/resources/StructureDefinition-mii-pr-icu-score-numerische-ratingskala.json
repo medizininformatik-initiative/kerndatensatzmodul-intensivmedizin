@@ -5,7 +5,7 @@
   "version": "2026.0.0",
   "name": "MII_PR_ICU_Score_Numerische_Ratingskala",
   "title": "MII PR ICU Score Numerische Ratingskala",
-  "status": "draft",
+  "status": "active",
   "publisher": "Medizininformatik Initiative",
   "contact": [
     {
@@ -56,11 +56,6 @@
         "patternCode": "1284857008"
       },
       {
-        "id": "Observation.code.coding:sct.display",
-        "path": "Observation.code.coding.display",
-        "patternString": "Numeric Pain Rating Scale score (observable entity)"
-      },
-      {
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
         "type": [
@@ -68,6 +63,11 @@
             "code": "integer"
           }
         ]
+      },
+      {
+        "id": "Observation.component",
+        "path": "Observation.component",
+        "max": "0"
       }
     ]
   }

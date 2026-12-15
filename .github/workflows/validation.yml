@@ -34,7 +34,9 @@
 #            bootstrap keeps it).
 #
 # Fixed versions: the reusable workflows are pinned to a FIXED commit SHA
-#            of kerndatensatz-meta (not the moving @master the wiki shows).
+#            of mii-kds-module-template. They moved there from
+#            kerndatensatz-meta (meta #251); meta master is frozen only so that
+#            old SHA pins keep resolving and gets no further fixes.
 #            SUSHI + Java-validator versions are pinned with a repo-var override.
 #
 # Secrets (human prerequisites — CI cannot obtain them by itself):
@@ -64,6 +66,58 @@ permissions:
   pull-requests: write
 
 jobs:
+  profile-regressions:
+    name: ICU profile regressions and ISiK parity
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "22"
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Load ISiK dependency snapshots
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: medizininformatik-initiative/fhir-package-store
+          ref: cache-store
+          path: .fhir-package-store
+          persist-credentials: false
+      - name: Seed the FHIR package cache
+        run: |
+          mkdir -p "${HOME}/.fhir/packages"
+          cp -r .fhir-package-store/packages/. "${HOME}/.fhir/packages/"
+      - name: Compile current FSH
+        run: |
+          sushi_version=$(sed -n 's/^  SUSHI_VERSION: "\([^"]*\)"/\1/p' .github/workflows/ig-publisher.yml)
+          npm install --global "fsh-sushi@${sushi_version}"
+          sushi . --out "${RUNNER_TEMP}/icu-regressions"
+      - name: Check monitoring rules against the pinned ISiK package
+        run: |
+          python3 tests/profiles/check-monitoring-isik-parity.py \
+            "${HOME}/.fhir/packages/de.gematik.isik#6.0.0/package/StructureDefinition-sd-mii-icu-monitoring-und-vitaldaten.json" \
+            "${RUNNER_TEMP}/icu-regressions/fsh-generated/resources/StructureDefinition-mii-pr-icu-monitoring-und-vitaldaten.json"
+      - name: Run structural positive and negative cases
+        run: |
+          set -euo pipefail
+          # Reuse the IG toolchain pins and verify the downloaded executable.
+          version=$(sed -n 's/^  PUBLISHER_VERSION: "\([^"]*\)"/\1/p' .github/workflows/ig-publisher.yml)
+          checksum=$(sed -n 's/^  PUBLISHER_SHA256: "\([^"]*\)"/\1/p' .github/workflows/ig-publisher.yml)
+          curl --fail --location --silent --show-error \
+            "https://github.com/HL7/fhir-ig-publisher/releases/download/${version}/publisher.jar" \
+            --output "${RUNNER_TEMP}/publisher.jar"
+          echo "${checksum}  ${RUNNER_TEMP}/publisher.jar" | sha256sum --check
+          java -Xmx3g -cp "${RUNNER_TEMP}/publisher.jar" tests/profiles/RunProfileTests.java \
+            "${RUNNER_TEMP}/icu-regressions/fsh-generated/resources" tests/profiles/profiles.json
+      - name: Check the release draft filter
+        run: python3 scripts/strip-drafts.py --dry-run
+
   # The upstream dotnet workflow declares SIMPLIFIER_USERNAME/SIMPLIFIER_PASSWORD
   # as REQUIRED secrets — calling it without them fails at workflow evaluation
   # with zero steps ("Secret SIMPLIFIER_USERNAME is required, but not
@@ -96,7 +150,7 @@ jobs:
     # ON by default, and only on created modules — the placeholder
     # template repo cannot produce clean SUSHI output for validation.
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.dotnet-validation-guard.outputs.has_creds == 'true' }}
-    uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_dotnet_validation.yml@1db2e534704d92e5ee0cde663ce3e7ccd8825fa7 # kerndatensatz-meta master @ 2026-09-14
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_dotnet_validation.yml@793a50274dfa00c24ac386a84a63f3fa527a4e2a # mii-kds-module-template dev @ 2026-11-05 (#52)
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
@@ -133,20 +187,29 @@ jobs:
     name: HL7 Java validator (SU-TermServ)
     needs: java-validation-guard
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.java-validation-guard.outputs.has_cert == 'true' }}
-    uses: medizininformatik-initiative/kerndatensatz-meta/.github/workflows/ci_java_validation.yml@1db2e534704d92e5ee0cde663ce3e7ccd8825fa7 # kerndatensatz-meta master @ 2026-09-14
+    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@793a50274dfa00c24ac386a84a63f3fa527a4e2a # mii-kds-module-template dev @ 2026-11-05 (#52)
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
       PATH_TO_EXAMPLES: fsh-generated/resources
       JAVA_VALIDATION_ENABLED: true
+      # Compile FSH in the job so the validator checks the current FSH source,
+      # not the committed fsh-generated/. The reusable workflow snapshots the
+      # dependencies (fhir-pkg-tool) before SUSHI since template #52, so the
+      # differential-only ISiK base profiles no longer break SUSHI. Same
+      # pinned SUSHI as the .NET job above; overridable via the repo variable.
+      SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.20.1' }}
       # Pinned Java validator (fixed versions); mirrors the reusable workflow's
       # own default at the pinned SHA. Overridable via the repo variable.
-      JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.5.7' }}
+      JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.10.4' }}
       # Wire the repo's advisor file into the validator CLI. The reusable
       # workflow passes JAVA_VALIDATION_OPTIONS verbatim to validator_cli.jar
       # (verified at the pinned SHA); without this the advisor.json shipped at
       # the repo root would be read by NOTHING and the "suppressed via
       # advisor.json" contract in this file's header would be false.
+      # The reusable workflow adds -output validation.json / -html-output
+      # validation.html / -txLog itself and prints the validator output on
+      # failure, so only the advisor file is passed here.
       JAVA_VALIDATION_OPTIONS: "-advisor-file advisor.json"
       VALIDATION_REPORT_FILTERS: |
         filename | messageId | detailsWildcard | location

@@ -30,11 +30,11 @@
         "path": "Observation",
         "constraint": [
           {
-            "key": "gcs-total-range",
+            "key": "mii-icu-score-gcs-total-range",
             "human": "Glasgow Coma Scale Gesamtscore muss zwischen 3 und 15 liegen.",
             "source": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-gcs",
             "severity": "error",
-            "expression": "value.exists() implies (value.ofType(Quantity) >= 3 and value.ofType(Quantity) <= 15)"
+            "expression": "value.exists() implies (value.ofType(Quantity).value >= 3 and value.ofType(Quantity).value <= 15)"
           }
         ]
       },
@@ -61,11 +61,6 @@
         "patternCode": "9269-2"
       },
       {
-        "id": "Observation.code.coding:loinc.display",
-        "path": "Observation.code.coding.display",
-        "patternString": "Glasgow coma score total"
-      },
-      {
         "id": "Observation.code.coding:sct",
         "path": "Observation.code.coding",
         "sliceName": "sct",
@@ -75,11 +70,6 @@
         "id": "Observation.code.coding:sct.code",
         "path": "Observation.code.coding.code",
         "patternCode": "248241002"
-      },
-      {
-        "id": "Observation.code.coding:sct.display",
-        "path": "Observation.code.coding.display",
-        "patternString": "Glasgow coma score (observable entity)"
       },
       {
         "id": "Observation.code.coding:ieee11073",
@@ -96,7 +86,6 @@
         "id": "Observation.value[x]",
         "path": "Observation.value[x]",
         "short": "GCS Gesamtwert",
-        "min": 1,
         "type": [
           {
             "code": "Quantity"
@@ -154,23 +143,25 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.component:GCSeyes.code",
+        "path": "Observation.component.code",
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "9267-6",
+              "system": "http://loinc.org"
+            }
+          ]
+        }
+      },
+      {
         "id": "Observation.component:GCSeyes.code.coding.system",
         "path": "Observation.component.code.coding.system",
-        "min": 1,
-        "patternUri": "http://loinc.org",
         "mustSupport": true
       },
       {
         "id": "Observation.component:GCSeyes.code.coding.code",
         "path": "Observation.component.code.coding.code",
-        "min": 1,
-        "patternCode": "9267-6",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.component:GCSeyes.code.coding.display",
-        "path": "Observation.component.code.coding.display",
-        "min": 1,
         "mustSupport": true
       },
       {
@@ -187,6 +178,17 @@
         }
       },
       {
+        "id": "Observation.component:GCSeyes.value[x].coding.version",
+        "path": "Observation.component.value[x].coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:GCSeyes.value[x].coding.display",
+        "path": "Observation.component.value[x].coding.display",
+        "mustSupport": true
+      },
+      {
         "id": "Observation.component:GCSmotor",
         "path": "Observation.component",
         "sliceName": "GCSmotor",
@@ -195,23 +197,25 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.component:GCSmotor.code",
+        "path": "Observation.component.code",
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "9268-4",
+              "system": "http://loinc.org"
+            }
+          ]
+        }
+      },
+      {
         "id": "Observation.component:GCSmotor.code.coding.system",
         "path": "Observation.component.code.coding.system",
-        "min": 1,
-        "patternUri": "http://loinc.org",
         "mustSupport": true
       },
       {
         "id": "Observation.component:GCSmotor.code.coding.code",
         "path": "Observation.component.code.coding.code",
-        "min": 1,
-        "patternCode": "9268-4",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.component:GCSmotor.code.coding.display",
-        "path": "Observation.component.code.coding.display",
-        "min": 1,
         "mustSupport": true
       },
       {
@@ -228,6 +232,17 @@
         }
       },
       {
+        "id": "Observation.component:GCSmotor.value[x].coding.version",
+        "path": "Observation.component.value[x].coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:GCSmotor.value[x].coding.display",
+        "path": "Observation.component.value[x].coding.display",
+        "mustSupport": true
+      },
+      {
         "id": "Observation.component:GCSverbal",
         "path": "Observation.component",
         "sliceName": "GCSverbal",
@@ -236,23 +251,25 @@
         "mustSupport": true
       },
       {
+        "id": "Observation.component:GCSverbal.code",
+        "path": "Observation.component.code",
+        "patternCodeableConcept": {
+          "coding": [
+            {
+              "code": "9270-0",
+              "system": "http://loinc.org"
+            }
+          ]
+        }
+      },
+      {
         "id": "Observation.component:GCSverbal.code.coding.system",
         "path": "Observation.component.code.coding.system",
-        "min": 1,
-        "patternUri": "http://loinc.org",
         "mustSupport": true
       },
       {
         "id": "Observation.component:GCSverbal.code.coding.code",
         "path": "Observation.component.code.coding.code",
-        "min": 1,
-        "patternCode": "9270-0",
-        "mustSupport": true
-      },
-      {
-        "id": "Observation.component:GCSverbal.code.coding.display",
-        "path": "Observation.component.code.coding.display",
-        "min": 1,
         "mustSupport": true
       },
       {
@@ -267,6 +284,17 @@
           "strength": "required",
           "valueSet": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-component-gcs-verbal"
         }
+      },
+      {
+        "id": "Observation.component:GCSverbal.value[x].coding.version",
+        "path": "Observation.component.value[x].coding.version",
+        "min": 1,
+        "mustSupport": true
+      },
+      {
+        "id": "Observation.component:GCSverbal.value[x].coding.display",
+        "path": "Observation.component.value[x].coding.display",
+        "mustSupport": true
       }
     ]
   }

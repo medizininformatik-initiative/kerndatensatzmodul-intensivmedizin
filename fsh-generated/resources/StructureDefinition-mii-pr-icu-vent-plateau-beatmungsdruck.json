@@ -2,7 +2,7 @@
   "resourceType": "StructureDefinition",
   "id": "mii-pr-icu-vent-plateau-beatmungsdruck",
   "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-plateau-beatmungsdruck",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "name": "MII_PR_ICU_VENT_Plateau_Beatmungsdruck",
   "title": "MII PR ICU Plateau Beatmungsdruck",
   "status": "active",
@@ -17,6 +17,7 @@
       ]
     }
   ],
+  "description": "Plateau pressure: the airway pressure at the end of inspiration while the gas flow is paused.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": false,
@@ -35,8 +36,7 @@
           "coding": [
             {
               "code": "40617009",
-              "system": "http://snomed.info/sct",
-              "display": "Artificial ventilation (regime/therapy)"
+              "system": "http://snomed.info/sct"
             }
           ]
         }
@@ -54,7 +54,7 @@
         "max": "1",
         "patternCoding": {
           "code": "698822002",
-          "display": "Airway plateau pressure (observable entity)"
+          "system": "http://snomed.info/sct"
         }
       },
       {
@@ -65,7 +65,7 @@
         "max": "1",
         "patternCoding": {
           "code": "76259-1",
-          "display": "Pressure.plateau Respiratory system airway --on ventilator"
+          "system": "http://loinc.org"
         }
       },
       {
@@ -76,7 +76,7 @@
         "max": "1",
         "patternCoding": {
           "code": "152424",
-          "display": "Pressure in airway in plateau phase during mechanical ventilation."
+          "system": "urn:iso:std:iso:11073:10101"
         }
       },
       {
