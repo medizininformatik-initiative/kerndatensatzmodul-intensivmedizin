@@ -4,6 +4,8 @@ All changes are listed here.
 
 ## Changes in 2027.0.0
 
+- `fix` Refresh the vendored rendering template from its central source to 1.4.2 (base template 1.1.1), including language-navigation and translated-page fixes. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 - `fix` Correct both FiO2 examples to 30 % with profile-conformant measurement codings; align pupillary light-reaction and stool-output examples with ISiK 6. Align the publication request with version 2027.0.0, repair documentation links and declare historical ValueSet URL exceptions without changing canonicals. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
 
 ## Changes in 2027.0.0-ballot
