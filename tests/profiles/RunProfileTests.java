@@ -9,8 +9,8 @@ import java.util.Set;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import org.hl7.fhir.validation.ValidationEngine;
-import org.hl7.fhir.r5.elementmodel.Manager.FhirFormat;
-import org.hl7.fhir.r5.model.OperationOutcome;
+import org.hl7.fhir.model.utilities.formats.FhirFormat;
+import org.hl7.fhir.model.core.OperationOutcome;
 
 /** Structural regression tests. External terminology is checked by the online CI job. */
 public class RunProfileTests {
@@ -80,7 +80,7 @@ public class RunProfileTests {
         try (var input = Files.newInputStream(source)) {
           outcome = engine.validate(FhirFormat.JSON, input, List.of(canonical));
         }
-        var errors = outcome.getIssue().stream().filter(issue ->
+        var errors = outcome.getIssueList().stream().filter(issue ->
             issue.getSeverity() == OperationOutcome.IssueSeverity.ERROR ||
             issue.getSeverity() == OperationOutcome.IssueSeverity.FATAL).toList();
         boolean matches = errors.isEmpty() == test.get("valid").getAsBoolean();
@@ -89,7 +89,7 @@ public class RunProfileTests {
         if (!matches) {
           failures++;
           for (var error : errors) {
-            System.out.println("  " + error.getExpression() + " " + error.getDetails().getText());
+            System.out.println("  " + error.getExpressionList() + " " + error.getDetails().getText());
           }
         }
       }

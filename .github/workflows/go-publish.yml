@@ -662,10 +662,12 @@ jobs:
             # local SU-TermServ proxy against publisher 2.3.1+ SSRF hardening
             # (basis idiom). Path is workspace-absolute because this build runs
             # inside the source/ checkout.
+            cp "${GITHUB_WORKSPACE}/source/.github/fhir-settings.json" "${RUNNER_TEMP}/ig-fhir-settings.json"
             java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" \
               -ig ig.ini \
               -tx "${TX_URL}" \
-              -fhir-settings "${GITHUB_WORKSPACE}/source/.github/fhir-settings.json"
+              -fhir-settings "${RUNNER_TEMP}/ig-fhir-settings.json" \
+              -trust-template "${GITHUB_WORKSPACE}/source/ig-template"
           )
 
           jq empty source/output/qa.json
@@ -828,6 +830,8 @@ jobs:
             -zips "${RUNNER_TEMP}/publication-zips" \
             -date "${PUBLICATION_DATE}" \
             -tx "${TX_URL}" \
+            -fhir-settings "${RUNNER_TEMP}/ig-fhir-settings.json" \
+            -trust-template "${GITHUB_WORKSPACE}/source/ig-template" \
             2>&1 | tee "${RUNNER_TEMP}/go-publish.log"
 
       - name: Correct and validate FHIR IG registry entry
