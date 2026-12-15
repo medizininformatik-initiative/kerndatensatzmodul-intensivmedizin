@@ -47,7 +47,7 @@
 </div>
 </div></details>
 <details>
-<summary>Ventilation values<span class="cnt">35</span></summary><div class="body">
+<summary>Ventilation values<span class="cnt">37</span></summary><div class="body">
 <p class="generic"><b>Generic:</b> <a href="StructureDefinition-mii-pr-icu-beatmung.html">Beatmung</a> &middot; <a href="StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html">Eingestellte Gemessene Parameter Beatmung</a> &middot; <a href="StructureDefinition-mii-pr-icu-parameter-von-beatmung.html">Parameter von Beatmung</a></p>
 <div class="items">
 <a href="StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.html">Atemwegsdruck bei inspiratorischem Nullfluss</a>
@@ -58,7 +58,7 @@
 <a href="StructureDefinition-mii-pr-icu-vent-beatmungszeit-hohem-druck.html">Beatmungszeit Hohem Druck</a>
 <a href="StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.html">Beatmungszeit Niedrigem Druck</a>
 <a href="StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.html">Druckdifferenz Beatmung</a>
-<a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html">Dynamische Compliance</a>
+<a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html">Dynamische Compliance (Legacy)</a>
 <a href="StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.html">Eingestellter Inspiratorischer Gasfluss</a>
 <a href="StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.html">Einstellung Ausatmungszeit Beatmung</a>
 <a href="StructureDefinition-mii-pr-icu-vent-einstellung-einatmungszeit-beatmung.html">Einstellung Einatmungszeit Beatmung</a>
@@ -80,6 +80,8 @@
 <a href="StructureDefinition-mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet.html">Spontane Mechanische Atemfrequenz Beatmet</a>
 <a href="StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.html">Spontanes Atemzugvolumen</a>
 <a href="StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.html">Spontanes Plus Mechanisches Atemzugvolumen</a>
+<a href="StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html">Dynamische Lungencompliance</a>
+<a href="StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html">Totale Dynamische Compliance</a>
 <a href="StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.html">Unterstuetzungsdruck Beatmung</a>
 <a href="StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.html">Zeitverhaeltnis Ein Ausatmung</a>
 </div>

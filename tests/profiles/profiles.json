@@ -1409,6 +1409,166 @@
           "description": "Negative PN can retain supporting evidence"
         }
       ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance",
+      "tests": [
+        {
+          "source": "valid/icu-totale-dynamische-compliance-measured.json",
+          "valid": true,
+          "description": "Single unambiguous measurement code"
+        },
+        {
+          "source": "valid/icu-totale-dynamische-compliance-absent.json",
+          "valid": true,
+          "description": "Absent result is allowed instead of a quantity"
+        },
+        {
+          "source": "valid/icu-totale-dynamische-compliance-period.json",
+          "valid": true,
+          "description": "Clinically relevant measurement period"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-other-measurand.json",
+          "valid": false,
+          "description": "Other compliance measurand cannot replace the required code"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-mixed-codes.json",
+          "valid": false,
+          "description": "Total and pulmonary measurement codings cannot be mixed"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-ieee-code.json",
+          "valid": false,
+          "description": "Ambiguous IEEE coding is excluded"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-code-version.json",
+          "valid": false,
+          "description": "Measurement code version is mandatory"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-code.json",
+          "valid": false,
+          "description": "A measurement coding is mandatory"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-wrong-unit.json",
+          "valid": false,
+          "description": "A volume alone is not compliance"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-number.json",
+          "valid": false,
+          "description": "Quantity requires a numerical result"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-no-result.json",
+          "valid": false,
+          "description": "A value or dataAbsentReason is required"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-value-and-absent.json",
+          "valid": false,
+          "description": "A value and absent reason are mutually exclusive"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-component.json",
+          "valid": false,
+          "description": "This profile represents one scalar compliance measurement"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-missing-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        },
+        {
+          "source": "invalid/icu-totale-dynamische-compliance-wrong-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance",
+      "tests": [
+        {
+          "source": "valid/icu-dynamische-lungencompliance-measured.json",
+          "valid": true,
+          "description": "Single unambiguous measurement code"
+        },
+        {
+          "source": "valid/icu-dynamische-lungencompliance-absent.json",
+          "valid": true,
+          "description": "Absent result is allowed instead of a quantity"
+        },
+        {
+          "source": "valid/icu-dynamische-lungencompliance-period.json",
+          "valid": true,
+          "description": "Clinically relevant measurement period"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-other-measurand.json",
+          "valid": false,
+          "description": "Other compliance measurand cannot replace the required code"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-mixed-codes.json",
+          "valid": false,
+          "description": "Total and pulmonary measurement codings cannot be mixed"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-ieee-code.json",
+          "valid": false,
+          "description": "Ambiguous IEEE coding is excluded"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-code-version.json",
+          "valid": false,
+          "description": "Measurement code version is mandatory"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-code.json",
+          "valid": false,
+          "description": "A measurement coding is mandatory"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-wrong-unit.json",
+          "valid": false,
+          "description": "A volume alone is not compliance"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-number.json",
+          "valid": false,
+          "description": "Quantity requires a numerical result"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-no-result.json",
+          "valid": false,
+          "description": "A value or dataAbsentReason is required"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-value-and-absent.json",
+          "valid": false,
+          "description": "A value and absent reason are mutually exclusive"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-component.json",
+          "valid": false,
+          "description": "This profile represents one scalar compliance measurement"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-missing-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        },
+        {
+          "source": "invalid/icu-dynamische-lungencompliance-wrong-category.json",
+          "valid": false,
+          "description": "The artificial-ventilation category is required"
+        }
+      ]
     }
   ]
 }

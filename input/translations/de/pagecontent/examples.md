@@ -11,7 +11,7 @@ Patientendaten in Beispielen verwenden.
 > **Written during migration - review before release.** Aus dem Build generierte Liste (Quelle hatte hier kein Narrativ).
 {: .ig-highlight .ig-highlight-blue}
 
-Das Modul liefert **160 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.html) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt *Examples*.
+Das Modul liefert **167 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.html) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt *Examples*.
 
 <!-- BEGIN generiert: scripts/gen-examples-page.py -->
 
@@ -40,7 +40,7 @@ Das Modul liefert **160 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Ect Substituatvolumen](Observation-mii-exa-icu-ect-substituatvolumen.html) | [MII PR ICU Substituatvolumen](StructureDefinition-mii-pr-icu-ect-substituatvolumen.html) |
 | [Ect Venoeser Druck](Observation-mii-exa-icu-ect-venoeser-druck.html) | [MII PR ICU Venoeser Druck](StructureDefinition-mii-pr-icu-ect-venoeser-druck.html) |
 
-#### Beatmungswerte (37)
+#### Beatmungswerte (39)
 
 | Beispiel | illustriert das Profil |
 |---|---|
@@ -54,7 +54,7 @@ Das Modul liefert **160 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Vent Beatmungszeit Auf Hohem Druck](Observation-mii-exa-icu-vent-beatmungszeit-auf-hohem-druck.html) | [MII PR ICU Beatmungszeit Hohem Druck](StructureDefinition-mii-pr-icu-vent-beatmungszeit-hohem-druck.html) |
 | [Vent Beatmungszeit Auf Niedrigem Druck](Observation-mii-exa-icu-vent-beatmungszeit-auf-niedrigem-druck.html) | [MII PR ICU Beatmungszeit Niedrigem Druck](StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.html) |
 | [Vent Druckdifferenz Beatmung](Observation-mii-exa-icu-vent-druckdifferenz-beatmung.html) | [MII PR ICU Druckdifferenz Beatmung](StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.html) |
-| [Vent Dynamische Compliance](Observation-mii-exa-icu-vent-dynamische-kompliance.html) | [MII PR ICU Dynamische Compliance](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html) |
+| [Vent Dynamische Compliance](Observation-mii-exa-icu-vent-dynamische-kompliance.html) | [MII PR ICU Dynamische Compliance (Legacy)](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html) |
 | [Vent Eingestellte Parameter Beatmung](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.html) | [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html) |
 | [Vent Eingestellter Inspiratorischer Gasfluss](Observation-mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss.html) | [MII PR ICU Eingestellter Inspiratorischer Gasfluss](StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.html) |
 | [Vent Einstellung Ausatmungszeit Beatmung](Observation-mii-exa-icu-vent-einstellung-ausatmungszeit-beatmung.html) | [MII PR ICU Einstellung Ausatmungszeit Beatmung](StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.html) |
@@ -79,6 +79,8 @@ Das Modul liefert **160 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Vent Spontane Mechanische Atemfrequenz Beatmet](Observation-mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet.html) | [MII PR ICU Spontane Mechanische Atemfrequenz Beatmet](StructureDefinition-mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet.html) |
 | [Vent Spontanes Atemzugvolumen](Observation-mii-exa-icu-vent-spontanes-atemzugvolumen.html) | [MII PR ICU Spontanes Atemzugvolumen](StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.html) |
 | [Vent Spontanes Plus Mechanisches Atemzugvolumen](Observation-mii-exa-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.html) | [MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen](StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.html) |
+| [Vent Dynamische Lungencompliance](Observation-mii-exa-icu-vent-dynamische-lungencompliance.html) | [MII PR ICU Dynamische Lungencompliance](StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.html) |
+| [Vent Totale Dynamische Compliance](Observation-mii-exa-icu-vent-totale-dynamische-compliance.html) | [MII PR ICU Totale Dynamische Compliance](StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.html) |
 | [Vent Unterstuetzungsdruck Beatmung](Observation-mii-exa-icu-vent-unterstuetzungsdruck-beatmung.html) | [MII PR ICU Unterstuetzungsdruck Beatmung](StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.html) |
 | [Vent Zeitverhaeltnis Ein Ausatmung](Observation-mii-exa-icu-vent-zeitverhaeltnis-ein-ausatmung.html) | [MII PR ICU Zeitverhaeltnis Ein Ausatmung](StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.html) |
 
