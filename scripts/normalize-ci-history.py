@@ -12,7 +12,7 @@ CANONICAL = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu"
 def normalize(history, request):
     if (history.get("package-id") != PACKAGE or history.get("canonical") != CANONICAL
             or request.get("package-id") != PACKAGE
-            or request.get("ci-build") != BASE + "/branches/main/"):
+            or request.get("ci-build") not in (BASE + "/branches/main/", BASE + "/branches/master/")):
         raise ValueError("Unexpected publication identity or CI destination; refusing migration")
     current = [e for e in history.get("list", []) if e.get("version") == "current"]
     if len(current) != 1 or current[0].get("status") != "ci-build":
@@ -20,7 +20,8 @@ def normalize(history, request):
     entry = current[0]
     if entry.get("path") == request["ci-build"]:
         return False
-    if entry.get("path") != BASE + "/branches/master/":
+    if (entry.get("path") != BASE + "/branches/master/"
+            or request["ci-build"] != BASE + "/branches/main/"):
         raise ValueError("Unexpected old CI path; refusing migration")
     entry["path"] = request["ci-build"]
     return True

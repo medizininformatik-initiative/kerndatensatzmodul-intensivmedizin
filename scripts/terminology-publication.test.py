@@ -111,6 +111,16 @@ class HistoryTests(unittest.TestCase):
             with self.assertRaises(ValueError): history.normalize(value, req)
             self.assertEqual(value, before)
 
+    def test_matching_legacy_request_is_noop_and_backward_migration_is_refused(self):
+        legacy = copy.deepcopy(self.request); legacy["ci-build"] = history.BASE + "/branches/master/"
+        before = copy.deepcopy(self.history)
+        self.assertFalse(history.normalize(self.history, legacy))
+        self.assertEqual(self.history, before)
+        history.normalize(self.history, self.request)
+        before = copy.deepcopy(self.history)
+        with self.assertRaises(ValueError): history.normalize(self.history, legacy)
+        self.assertEqual(self.history, before)
+
 
 if __name__ == "__main__":
     unittest.main()

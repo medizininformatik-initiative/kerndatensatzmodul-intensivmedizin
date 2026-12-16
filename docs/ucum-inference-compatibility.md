@@ -41,7 +41,9 @@ It runs only on the staged Pages checkout during the manually authorized formal
 publication workflow. It requires the exact ICU package/canonical identity,
 one `current` CI-build entry and the exact known source/destination paths.
 Unknown paths or identities fail instead of being overwritten. Already migrated
-history is unchanged. No released entry, package, version URL or canonical is
+history is unchanged. Matching legacy requests are also unchanged, preserving
+the existing technical-correction path for older tags; migration back to master
+is refused. No released entry, package, version URL or canonical is
 modified. The existing strict publication guards still run after migration.
 
 Merging this code does not itself publish or modify the live package list; the
