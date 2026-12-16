@@ -2,6 +2,8 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0
 
+- **`BREAKING`** Die ungültigen UCUM-Schreibweisen `L/min7m2` und `l/min7m2` aus dem Einheiten-ValueSet für indexierten Fluss entfernen. Die gültigen Varianten `L/(min.m2)` und `l/(min.m2)` bleiben erhalten. Instanzen mit den ungültigen Schreibweisen erfüllen die ValueSet-Bindung nicht mehr. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 - `fix` UCUM-Edition 2.2 im Manifest und in sechs moduleigenen Einheiten-ValueSets statt der Platzhalter-Metadatenversion festlegen; reine UCUM-Prüfungen unverändert zum HL7-Server weiterleiten und SU-TermServ für klinische/gemischte Terminologien beibehalten. Beispiele und Profilvorgaben bleiben erhalten. Nur den veralteten CI-Build-Verweis in der vorbereiteten Publikationshistorie von master auf main umstellen; veröffentlichte Einträge bleiben erhalten. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
 
 - `fix` Überschriftenhierarchie in den Compliance-Profilerläuterungen sowie den Beispiel- und Profilübersichten für die Barrierefreiheitsprüfung des Publishers korrigiert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).

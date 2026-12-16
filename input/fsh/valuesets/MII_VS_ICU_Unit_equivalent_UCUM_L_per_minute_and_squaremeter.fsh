@@ -10,7 +10,5 @@ Description: "Dieses ValueSet enthält äquivalente Codes für Liter pro Minute 
 * ^experimental = false
 
 // Pin the UCUM edition, not the imported CodeSystem metadata version.
-* include #L/min7m2 from system http://unitsofmeasure.org|2.2
-* include #l/min7m2 from system http://unitsofmeasure.org|2.2
 * include #L/(min.m2) from system http://unitsofmeasure.org|2.2
 * include #l/(min.m2) from system http://unitsofmeasure.org|2.2

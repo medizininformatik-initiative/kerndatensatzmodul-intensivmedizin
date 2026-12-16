@@ -1,6 +1,7 @@
 """Regression tests for request compatibility and immutable release history."""
 import copy
 import importlib.util
+import hashlib
 import json
 from pathlib import Path
 import threading
@@ -75,7 +76,7 @@ class RoutingTests(unittest.TestCase):
         threads = [threading.Thread(target=s.serve_forever, daemon=True) for s in (upstream, adapter)]
         for thread in threads: thread.start()
         try:
-            for path in ("/fhir/ValueSet/$validate-code", "/fhir/fail"):
+            for path in ("/fhir/ValueSet/$validate-code", "/fhir/ValueSet/$expand", "/fhir/fail"):
                 raw = json.dumps(request()).encode()
                 connection = HTTPConnection("127.0.0.1", adapter.server_port, timeout=5)
                 connection.request("POST", path, raw, {"Content-Type": "application/fhir+json", "Authorization": "test-local-only"})
@@ -84,12 +85,27 @@ class RoutingTests(unittest.TestCase):
                     self.assertEqual(response.status, 422 if path.endswith("/fail") else 200)
                     self.assertEqual(response.read(), b'{"result":false}')
                 connection.close()
-                self.assertEqual(received[-1][0], path.replace("/fhir/", "/r4/") if path.endswith("$validate-code") else path)
+                self.assertEqual(received[-1][0], path.replace("/fhir/", "/r4/") if path.endswith(("$validate-code", "$expand")) else path)
                 self.assertEqual(received[-1][1], raw)
-                self.assertEqual(received[-1][2], None if path.endswith("$validate-code") else "test-local-only")
+                self.assertEqual(received[-1][2], None if path.endswith(("$validate-code", "$expand")) else "test-local-only")
         finally:
             for instance in (adapter, upstream): instance.shutdown(); instance.server_close()
             for thread in threads: thread.join()
+
+
+class WorkflowBridgeTests(unittest.TestCase):
+    def test_java_bridge_changes_only_endpoint_startup_and_cleanup(self):
+        root = Path(__file__).parent.parent
+        delta = json.loads((root / "tests/fixtures/java-workflow-bridge.json").read_text())
+        bridge = (root / ".github/workflows/ci-java-validation.yml").read_text()
+        self.assertTrue(bridge.startswith(delta["header"]))
+        source = bridge[len(delta["header"]):]
+        for block in (delta["start"], delta["stop"]):
+            self.assertEqual(source.count(block), 1)
+            source = source.replace(block, "")
+        source = source.replace('"url": "http://127.0.0.1:8091/fhir"', '"url": "http://127.0.0.1:8090/fhir"')
+        source = source.replace(' -tx http://127.0.0.1:8091/fhir 2>&1)', ' -tx http://127.0.0.1:8090/fhir 2>&1)')
+        self.assertEqual(hashlib.sha256(source.encode()).hexdigest(), delta["sha256"])
 
 
 class HistoryTests(unittest.TestCase):

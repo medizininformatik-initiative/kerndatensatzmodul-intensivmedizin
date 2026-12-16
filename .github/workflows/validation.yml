@@ -36,6 +36,8 @@
 # ICU compatibility exception: the .NET caller temporarily uses a local bridge
 # of the same pinned upstream workflow to replace its yq/latest installer.
 # Validation behavior is unchanged; remove the bridge after the shared fix.
+# The Java caller likewise uses the pinned shared source with the same UCUM
+# routing as Publisher builds; tests verify its narrowly scoped source delta.
 #
 # Fixed versions: the reusable workflows are pinned to a FIXED commit SHA
 #            of mii-kds-module-template. They moved there from
@@ -195,7 +197,7 @@ jobs:
     name: HL7 Java validator (SU-TermServ)
     needs: java-validation-guard
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.java-validation-guard.outputs.has_cert == 'true' }}
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@793a50274dfa00c24ac386a84a63f3fa527a4e2a # mii-kds-module-template dev @ 2026-11-05 (#52)
+    uses: ./.github/workflows/ci-java-validation.yml # fixed upstream copy with UCUM-only routing
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources

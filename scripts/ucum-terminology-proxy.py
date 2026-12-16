@@ -74,7 +74,8 @@ class Handler(BaseHTTPRequestHandler):
             body = self.rfile.read(size) if size else None
             route_ucum = (self.command == "POST"
                           and self.path.split("?", 1)[0] in (
-                              "/fhir/ValueSet/$validate-code", "/fhir/CodeSystem/$validate-code")
+                              "/fhir/ValueSet/$validate-code", "/fhir/CodeSystem/$validate-code",
+                              "/fhir/ValueSet/$expand")
                           and "json" in self.headers.get("Content-Type", "")
                           and body and is_ucum_request(body))
             headers = {k: v for k, v in self.headers.items() if k.lower() not in HOP_HEADERS}
@@ -145,6 +146,24 @@ def probe(port):
             print(f"HL7 UCUM 2.2 membership: {code} result={expected}", flush=True)
         finally:
             connection.close()
+
+
+    resource = {"resourceType": "Parameters", "parameter": [
+        {"name": "valueSet", "resource": {"resourceType": "ValueSet", "status": "active",
+         "compose": {"include": [{"system": UCUM, "version": "2.2",
+                                  "concept": [{"code": "ml"}, {"code": "mL"}]}]}}}]}
+    connection = HTTPConnection("127.0.0.1", port, timeout=240)
+    try:
+        connection.request("POST", "/fhir/ValueSet/$expand", json.dumps(resource).encode(),
+                           {"Content-Type": "application/fhir+json", "Accept": "application/fhir+json"})
+        response = connection.getresponse()
+        outcome = json.loads(response.read())
+        codes = {c.get("code") for c in outcome.get("expansion", {}).get("contains", [])}
+        if response.status != 200 or codes != {"ml", "mL"}:
+            raise RuntimeError(f"Upstream UCUM 2.2 expansion failed: HTTP {response.status}, codes={codes}")
+        print("HL7 UCUM 2.2 expansion: ml/mL verified", flush=True)
+    finally:
+        connection.close()
 
 
 if __name__ == "__main__":
