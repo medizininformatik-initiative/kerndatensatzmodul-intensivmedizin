@@ -329,7 +329,8 @@ jobs:
               sleep 2
             done
             if [[ "${ready}" != "true" ]]; then docker logs preview-nginx; exit 1; fi
-            echo "tx=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
+            bash scripts/start-ucum-inference-proxy.sh
+            echo "tx=http://127.0.0.1:8091/fhir" >> "${GITHUB_OUTPUT}"
             echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
           else
             echo "tx=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
@@ -437,6 +438,8 @@ jobs:
             output/qa.json
             output/qa.min.html
             ig-build-diagnostics/
+            ${{ runner.temp }}/ucum-inference.log
+            output/qa-tx.html
           retention-days: 7
           if-no-files-found: warn
 
@@ -556,7 +559,9 @@ jobs:
       - name: Stop terminology proxy
         if: ${{ always() && steps.build.outputs.mode == 'full' }}
         shell: bash
-        run: docker rm --force preview-nginx >/dev/null 2>&1 || true
+        run: |
+          if [[ -f "${RUNNER_TEMP}/ucum-inference.pid" ]]; then kill "$(cat "${RUNNER_TEMP}/ucum-inference.pid")" || true; fi
+          docker rm --force preview-nginx >/dev/null 2>&1 || true
 
       - name: Publish preview to gh-pages/branches/<branch>/ 
         if: ${{ steps.build.outputs.mode == 'full' && steps.preview.outputs.publish == 'true' }}

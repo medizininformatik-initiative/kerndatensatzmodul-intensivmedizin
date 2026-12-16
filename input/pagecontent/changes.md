@@ -4,6 +4,8 @@ All changes are listed here.
 
 ## Changes in 2027.0.0
 
+- `fix` Supply the unambiguous UCUM system for explicit inline unit ValueSets when SU-TermServ cannot infer it; retain upstream validation and unchanged examples/profile constraints. Migrate only the obsolete CI-build pointer from master to main in the staged publication history, preserving released entries. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 - `fix` Correct the heading hierarchy in compliance profile notes and the example/profile overviews for the Publisher accessibility checks. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
 
 - `fix` Align IG Publisher with the central template toolchain (3.0.11, checksum verified); retain narrowly scoped template trust and collect QA/encoding diagnostics from preview builds. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).

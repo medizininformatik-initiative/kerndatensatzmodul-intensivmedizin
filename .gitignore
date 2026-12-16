@@ -51,3 +51,4 @@ ig-template/**/.index.json
 
 # Pinned CI action checkout, patched only in the runner workspace.
 .ci-tools/
+__pycache__/
