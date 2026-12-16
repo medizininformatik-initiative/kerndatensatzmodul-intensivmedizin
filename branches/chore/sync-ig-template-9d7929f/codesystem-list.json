@@ -1,0 +1,14 @@
+{
+  "codeSystems" : [{
+    "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai",
+    "version" : "2027.0.0",
+    "status" : "draft",
+    "name" : "MII_CS_ICU_DGAI",
+    "title" : "MII CS ICU DGAI",
+    "description" : "Placeholder codes for intensive care concepts without an established international code (drafts only).",
+    "uses" : {
+    },
+    "ValueSet-mii-vs-icu-code-klinische-beurteilung.html" : "MII VS ICU Code Klinische Beurteilung",
+    "ValueSet-mii-vs-icu-code-kontraindikation.html" : "MII VS ICU Code Kontraindikation"
+  }]
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="mii-exa-icu-bilanz-kalorienziel-pro-tag"/>
+  <meta>
+    <profile value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag"/>
+  </meta>
+  <language value="de"/>
+  <text>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-bilanz-kalorienziel-pro-tag</b></p><a name="de-mii-exa-icu-bilanz-kalorienziel-pro-tag"> </a><a name="de-hcmii-exa-icu-bilanz-kalorienziel-pro-tag"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.html">MII PR ICU Kalorienziel pro Tag</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai calorie-goal-in-24-h}">Calorie Goal in 24h</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)</a></p><p><b>effective</b>: 2026-12-02 00:00:00+0100 --&gt; 2026-12-03 00:00:00+0100</p><p><b>issued</b>: 2026-12-01 16:00:00+0100</p><p><b>value</b>: 1800 kilocalorie per day<span style="background: LightGoldenRodYellow"> (Details: UCUM  codekcal/(24.h) = 'kcal/(24.h)')</span></p><p><b>note</b>: </p><blockquote><div><p>Planned daily energy intake. This is not a measurement of intake or an estimate of energy requirement.</p>
+</div></blockquote></div>
+  </text>
+  <status value="final"/>
+  <code>
+    <coding>
+      <system value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai"/>
+      <version value="2027.0.0"/>
+      <code value="calorie-goal-in-24-h"/>
+      <display value="Calorie Goal in 24h"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/mii-exa-icu-patient"/>
+  </subject>
+  <effectivePeriod>
+    <start value="2026-12-02T00:00:00+01:00"/>
+    <end value="2026-12-03T00:00:00+01:00"/>
+  </effectivePeriod>
+  <issued value="2026-12-01T16:00:00+01:00"/>
+  <valueQuantity>
+    <value value="1800"/>
+    <unit value="kilocalorie per day"/>
+    <system value="http://unitsofmeasure.org"/>
+    <code value="kcal/(24.h)"/>
+  </valueQuantity>
+  <note>
+    <text value="Planned daily energy intake. This is not a measurement of intake or an estimate of energy requirement."/>
+  </note>
+</Observation>
