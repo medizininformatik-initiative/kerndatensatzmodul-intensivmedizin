@@ -4,7 +4,7 @@ All changes are listed here.
 
 ## Changes in 2027.0.0
 
-- `fix` Pin UCUM edition 2.2 instead of the dependency metadata placeholder version; route UCUM-only validation unchanged to the HL7 server while retaining SU-TermServ for clinical/mixed terminologies. Preserve examples and profile constraints. Migrate only the obsolete CI-build pointer from master to main in the staged publication history, preserving released entries. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+- `fix` Pin UCUM edition 2.2 consistently in the manifest and six module-owned unit ValueSets instead of the dependency metadata placeholder version; route UCUM-only validation unchanged to the HL7 server while retaining SU-TermServ for clinical/mixed terminologies. Preserve examples and profile constraints. Migrate only the obsolete CI-build pointer from master to main in the staged publication history, preserving released entries. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
 
 - `fix` Correct the heading hierarchy in compliance profile notes and the example/profile overviews for the Publisher accessibility checks. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
 

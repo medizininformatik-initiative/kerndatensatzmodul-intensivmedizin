@@ -9,5 +9,6 @@ Description: "Dieses ValueSet enthält äquivalente Codes für Liter pro Minute.
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $ucum#L/min
-* include $ucum#l/min
+// Pin the UCUM edition, not the imported CodeSystem metadata version.
+* include #L/min from system http://unitsofmeasure.org|2.2
+* include #l/min from system http://unitsofmeasure.org|2.2

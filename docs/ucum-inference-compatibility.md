@@ -10,7 +10,11 @@ The Publisher also automatically pins UCUM to `3.0.1` from a dependency's
 `CodeSystem-v3-ucum.json` metadata placeholder (`content: not-present`). This is
 not a code-bearing UCUM edition available on either tested terminology server.
 `Parameters-expansion-manifest.json` therefore explicitly selects UCUM **2.2**,
-the edition available on the HL7 server. No existing SNOMED/other pins change.
+the edition available on the HL7 server. The six module-owned UCUM ValueSets
+select the same edition explicitly in their includes: otherwise the Publisher
+tries to insert the placeholder version and rejects the conflicting manifest.
+Compiled comparison confirms that their code lists and all other metadata are
+unchanged. No existing SNOMED/other pins change.
 
 The build, module release and publication workflows use
 `scripts/ucum-terminology-proxy.py` in front of their existing certificate proxy:

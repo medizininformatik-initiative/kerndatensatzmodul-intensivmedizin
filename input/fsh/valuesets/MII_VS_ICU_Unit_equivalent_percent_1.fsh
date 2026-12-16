@@ -9,5 +9,6 @@ Description: "Dieses ValueSet enthält äquivalente Codes für Prozent und 1."
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $ucum#%
-* include $ucum#1
+// Pin the UCUM edition, not the imported CodeSystem metadata version.
+* include #% from system http://unitsofmeasure.org|2.2
+* include #1 from system http://unitsofmeasure.org|2.2
