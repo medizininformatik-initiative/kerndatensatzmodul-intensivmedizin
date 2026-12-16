@@ -48,7 +48,7 @@ git clone --quiet --depth 1 --branch "${REF}" "${SRC_REPO}" "${tmp}/src" 2>/dev/
   || git clone --quiet "${SRC_REPO}" "${tmp}/src"
 ( cd "${tmp}/src" && git checkout --quiet "${REF}" 2>/dev/null || true )
 src_sha="$(cd "${tmp}/src" && git rev-parse HEAD)"
-src_ver="$(python3 -c "import json;print(json.load(open('${tmp}/src/package/package.json'))['version'])" 2>/dev/null || echo unknown)"
+src_ver="$(python3 -c 'import json,sys; print(json.load(sys.stdin)["version"])' < "${tmp}/src/package/package.json" 2>/dev/null || echo unknown)"
 
 # Stage the new vendored tree.
 mkdir -p "${tmp}/new"

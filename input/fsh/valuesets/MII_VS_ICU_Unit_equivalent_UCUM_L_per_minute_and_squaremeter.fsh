@@ -9,7 +9,6 @@ Description: "Dieses ValueSet enthält äquivalente Codes für Liter pro Minute 
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $ucum#L/min7m2
-* include $ucum#l/min7m2
-* include $ucum#L/(min.m2)
-* include $ucum#l/(min.m2)
+// Pin the UCUM edition, not the imported CodeSystem metadata version.
+* include #L/(min.m2) from system http://unitsofmeasure.org|2.2
+* include #l/(min.m2) from system http://unitsofmeasure.org|2.2

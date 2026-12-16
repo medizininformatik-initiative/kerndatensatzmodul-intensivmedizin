@@ -91,8 +91,8 @@ env:
   # Pinned toolchain — identical to go-publish.yml and ig-publisher.yml; a
   # workflow cannot read another workflow's env:, so these are copies and
   # scripts/toolchain-pins.test.mjs fails the build if they drift apart.
-  PUBLISHER_VERSION: "2.3.2"
-  PUBLISHER_SHA256: "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5"
+  PUBLISHER_VERSION: "3.0.11"
+  PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
   SUSHI_VERSION: "3.20.1"
   JEKYLL_VERSION: "4.4.1"
 
@@ -235,8 +235,9 @@ jobs:
               sleep 2
             done
             if [[ "${ready}" != "true" ]]; then docker logs termserv-proxy; exit 1; fi
-            echo "tx_url=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
-            echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
+            bash scripts/start-ucum-terminology-proxy.sh
+            echo "tx_url=http://127.0.0.1:8091/fhir" >> "${GITHUB_OUTPUT}"
+            echo "Terminology: SU-TermServ for clinical codes; HL7 for UCUM-only validation" >> "${GITHUB_STEP_SUMMARY}"
           else
             echo "::notice::SU-TermServ client-certificate secrets are not configured; falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand — review the QA report (QA note, not a failure)."
             echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
@@ -289,8 +290,12 @@ jobs:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
           # @190a3a18). Inert on the tx.fhir.org fallback path.
+          # Trust only the reviewed template in this checkout; keep runtime trust
+          # out of the committed settings file and the global user settings.
+          cp "${GITHUB_WORKSPACE}/.github/fhir-settings.json" "${RUNNER_TEMP}/ig-fhir-settings.json"
           java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -ig ig.ini -tx "${TX_URL}" \
-            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
+            -fhir-settings "${RUNNER_TEMP}/ig-fhir-settings.json" \
+            -trust-template "${GITHUB_WORKSPACE}/ig-template"
 
           # The build must actually complete and produce a package. QA COUNTS
           # are reported for review and are not required to be zero — the hard
@@ -313,6 +318,13 @@ jobs:
             echo
             echo "QA counts are reported for review; the authoritative FHIR error gate is the reusable validation workflow."
           } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Stop terminology proxy
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "${RUNNER_TEMP}/ucum-terminology.pid" ]]; then kill "$(cat "${RUNNER_TEMP}/ucum-terminology.pid")" || true; fi
+          docker rm --force termserv-proxy >/dev/null 2>&1 || true
 
       - name: Upload the build (package + QA report)
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

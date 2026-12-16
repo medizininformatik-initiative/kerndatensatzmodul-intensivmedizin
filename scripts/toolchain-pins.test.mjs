@@ -75,3 +75,11 @@ test("validation.yml's SUSHI fallback matches the build workflows", () => {
   const pinned = parseWorkflowEnvPin(build.text, "SUSHI_VERSION");
   assert.equal(m[1], pinned, `validation.yml falls back to SUSHI ${m[1]}, ${build.file} pins ${pinned}`);
 });
+
+test("structural profile tests match the normative Java validator default", () => {
+  const text = readIfPresent(".github/workflows/validation.yml");
+  if (text === null) return;
+  const m = text.match(/JAVA_VALIDATOR_VERSION:\s*\$\{\{\s*vars\.JAVA_VALIDATOR_VERSION\s*\|\|\s*'([^']+)'/);
+  assert.ok(m, "validation.yml has no normative Java validator fallback");
+  assert.equal(parseWorkflowEnvPin(text, "PROFILE_VALIDATOR_VERSION"), m[1]);
+});

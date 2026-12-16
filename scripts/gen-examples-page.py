@@ -48,9 +48,13 @@ def collect():
         d = json.load(open(f))
         pr = next((p.split('|')[0] for p in d.get('meta', {}).get('profile', [])
                    if p.split('|')[0] in prof), None)
+        name = ' '.join(w[:1].upper() + w[1:] for w in
+                        re.sub(r'^mii-exa-icu-', '', d['id']).replace('-', ' ').split())
+        # Preserve the legacy id while retaining the corrected visible spelling.
+        if d['id'] == 'mii-exa-icu-vent-dynamische-kompliance':
+            name = 'Vent Dynamische Compliance'
         rows.append({'id': d['id'], 'rt': d['resourceType'],
-                     'name': ' '.join(w[:1].upper() + w[1:] for w in
-                                      re.sub(r'^mii-exa-icu-', '', d['id']).replace('-', ' ').split()),
+                     'name': name,
                      'prof': prof.get(pr) if pr else None})
     return rows
 
@@ -66,7 +70,7 @@ def block(lang, rows):
         if not sel:
             continue
         used.update(r['id'] for r in sel)
-        out.append(f"\n#### {de_t if lang=='de' else en_t} ({len(sel)})\n")
+        out.append(f"\n### {de_t if lang=='de' else en_t} ({len(sel)})\n")
         out += [hdr, sep]
         for r in sorted(sel, key=lambda x: x['name']):
             pid, ptitle, own = r['prof']
@@ -80,7 +84,7 @@ def block(lang, rows):
     rest = [r for r in rows if r['id'] not in used]
     if rest:
         t = ('Ohne Profilzuordnung' if lang == 'de' else 'Without profile assignment')
-        out.append(f'\n#### {t} ({len(rest)})\n')
+        out.append(f'\n### {t} ({len(rest)})\n')
         out += [hdr, sep]
         for r in sorted(rest, key=lambda x: x['name']):
             out.append(f"| [{r['name']}]({r['rt']}-{r['id']}.html) | — |")

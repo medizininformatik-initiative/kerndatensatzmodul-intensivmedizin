@@ -24,13 +24,8 @@
     "include": [
       {
         "system": "http://unitsofmeasure.org",
+        "version": "2.2",
         "concept": [
-          {
-            "code": "L/min7m2"
-          },
-          {
-            "code": "l/min7m2"
-          },
           {
             "code": "L/(min.m2)"
           },

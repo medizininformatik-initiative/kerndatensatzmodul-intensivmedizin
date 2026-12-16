@@ -1,5 +1,19 @@
 Alle Änderungen sind hier gelistet.
 
+## Änderungen in 2027.0.0
+
+- **`BREAKING`** Die ungültigen UCUM-Schreibweisen `L/min7m2` und `l/min7m2` aus dem Einheiten-ValueSet für indexierten Fluss entfernen. Die gültigen Varianten `L/(min.m2)` und `l/(min.m2)` bleiben erhalten. Instanzen mit den ungültigen Schreibweisen erfüllen die ValueSet-Bindung nicht mehr. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
+- `fix` UCUM-Edition 2.2 im Manifest und in sechs moduleigenen Einheiten-ValueSets statt der Platzhalter-Metadatenversion festlegen; reine UCUM-Prüfungen unverändert zum HL7-Server weiterleiten und SU-TermServ für klinische/gemischte Terminologien beibehalten. Beispiele und Profilvorgaben bleiben erhalten. Nur den veralteten CI-Build-Verweis in der vorbereiteten Publikationshistorie von master auf main umstellen; veröffentlichte Einträge bleiben erhalten. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
+- `fix` Überschriftenhierarchie in den Compliance-Profilerläuterungen sowie den Beispiel- und Profilübersichten für die Barrierefreiheitsprüfung des Publishers korrigiert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
+- `fix` IG Publisher an die zentrale Template-Werkzeugkette angeglichen (3.0.11, Prüfsumme verifiziert); Vertrauen auf das konkrete Template begrenzt und QA-/Kodierungsdiagnosen der Vorschau-Builds gesichert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
+- `fix` Vendortes Rendering-Template aus der zentralen Quelle auf 1.4.2 (Basis-Template 1.1.1) aktualisiert, einschließlich Korrekturen an Sprachnavigation und übersetzten Seiten. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
+- `fix` Beide FiO2-Beispiele auf 30 % mit profilkonformen Messcodierungen korrigiert; Pupillenlichtreaktions- und Stuhlgang-Beispiele an ISiK 6 angeglichen. Publikationsantrag auf Version 2027.0.0 abgestimmt, Dokumentationslinks repariert und historische ValueSet-URL-Ausnahmen ohne Änderung der Canonicals deklariert. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
+
 ## Änderungen in 2027.0.0-ballot
 
 - **`BREAKING`** Vollständige Codierungen in der Score-Familie (NRA-485 / NRA-1241): Jede vorhandene klinische Codierung benötigt system, code und version, auch bei interpretation, Fehlgründen und Komponenten. Beide Kategorie-Slices weisen system und code ausdrücklich als Pflichtfelder aus. Optionale Konzepte bleiben optional; reine Textangaben bleiben zulässig, sofern andere Regeln sie erlauben. Bedingte Invarianten erhalten numerische value[x]-Alternativen. Displays bleiben optional; Displaytexte und Terminologieversionen werden nicht festgeschrieben. Bisher zulässige unvollständige Codierungen können nun bei der Validierung scheitern ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).

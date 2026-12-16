@@ -27,12 +27,6 @@
   "code": {
     "coding": [
       {
-        "system": "http://snomed.info/sct",
-        "code": "251849009",
-        "display": "Enteral fluid loss (observable entity)",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
-      },
-      {
         "system": "http://loinc.org",
         "code": "9217-1",
         "display": "Output.stool [Volume]",

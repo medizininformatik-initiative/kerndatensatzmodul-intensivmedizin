@@ -1310,6 +1310,12 @@ parameters:
     - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-monitoring-und-vitaldaten
     - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/cam-icu-result
     - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-loinc
+    # Retain legacy ValueSet canonicals whose final URL segment differs from id.
+    - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/present-absent
+    - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-category
+    - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-loinc
+    - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-snomed
+    - https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1
   # FHIR validation test cases (for example, kerndatensatz-basis does the same).
   # A minimal working harness ships in
   # tests/profiles/ — see tests/README.md. It stays COMMENTED OUT in the template
