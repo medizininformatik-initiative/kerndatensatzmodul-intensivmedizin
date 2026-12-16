@@ -1,37 +1,48 @@
-# Temporary UCUM system-inference compatibility
+# UCUM terminology routing
 
 The Publisher validates primitive `Quantity.code` bindings with a bare code,
-the complete inline ValueSet and `inferSystem=true`. SU-TermServ's response to
-this request for the ISiK 6 milliliter ValueSet rejects `ml` without resolving
-its code system. The example already supplies `http://unitsofmeasure.org`, and
-the unchanged ValueSet explicitly enumerates both `ml` and `mL`.
+the complete inline ValueSet and `inferSystem=true`. SU-TermServ does not resolve
+this case for the ISiK 6 milliliter ValueSet. Its capabilities describe UCUM as an
+unversioned, non-compositional fragment. The example already supplies the correct
+UCUM system; the unchanged ValueSet includes `ml` and `mL`.
 
-The Publisher build, module release and publication workflows therefore use
-`scripts/ucum-inference-proxy.py` in front of their existing certificate proxy.
-It supplies UCUM only for JSON `ValueSet/$validate-code` requests when:
+The Publisher also automatically pins UCUM to `3.0.1` from a dependency's
+`CodeSystem-v3-ucum.json` metadata placeholder (`content: not-present`). This is
+not a code-bearing UCUM edition available on either tested terminology server.
+`Parameters-expansion-manifest.json` therefore explicitly selects UCUM **2.2**,
+the edition available on the HL7 server. No existing SNOMED/other pins change.
 
-- `inferSystem=true`, with one bare code and one inline ValueSet;
-- no explicit system, Coding, CodeableConcept or competing ValueSet URL;
-- every include explicitly enumerates UCUM codes, without filters or imports;
-- no excludes, and the requested code is explicitly listed.
+The build, module release and publication workflows use
+`scripts/ucum-terminology-proxy.py` in front of their existing certificate proxy:
 
-All other requests pass through unchanged. The adapter sends the complete
-ValueSet and explicit system to the same SU-TermServ endpoint, which still
-checks code validity and ValueSet membership. HTTP status and response content,
-including validation failures, pass through unchanged. Nothing is added to
-`advisor.json`; examples, bindings, units and dependency packages are unchanged.
-The public HL7 fallback does not use this adapter.
+- Provably UCUM-only JSON `$validate-code` requests go to
+  `https://tx.fhir.org/r4`. Inline includes/excludes must all name UCUM, with no
+  imported ValueSets or unknown systems. Explicit Coding/system parameters must
+  also name UCUM. Unknown/invalid unit codes go to the server too.
+- Other requests, including SNOMED, mixed-system ValueSets and metadata, stay
+  with SU-TermServ through the existing certificate-authenticated nginx proxy.
+- Request bodies and edition parameters are **byte-for-byte unchanged**. HTTP
+  status and response content, including errors, pass through unchanged.
+- Only content negotiation headers are sent to the public endpoint. No MII
+  authorization headers, cookies, client keys or certificates are forwarded.
 
-The adapter listens only on loopback port 8091 and forwards only `/fhir` to the
-existing certificate proxy on loopback port 8090. It has no credentials, remote
-target selection, redirects, result cache or local successful-result shortcut.
-Its log records adaptations without request bodies. Tests cover ambiguous
-requests, invalid codes and preservation of upstream errors.
+The bridge binds only loopback port 8091. Its destinations are fixed: the local
+certificate proxy on port 8090 and the HTTPS HL7 endpoint. There is no successful
+result shortcut, automatic edition substitution or response rewriting. The
+public fallback already used when certificates are absent remains unchanged.
+No example, unit, profile binding, dependency package or advisor exception changes.
 
-Remove the adapter and restore the Publisher endpoint to port 8090 once a
-direct SU-TermServ request with the original inline ValueSet and
-`inferSystem=true` successfully validates both milliliter codes. Coordinate the
-server fix centrally so other MII modules can benefit from it.
+The startup probe checks `ml` and `mL` positively and the valid UCUM code `kg`
+negatively against an explicit milliliter ValueSet, using edition 2.2. Tests also
+cover mixed/unknown systems, unchanged request/response forwarding, preservation
+of upstream HTTP errors and stripping credentials on the public route. A live
+replay of the actual Publisher transaction checks that the unknown edition
+`3.0.1` still fails: the bridge never removes version requirements.
+
+Coordinate UCUM support centrally with the MII terminology service. Remove this
+bridge once SU-TermServ supports the selected edition, compositional UCUM checks
+and the original primitive-code `inferSystem` requests. Keep the explicit real
+UCUM edition instead of pinning a placeholder resource's version.
 
 ## CI-build publication history
 

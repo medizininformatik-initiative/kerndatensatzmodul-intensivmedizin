@@ -16,7 +16,7 @@ def load(name, filename):
     return module
 
 
-proxy = load("ucum", "ucum-inference-proxy.py")
+proxy = load("ucum", "ucum-terminology-proxy.py")
 history = load("history", "normalize-ci-history.py")
 
 
@@ -28,59 +28,65 @@ def request(code="ml"):
          "compose": {"include": [{"system": proxy.UCUM, "concept": [{"code": "ml"}, {"code": "mL"}]}]}}}]}
 
 
-class InferenceTests(unittest.TestCase):
-    def test_exact_system_inferred_without_changing_valueset(self):
-        for code in ("ml", "mL"):
-            original = request(code)
-            result = json.loads(proxy.supply_ucum_system(json.dumps(original).encode()))
-            self.assertEqual(result["parameter"][-1], {"name": "system", "valueUri": proxy.UCUM})
-            self.assertEqual(result["parameter"][:-1], original["parameter"][1:])
+class RoutingTests(unittest.TestCase):
+    def test_pure_ucum_operations_are_routed_including_invalid_codes(self):
+        for code in ("ml", "mL", "kg", "not-a-unit"):
+            self.assertTrue(proxy.is_ucum_request(json.dumps(request(code)).encode()))
+        for name, value in (("system", {"valueUri": proxy.UCUM}),
+                            ("coding", {"valueCoding": {"system": proxy.UCUM, "code": "ml"}})):
+            raw = {"resourceType": "Parameters", "parameter": [{"name": name, **value}]}
+            self.assertTrue(proxy.is_ucum_request(json.dumps(raw).encode()))
 
-    def test_unproven_or_explicit_inputs_are_byte_identical(self):
-        variants = [request("kg")]
-        for parameter in ({"name": "system", "valueUri": proxy.UCUM},
-                          {"name": "coding", "valueCoding": {"code": "ml"}},
+    def test_mixed_unknown_and_imported_systems_stay_with_mii(self):
+        variants = []
+        for parameter in ({"name": "system", "valueUri": "http://snomed.info/sct"},
+                          {"name": "coding", "valueCoding": {"system": "urn:other", "code": "ml"}},
                           {"name": "url", "valueUri": "urn:another-value-set"}):
             value = request(); value["parameter"].append(parameter); variants.append(value)
-        for change in ("mixed", "exclude", "filter", "import", "whole-system"):
+        for change in ("mixed", "exclude-other", "import", "unknown"):
             value = request(); compose = value["parameter"][2]["resource"]["compose"]
-            if change == "mixed": compose["include"].append({"system": "urn:other", "concept": [{"code": "ml"}]})
-            if change == "exclude": compose["exclude"] = [{"system": proxy.UCUM, "concept": [{"code": "ml"}]}]
-            if change == "filter": compose["include"][0]["filter"] = [{"property": "x", "op": "=", "value": "y"}]
+            if change == "mixed": compose["include"].append({"system": "urn:other"})
+            if change == "exclude-other": compose["exclude"] = [{"system": "urn:other"}]
             if change == "import": compose["include"][0]["valueSet"] = ["urn:import"]
-            if change == "whole-system": del compose["include"][0]["concept"]
+            if change == "unknown": del compose["include"][0]["system"]
             variants.append(value)
         for value in variants:
-            raw = json.dumps(value, indent=2).encode()
-            self.assertEqual(proxy.supply_ucum_system(raw), raw)
+            self.assertFalse(proxy.is_ucum_request(json.dumps(value).encode()))
         for raw in (b"not json", b"[]", b"null"):
-            self.assertEqual(proxy.supply_ucum_system(raw), raw)
+            self.assertFalse(proxy.is_ucum_request(raw))
+
+    def test_manifest_pins_the_terminology_edition_not_the_placeholder_resource_version(self):
+        manifest = json.loads((Path(__file__).parent.parent / "input/resources/Parameters-expansion-manifest.json").read_text())
+        pins = [p["valueCanonical"] for p in manifest["parameter"] if p.get("name") == "system-version"]
+        self.assertIn(proxy.UCUM + "|2.2", pins)
+        self.assertNotIn(proxy.UCUM + "|3.0.1", pins)
 
     def test_upstream_responses_and_errors_are_preserved(self):
         received = []
         class Upstream(BaseHTTPRequestHandler):
             def do_POST(self):
-                received.append((self.path, self.rfile.read(int(self.headers['Content-Length']))))
+                received.append((self.path, self.rfile.read(int(self.headers['Content-Length'])), self.headers.get("Authorization")))
                 self.send_response(422 if self.path.endswith("/fail") else 200)
                 self.send_header("Content-Type", "application/fhir+json")
                 self.end_headers(); self.wfile.write(b'{"result":false}')
             def log_message(self, *args): pass
         upstream = ThreadingHTTPServer(("127.0.0.1", 0), Upstream)
-        adapter = proxy.server(0, upstream.server_port)
+        adapter = proxy.server(0, upstream.server_port, ucum_port=upstream.server_port)
         threads = [threading.Thread(target=s.serve_forever, daemon=True) for s in (upstream, adapter)]
         for thread in threads: thread.start()
         try:
             for path in ("/fhir/ValueSet/$validate-code", "/fhir/fail"):
                 raw = json.dumps(request()).encode()
                 connection = HTTPConnection("127.0.0.1", adapter.server_port, timeout=5)
-                connection.request("POST", path, raw, {"Content-Type": "application/fhir+json"})
+                connection.request("POST", path, raw, {"Content-Type": "application/fhir+json", "Authorization": "test-local-only"})
                 response = connection.getresponse()
                 with response:
                     self.assertEqual(response.status, 422 if path.endswith("/fail") else 200)
                     self.assertEqual(response.read(), b'{"result":false}')
                 connection.close()
-                self.assertEqual(received[-1][0], path)
-                self.assertEqual(received[-1][1], proxy.supply_ucum_system(raw) if path.endswith("$validate-code") else raw)
+                self.assertEqual(received[-1][0], path.replace("/fhir/", "/r4/") if path.endswith("$validate-code") else path)
+                self.assertEqual(received[-1][1], raw)
+                self.assertEqual(received[-1][2], None if path.endswith("$validate-code") else "test-local-only")
         finally:
             for instance in (adapter, upstream): instance.shutdown(); instance.server_close()
             for thread in threads: thread.join()

@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Temporary SU-TermServ compatibility for explicit, single-system UCUM sets.
+"""Route provably UCUM-only validation to HL7; retain SU-TermServ for all else.
 
-Some servers ignore inferSystem on primitive-code bindings. Supply the system
-only when the inline ValueSet explicitly enumerates the requested UCUM code.
-The upstream server still validates every request; responses are never changed.
-Remove this adapter when SU-TermServ implements this inferSystem case.
+Request bodies, edition parameters and upstream responses are never rewritten.
+The Publisher still uses the certificate-authenticated MII server for clinical
+terminologies. Remove this bridge when the MII server supports these UCUM calls.
 """
 import argparse
 import json
-from http.client import HTTPConnection, HTTPException
+from http.client import HTTPConnection, HTTPSConnection, HTTPException
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 UCUM = "http://unitsofmeasure.org"
@@ -16,37 +15,43 @@ HOP_HEADERS = {"connection", "keep-alive", "proxy-authenticate", "proxy-authoriz
                "te", "trailer", "transfer-encoding", "upgrade", "host", "content-length"}
 
 
-def supply_ucum_system(body):
-    """Return the original bytes unless the system is provably unambiguous."""
+def is_ucum_request(body):
+    """Route only requests whose coding systems can all be proved to be UCUM."""
     try:
         resource = json.loads(body)
         params = resource.get("parameter", [])
         if resource.get("resourceType") != "Parameters" or not isinstance(params, list):
-            return body
+            return False
         def named(name):
             return [p for p in params if isinstance(p, dict) and p.get("name") == name]
-        if any(named(n) for n in ("system", "coding", "codeableConcept", "url", "valueSetVersion")):
-            return body
-        infer, code, valueset = named("inferSystem"), named("code"), named("valueSet")
-        if len(infer) != 1 or infer[0].get("valueBoolean") is not True or len(code) != 1 or len(valueset) != 1:
-            return body
-        value = code[0].get("valueCode")
-        vs = valueset[0].get("resource", {})
-        compose = vs.get("compose", {})
-        includes = compose.get("include", [])
-        if (vs.get("resourceType") != "ValueSet" or not isinstance(value, str)
-                or not includes or compose.get("exclude")):
-            return body
-        for include in includes:
-            if (include.get("system") != UCUM or include.get("filter") or include.get("valueSet")
-                    or not include.get("concept")):
-                return body
-        if not any(c.get("code") == value for inc in includes for c in inc["concept"]):
-            return body
-        resource["parameter"] = [p for p in params if p is not infer[0]] + [{"name": "system", "valueUri": UCUM}]
-        return json.dumps(resource, ensure_ascii=False).encode("utf-8")
+        systems = []
+        for p in named("system"):
+            systems.append(p.get("valueUri"))
+        for p in named("coding"):
+            systems.append(p.get("valueCoding", {}).get("system"))
+        for p in named("codeableConcept"):
+            codings = p.get("valueCodeableConcept", {}).get("coding", [])
+            if not codings:
+                return False
+            systems.extend(c.get("system") for c in codings)
+        valuesets = named("valueSet")
+        for parameter in named("url"):
+            systems.append(parameter.get("valueUri", parameter.get("valueCanonical")))
+        if named("valueSetVersion") or len(valuesets) > 1:
+            return False  # URI-only ValueSets/imports may include other systems.
+        for parameter in valuesets:
+            vs = parameter.get("resource", {})
+            compose = vs.get("compose", {})
+            includes = compose.get("include", [])
+            if vs.get("resourceType") != "ValueSet" or not includes:
+                return False
+            for include in includes + compose.get("exclude", []):
+                if include.get("valueSet"):
+                    return False
+                systems.append(include.get("system"))
+        return bool(systems) and all(system == UCUM for system in systems)
     except (ValueError, TypeError, AttributeError):
-        return body
+        return False
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -67,16 +72,28 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_error(413)
                 return
             body = self.rfile.read(size) if size else None
-            if (self.command == "POST" and self.path.split("?", 1)[0] == "/fhir/ValueSet/$validate-code"
-                    and "json" in self.headers.get("Content-Type", "") and body):
-                normalized = supply_ucum_system(body)
-                if normalized != body:
-                    print("UCUM inferSystem: supplied the system from the explicit inline ValueSet; validating upstream", flush=True)
-                body = normalized
+            route_ucum = (self.command == "POST"
+                          and self.path.split("?", 1)[0] in (
+                              "/fhir/ValueSet/$validate-code", "/fhir/CodeSystem/$validate-code")
+                          and "json" in self.headers.get("Content-Type", "")
+                          and body and is_ucum_request(body))
             headers = {k: v for k, v in self.headers.items() if k.lower() not in HOP_HEADERS}
-            connection = HTTPConnection("127.0.0.1", self.server.upstream_port, timeout=240)
+            target = self.path
+            if route_ucum:
+                # Forward only FHIR negotiation headers to the public endpoint.
+                # In particular, never forward MII credentials or cookies.
+                headers = {k: v for k, v in headers.items() if k.lower() in
+                           {"content-type", "accept", "accept-language", "user-agent", "accept-encoding"}}
+                target = "/r4" + self.path[len("/fhir"):]
+                if self.server.ucum_port is None:
+                    connection = HTTPSConnection("tx.fhir.org", timeout=240)
+                else:
+                    connection = HTTPConnection("127.0.0.1", self.server.ucum_port, timeout=240)
+                print("UCUM-only validation -> https://tx.fhir.org/r4 (request/response unchanged)", flush=True)
+            else:
+                connection = HTTPConnection("127.0.0.1", self.server.upstream_port, timeout=240)
             try:
-                connection.request(self.command, self.path, body, headers)
+                connection.request(self.command, target, body, headers)
                 response = connection.getresponse()
                 payload = response.read()
                 self.send_response(response.status)
@@ -98,9 +115,10 @@ class Handler(BaseHTTPRequestHandler):
         pass  # No request bodies, credentials or instance data in logs.
 
 
-def server(port=8091, upstream_port=8090):
+def server(port=8091, upstream_port=8090, ucum_port=None):
     result = ThreadingHTTPServer(("127.0.0.1", port), Handler)
     result.upstream_port = upstream_port
+    result.ucum_port = ucum_port
     return result
 
 
@@ -110,8 +128,11 @@ def probe(port):
         resource = {"resourceType": "Parameters", "parameter": [
             {"name": "inferSystem", "valueBoolean": True},
             {"name": "code", "valueCode": code},
+            {"name": "system-version", "valueCanonical": UCUM + "|2.2"},
             {"name": "valueSet", "resource": {"resourceType": "ValueSet", "status": "active",
              "compose": {"include": [{"system": UCUM, "concept": [{"code": "ml"}, {"code": "mL"}]}]}}}]}
+        if code == "kg":
+            resource["parameter"][0] = {"name": "system", "valueUri": UCUM}
         connection = HTTPConnection("127.0.0.1", port, timeout=240)
         try:
             connection.request("POST", "/fhir/ValueSet/$validate-code", json.dumps(resource).encode(),
@@ -121,7 +142,7 @@ def probe(port):
             results = [p.get("valueBoolean") for p in outcome.get("parameter", []) if p.get("name") == "result"]
             if response.status != 200 or results != [expected]:
                 raise RuntimeError(f"Upstream UCUM membership check failed for {code}: HTTP {response.status}, result={results}")
-            print(f"SU-TermServ UCUM membership: {code} result={expected}", flush=True)
+            print(f"HL7 UCUM 2.2 membership: {code} result={expected}", flush=True)
         finally:
             connection.close()
 
