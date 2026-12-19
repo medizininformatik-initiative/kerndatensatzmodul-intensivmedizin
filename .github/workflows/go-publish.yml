@@ -111,7 +111,7 @@ env:
   # scripts/toolchain-pins.test.mjs fails the build if they drift apart.
   PUBLISHER_VERSION: "3.0.11"
   PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
-  SUSHI_VERSION: "3.20.1"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
   JEKYLL_GEM_SHA256: "4c1144d857a5b2b80d45b8cf5138289579a9f8136aadfa6dd684b31fe2bc18c1"
 
@@ -587,10 +587,8 @@ jobs:
             # Prozesse (aeusserer Build und innerer -go-publish-Build) lesen
             # dieselbe Datei.
             mkdir -p ~/.fhir
-            # trustedTemplates: the inner -go-publish build reads only this
-            # file and takes no -trust-template flag; publisher 3.x refuses
-            # the script-carrying vendored ig-template/ unless it is trusted.
-            printf '{"servers":[{"url":"http://127.0.0.1:8090/fhir","authenticationType":"none","type":"fhir","allowHttp":true,"allowPrivateNetwork":true}],"trustedTemplates":["%s"]}\n' "${GITHUB_WORKSPACE}/source/ig-template" > ~/.fhir/fhir-settings.json
+            # The inner -go-publish build reads this file for template trust.
+            printf '%s\n' '{"servers":[{"url":"http://127.0.0.1:8090/fhir","authenticationType":"none","type":"fhir","allowHttp":true,"allowPrivateNetwork":true}],"trustedTemplates":["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > ~/.fhir/fhir-settings.json
             echo "tx_url=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
             echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
           else
@@ -598,7 +596,7 @@ jobs:
             echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
             # The inner -go-publish build still needs the template trust.
             mkdir -p ~/.fhir
-            printf '{"trustedTemplates":["%s"]}\n' "${GITHUB_WORKSPACE}/source/ig-template" > ~/.fhir/fhir-settings.json
+            printf '%s\n' '{"trustedTemplates":["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > ~/.fhir/fhir-settings.json
             echo "Terminology: public HL7 fallback (https://tx.fhir.org)" >> "${GITHUB_STEP_SUMMARY}"
           fi
 
@@ -668,14 +666,10 @@ jobs:
             # local SU-TermServ proxy against publisher 2.3.1+ SSRF hardening
             # (basis idiom). Path is workspace-absolute because this build runs
             # inside the source/ checkout.
-            # -trust-template: publisher 3.x refuses a local template that
-            # ships scripts (.js) until it is trusted; trust exactly the
-            # vendored, drift-checked ig-template/ mirror.
             java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" \
               -ig ig.ini \
               -tx "${TX_URL}" \
-              -fhir-settings "${GITHUB_WORKSPACE}/source/.github/fhir-settings.json" \
-              -trust-template "${GITHUB_WORKSPACE}/source/ig-template"
+              -fhir-settings "${GITHUB_WORKSPACE}/source/.github/fhir-settings.json"
           )
 
           jq empty source/output/qa.json

@@ -122,7 +122,7 @@ env:
   # fails the build if they drift apart.
   PUBLISHER_VERSION: "3.0.11"
   PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
-  SUSHI_VERSION: "3.20.1"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
   # The branch a preview belongs to: the PR head branch on pull_request events,
   # otherwise the pushed/dispatched branch.
@@ -389,12 +389,8 @@ jobs:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
           # @190a3a18). Inert on the tx.fhir.org fallback path.
-          # -trust-template: publisher 3.x refuses a local template that ships
-          # scripts (.js) until it is trusted. ig-template/ is this repo's
-          # vendored, drift-checked mirror, so trust exactly that folder.
           java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -ig ig.ini -tx "${TX_URL}" \
-            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json" \
-            -trust-template "${GITHUB_WORKSPACE}/ig-template"
+            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
           test -s output/index.html
           jq empty output/qa.json
 
