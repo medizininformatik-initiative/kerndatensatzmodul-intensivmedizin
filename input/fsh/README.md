@@ -22,7 +22,7 @@ this split, and keeping it makes MII modules navigable the same way):
 | File | What it is |
 |---|---|
 | `aliases.fsh` | the root-level `Alias:` list (basis idiom) — every `$name` shortcut shared by all files, reduced to the module-independent entries. Add the code systems your module binds. |
-| `rulesets/` | the shared `RuleSet:` library ported from basis — version, publisher, licence, CRMI metadata, package source, translations, test-data label, CapabilityStatement helpers. See `rulesets/README.md`. |
+| `rulesets/` | the shared `RuleSet:` library ported from basis — version, publisher, license, CRMI metadata, package source, translations, test-data label, CapabilityStatement helpers. See `rulesets/README.md`. |
 | `profiles/example-patient.fsh`, `instances/example-patient-instance.fsh` | the one worked starter artifact, showing the full metadata `insert` block for a profile and for an example. Replace them with your module's artifacts. |
 | `parameters/manifest.fsh` | the expansion-parameters manifest as FSH — commented out, because the authoritative copy is the JSON in `input/resources/` (see `input/resources/README.md`). |
 

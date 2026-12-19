@@ -3,4 +3,4 @@
 > **Written during migration - review before release.** TODO:REVIEW English translation produced during migration; the EN guide had no counterpart page. German version: input/translations/de/intro-notes/StructureDefinition-mii-pr-icu-extrakorporales-verfahren-intro.md
 {: .ig-highlight .ig-highlight-blue}
 
-Represents the process of extracorporeal procedures (extracorporeal membrane oxygenation, haemofiltration, dialysis, apheresis, ...).
+Represents the process of extracorporeal procedures (extracorporeal membrane oxygenation, hemofiltration, dialysis, apheresis, ...).

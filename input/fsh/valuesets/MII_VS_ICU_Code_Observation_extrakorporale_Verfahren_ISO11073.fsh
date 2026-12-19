@@ -9,5 +9,5 @@ Description: "Dieses ValueSet enthält Codes für die im Kontext von extrakorale
 * ^date = "2025-02-11"
 * ^experimental = false
 
-// Generic extensible binding; specialised profiles select the relevant metrics.
+// Generic extensible binding; specialized profiles select the relevant metrics.
 * include codes from system $ieee-11073

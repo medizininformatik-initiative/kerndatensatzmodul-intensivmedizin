@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_Score_KUSS
 Parent: MII_PR_ICU_Score
 Id: mii-pr-icu-score-kuss
 Title: "MII PR ICU Score KUSS"
-Description: "Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert."
+Description: "Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children."
 * insert PR_CS_VS_Version
 * insert Publisher
 * component 0..0

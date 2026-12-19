@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_Bilanz_Ernaehrung_Generisch
 Parent: Observation
 Id: mii-pr-icu-bilanz-ernaehrung-generisch
 Title: "MII PR ICU Bilanz Ernährung Generisch"
-Description: "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts."
+Description: "Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch"
@@ -28,7 +28,7 @@ Description: "Abstract base for quantitative observations of nutritional intake.
 * effectiveDateTime MS
 * effectivePeriod.start 1..1 MS
 * effectivePeriod.end 1..1 MS
-* effective[x] ^definition = "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specialisations may require a period. issued records when this observation was made available."
+* effective[x] ^definition = "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specializations may require a period. issued records when this observation was made available."
 * issued MS
 * performer MS
 * value[x] only Quantity

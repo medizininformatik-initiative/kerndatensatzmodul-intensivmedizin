@@ -4,7 +4,7 @@
      RuleSet names kept 1:1 so an MII module reads the same way everywhere. -->
 
 Every MII KDS module repeats the same metadata on every conformance resource:
-the CalVer version, the publisher, the licence, the CRMI profile claims and
+the CalVer version, the publisher, the license, the CRMI profile claims and
 knowledge capabilities, the package-source provenance, the approval date, the
 effective period, the artifact topic and the contributor list. Writing that out
 per artifact is how modules drift apart.
@@ -30,7 +30,7 @@ same library, with basis's module-specific literals replaced by the repository's
 | `cps-rules.fsh` | `SupportResource`, `Profile`, `SupportProfile`, `SupportInteraction`, `SupportSearchParam`, `SupportSpecialSearchParam` | CapabilityStatement instances |
 | `extension-context.fsh` | `ExtensionContext(path)` | Extension definitions |
 
-## The two flavours: `^` vs. no `^`
+## The two flavors: `^` vs. no `^`
 
 FSH addresses a resource's own metadata differently depending on how the
 resource is declared:
