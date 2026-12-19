@@ -11,7 +11,7 @@
   "name" : "MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h",
   "title" : "MII PR ICU Bilanz Einfuhr Kalorien 24h",
   "status" : "draft",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -2771,7 +2771,7 @@
         "rules" : "closed"
       },
       "short" : "Clinically relevant time/time-period for observation",
-      "definition" : "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specialisations may require a period. issued records when this observation was made available.",
+      "definition" : "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specializations may require a period. issued records when this observation was made available.",
       "comment" : "At least a date should be present unless this observation is a historical report.  For recording imprecise or \"fuzzy\" times (For example, a blood glucose measurement taken \"after breakfast\") use the [Timing](http://hl7.org/fhir/R4/datatypes.html#timing) datatype which allow the measurement to be tied to regular life events.",
       "requirements" : "Knowing when an observation was deemed true is important to its relevance as well as determining trends.",
       "alias" : ["Occurrence"],

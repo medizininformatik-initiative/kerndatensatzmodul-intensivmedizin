@@ -79,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Bilanz Einfuhr Fett",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

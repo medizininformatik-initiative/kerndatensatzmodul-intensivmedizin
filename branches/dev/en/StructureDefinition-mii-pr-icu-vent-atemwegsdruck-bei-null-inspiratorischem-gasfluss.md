@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss 
 
-This profile records airway pressure on a ventilator at **zero inspiratory gas flow**, using [LOINC 20060-0](https://loinc.org/20060-0/). It does not represent end-expiratory pressure (PEEP). It specialises [Ventilation parameters](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md).
+This profile records airway pressure on a ventilator at **zero inspiratory gas flow**, using [LOINC 20060-0](https://loinc.org/20060-0/). It does not represent end-expiratory pressure (PEEP). It specializes [Ventilation parameters](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md).
 
 The previous profile name and canonical incorrectly referred to expiratory flow. Update instance `meta.profile`, dependent profiles and interface configurations to the corrected canonical. Existing published packages are not modified. The separate [plateau-pressure profile](StructureDefinition-mii-pr-icu-vent-plateau-beatmungsdruck.md) remains unchanged.
 
@@ -34,7 +34,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-a
   "name" : "MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Inspiratorischem_Gasfluss",
   "title" : "MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss",
   "status" : "active",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

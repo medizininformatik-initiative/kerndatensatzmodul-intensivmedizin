@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-d
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance",
   "title" : "MII PR ICU Dynamische Compliance (Legacy)",
   "status" : "retired",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

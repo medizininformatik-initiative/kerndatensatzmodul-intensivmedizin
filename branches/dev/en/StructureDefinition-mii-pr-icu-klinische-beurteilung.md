@@ -36,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
   "title" : "MII PR ICU Kategoriale Klinische Beurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -149,7 +149,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
     {
       "id" : "Observation.category",
       "path" : "Observation.category",
-      "definition" : "General category of the observation. Specialisations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery.",
+      "definition" : "General category of the observation. Specializations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery.",
       "mustSupport" : true
     },
     {
@@ -160,7 +160,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
     {
       "id" : "Observation.code",
       "path" : "Observation.code",
-      "definition" : "Identifies the clinical assessment question. Where an intervention is being assessed, the question must identify that intervention. Specialised profiles define appropriate codes and result value sets.",
+      "definition" : "Identifies the clinical assessment question. Where an intervention is being assessed, the question must identify that intervention. Specialized profiles define appropriate codes and result value sets.",
       "mustSupport" : true,
       "binding" : {
         "strength" : "extensible",

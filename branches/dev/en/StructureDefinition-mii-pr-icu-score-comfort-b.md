@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
   "name" : "MII_PR_ICU_Score_COMFORT_B",
   "title" : "MII PR ICU Score COMFORT-B",
   "status" : "draft",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B).",
+  "description" : "Assessment of sedation depth, pain and distress in nonverbal children using the COMFORT-Behavior scale (COMFORT-B).",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

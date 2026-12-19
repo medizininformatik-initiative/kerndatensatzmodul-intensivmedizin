@@ -70,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Koerperlaenge_Bei_Geburt",
   "title" : "MII PR ICU MUV Koerperlaenge Bei Geburt",
   "status" : "active",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -79,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Body length measured at birth, expressed in centimetres. The effective time refers to the measurement at birth, even when the result is documented later.",
+  "description" : "Body length measured at birth, expressed in centimeters. The effective time refers to the measurement at birth, even when the result is documented later.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

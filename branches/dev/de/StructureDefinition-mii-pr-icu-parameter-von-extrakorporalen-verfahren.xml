@@ -78,7 +78,7 @@
   <name value="MII_PR_ICU_Parameter_Von_Extrakorporalen_Verfahren"/>
   <title value="MII PR ICU Parameter von Extrakorporalen Verfahren"/>
   <status value="active"/>
-  <date value="2026-12-19T13:57:17+00:00"/>
+  <date value="2026-12-19T20:38:41+00:00"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -87,7 +87,7 @@
       <value value="https://www.medizininformatik-initiative.de/"/>
     </telecom>
   </contact>
-  <description value="Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialised profiles for extracorporeal procedures derive from it."/>
+  <description value="Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialized profiles for extracorporeal procedures derive from it."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

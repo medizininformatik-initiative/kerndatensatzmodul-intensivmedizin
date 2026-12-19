@@ -29,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
   "name" : "MII_PR_ICU_Score_KUSS",
   "title" : "MII PR ICU Score KUSS",
   "status" : "draft",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-score-
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert.",
+  "description" : "Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

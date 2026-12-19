@@ -76,7 +76,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Bilanz Ernährung Generisch",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -85,7 +85,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
+  "description" : "Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -215,7 +215,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
         "ordered" : false,
         "rules" : "open"
       },
-      "definition" : "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specialisations may require a period. issued records when this observation was made available.",
+      "definition" : "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specializations may require a period. issued records when this observation was made available.",
       "min" : 1,
       "type" : [{
         "code" : "dateTime"

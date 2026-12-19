@@ -1,9 +1,9 @@
 MII_IG_ICU : Validation Results
 =========================================
 
-err = 177, warn = 1082, info = 20409, broken links = 7
+err = 177, warn = 1082, info = 20455, broken links = 7
 IG Publisher Version: 3.0.11
-Generated Sat Dec 19 14:19:42 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-icu)
+Generated Sat Dec 19 21:02:41 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-icu)
  Build Errors : 26 / 311 / 0
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/beispiele/mii-exa-icu-bilanz-abnahme-haemofiltration-einzelmesswerte : 1 / 4 / 4
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/beispiele/mii-exa-icu-bilanz-ausfuhr-drainage-generisch : 1 / 4 / 6
@@ -190,12 +190,12 @@ Generated Sat Dec 19 14:19:42 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/SearchParameter-mii-sp-icu-procedure-recorder : 0 / 1 / 5
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-lm-intensivmedizin : 0 / 140 / 71
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-beatmung : 0 / 13 / 212
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss : 0 / 1 / 93
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett : 0 / 1 / 93
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss : 0 / 1 / 94
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett : 0 / 1 / 94
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h : 0 / 4 / 179
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate : 0 / 1 / 93
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch : 0 / 1 / 97
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag : 0 / 1 / 110
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate : 0 / 1 / 94
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch : 0 / 1 / 98
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag : 0 / 1 / 111
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag : 0 / 1 / 122
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-device : 0 / 2 / 110
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren : 0 / 1 / 51
@@ -213,48 +213,48 @@ Generated Sat Dec 19 14:19:42 UTC 2026. FHIR version 4.0.1 for de.medizininforma
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-substituatvolumen : 0 / 1 / 159
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-venoeser-druck : 0 / 1 / 159
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-extrakorporales-verfahren : 0 / 14 / 206
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-klinische-beurteilung : 0 / 3 / 124
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung : 0 / 2 / 126
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-bauchlage : 0 / 2 / 116
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung : 0 / 2 / 116
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe : 0 / 2 / 116
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung : 0 / 2 / 116
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-monitoring-und-vitaldaten : 0 / 2 / 145
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-klinische-beurteilung : 0 / 3 / 126
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung : 0 / 2 / 127
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-bauchlage : 0 / 2 / 117
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung : 0 / 2 / 117
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe : 0 / 2 / 117
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung : 0 / 2 / 117
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-monitoring-und-vitaldaten : 0 / 2 / 146
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck : 0 / 10 / 495
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-atemfrequenz : 0 / 7 / 213
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-bmi : 0 / 1 / 176
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie : 0 / 3 / 237
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-geburtsgewicht : 0 / 1 / 233
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-bmi : 0 / 1 / 177
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie : 0 / 3 / 238
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-geburtsgewicht : 0 / 1 / 234
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-herzfrequenz : 0 / 1 / 275
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-herzzeitvolumen : 0 / 9 / 245
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-ideales-koerpergewicht : 0 / 9 / 245
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-intrakranieller-druck : 0 / 9 / 245
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerpergewicht : 0 / 10 / 233
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerpergewicht-perzentil : 0 / 9 / 235
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerpergroesse : 0 / 10 / 243
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerpergroesse : 0 / 10 / 244
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerpergroesse-perzentil : 0 / 9 / 227
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerperlaenge : 0 / 1 / 247
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt : 0 / 1 / 233
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerperlaenge : 0 / 1 / 249
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt : 0 / 1 / 234
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion : 0 / 1 / 241
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-kopfumfang : 0 / 10 / 228
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-pulmonalarterieller-wedge-druck : 0 / 9 / 245
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-pulmonalvaskulaerer-widerstandsindex : 0 / 11 / 245
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-parameter-von-beatmung : 0 / 1 / 178
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren : 0 / 1 / 182
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score : 0 / 1 / 314
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-bps : 0 / 1 / 297
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-cam-icu : 0 / 1 / 308
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-capd : 0 / 1 / 297
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-comfort-b : 0 / 1 / 297
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-faces-pain-scale-revised : 0 / 1 / 287
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score : 0 / 1 / 327
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-bps : 0 / 1 / 298
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-cam-icu : 0 / 1 / 309
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-capd : 0 / 1 / 298
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-comfort-b : 0 / 1 / 298
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-faces-pain-scale-revised : 0 / 1 / 288
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-gcs : 0 / 1 / 590
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-icdsc : 0 / 1 / 288
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-kuss : 0 / 1 / 297
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-numerische-ratingskala : 0 / 1 / 287
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sofa : 0 / 3 / 813
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sos : 0 / 1 / 297
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sos-pd : 0 / 1 / 297
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-visuelle-analogskala : 0 / 1 / 294
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-icdsc : 0 / 1 / 289
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-kuss : 0 / 1 / 298
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-numerische-ratingskala : 0 / 1 / 288
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sofa : 0 / 3 / 814
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sos : 0 / 1 / 299
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sos-pd : 0 / 1 / 298
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-score-visuelle-analogskala : 0 / 1 / 295
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss : 0 / 1 / 155
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss : 0 / 1 / 154
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/StructureDefinition-mii-pr-icu-vent-atemzugvolumen-einstellung : 0 / 1 / 156
@@ -2948,6 +2948,7 @@ INFORMATION: StructureDefinition.snapshot.element[72].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[73].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 WARNING: StructureDefinition/mii-pr-icu-bilanz-einfuhr-eiweiss: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-bilanz-einfuhr-eiweiss could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Protein intake as an accumulated mass in grams over the documented interval. This is distinct from protein requirements, prescribed targets, energy intake and protein intake rates.' -> 'Eiweißzufuhr als kumulierte Masse in Gramm über den dokumentierten Zeitraum. Abzugrenzen von Eiweißbedarf, verordneten Zielmengen, Energiezufuhr und Eiweißzufuhrraten.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.json ==
@@ -3044,6 +3045,7 @@ INFORMATION: StructureDefinition.snapshot.element[72].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[73].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 WARNING: StructureDefinition/mii-pr-icu-bilanz-einfuhr-fett: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-bilanz-einfuhr-fett could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Fat intake as an accumulated mass in grams over the documented interval. This is distinct from fat requirements, prescribed targets, energy intake and fat intake rates.' -> 'Fettzufuhr als kumulierte Masse in Gramm über den dokumentierten Zeitraum. Abzugrenzen von Fettbedarf, verordneten Zielmengen, Energiezufuhr und Fettzufuhrraten.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.json ==
@@ -3325,6 +3327,7 @@ INFORMATION: StructureDefinition.snapshot.element[72].constraint[0].source: Pinn
 INFORMATION: StructureDefinition.snapshot.element[73].constraint[0].source: Pinned the version of http://hl7.org/fhir/StructureDefinition/Element to 4.0.1
 WARNING: StructureDefinition/mii-pr-icu-bilanz-einfuhr-kohlenhydrate: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-bilanz-einfuhr-kohlenhydrate could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Carbohydrate intake as an accumulated mass in grams over the documented interval. This is distinct from carbohydrate requirements, prescribed targets, energy intake and carbohydrate intake rates.' -> 'Kohlenhydratzufuhr als kumulierte Masse in Gramm über den dokumentierten Zeitraum. Abzugrenzen von Kohlenhydratbedarf, verordneten Zielmengen, Energiezufuhr und Kohlenhydratzufuhrraten.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.json ==
@@ -3425,6 +3428,7 @@ INFORMATION: StructureDefinition.differential.element[10].type[0].targetProfile[
 INFORMATION: StructureDefinition.differential.element[19].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch to 2027.0.0
 WARNING: StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.' -> 'Abstraktes Basisprofil für quantitative Beobachtungen der Nährstoffzufuhr. Spezialisierungen legen den Nährstoff oder die Energie, passende Codes und Einheiten sowie die Darstellung als kumulierte Menge oder Zufuhrrate fest. Bedarf und verordnete Zielmengen sind eigenständige Konzepte.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.json ==
@@ -3538,6 +3542,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-bilanz-kalorienbedarf-pro-tag: Struc
 INFORMATION: StructureDefinition/mii-pr-icu-bilanz-kalorienbedarf-pro-tag: StructureDefinition.differential.element[2].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-bilanz-kalorienbedarf-pro-tag: StructureDefinition.snapshot.element[17].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-bilanz-kalorienbedarf-pro-tag could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Estimated daily energy requirement. This is distinct from measured calorie intake, measured energy expenditure and a prescribed nutrition target.' -> 'Geschätzter täglicher Energiebedarf. Abzugrenzen von gemessener Kalorienzufuhr, gemessenem Energieverbrauch und einem verordneten Ernährungsziel.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.json ==
@@ -4856,7 +4861,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung: Struc
 INFORMATION: StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung: StructureDefinition.snapshot.element[16].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung: StructureDefinition.snapshot.element[36].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Duration of a single haemodialysis session.' -> 'Dauer einer einzelnen Hämodialysesitzung.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Duration of a single hemodialysis session.' -> 'Dauer einer einzelnen Hämodialysesitzung.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-gasfluss.json ==
@@ -5181,7 +5186,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss: Structur
 INFORMATION: StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss: StructureDefinition.snapshot.element[16].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss: StructureDefinition.snapshot.element[36].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Blood flow through the extracorporeal circuit during haemodialysis.' -> 'Blutfluss durch den extrakorporalen Kreislauf während einer Hämodialyse.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Blood flow through the extracorporeal circuit during hemodialysis.' -> 'Blutfluss durch den extrakorporalen Kreislauf während einer Hämodialyse.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren.json ==
@@ -5345,7 +5350,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatz
 INFORMATION: StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren: StructureDefinition.snapshot.element[16].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren: StructureDefinition.snapshot.element[36].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.' -> 'Konzentration des ionisierten Kalziums, gemessen im Kreislauf eines Nierenersatzverfahrens, zum Beispiel zur Überwachung einer Citrat-Antikoagulation.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Concentration of ionized calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.' -> 'Konzentration des ionisierten Kalziums, gemessen im Kreislauf eines Nierenersatzverfahrens, zum Beispiel zur Überwachung einer Citrat-Antikoagulation.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-substituatfluss.json ==
@@ -5507,7 +5512,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-ect-substituatfluss: StructureDefini
 INFORMATION: StructureDefinition/mii-pr-icu-ect-substituatfluss: StructureDefinition.snapshot.element[16].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-ect-substituatfluss: StructureDefinition.snapshot.element[36].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-ect-substituatfluss could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Flow rate of the substitution fluid given during a renal replacement procedure such as haemofiltration.' -> 'Flussrate der Substitutionslösung, die während eines Nierenersatzverfahrens wie der Hämofiltration zugeführt wird.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Flow rate of the substitution fluid given during a renal replacement procedure such as hemofiltration.' -> 'Flussrate der Substitutionslösung, die während eines Nierenersatzverfahrens wie der Hämofiltration zugeführt wird.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-substituatvolumen.json ==
@@ -5669,7 +5674,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-ect-substituatvolumen: StructureDefi
 INFORMATION: StructureDefinition/mii-pr-icu-ect-substituatvolumen: StructureDefinition.snapshot.element[16].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-ect-substituatvolumen: StructureDefinition.snapshot.element[36].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-ect-substituatvolumen could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.' -> 'Volumen der Substitutionslösung, die während eines Nierenersatzverfahrens wie der Hämofiltration zugeführt wird.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Volume of substitution fluid given during a renal replacement procedure such as hemofiltration.' -> 'Volumen der Substitutionslösung, die während eines Nierenersatzverfahrens wie der Hämofiltration zugeführt wird.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-ect-venoeser-druck.json ==
@@ -6053,7 +6058,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-extrakorporales-verfahren: Structure
 INFORMATION: StructureDefinition/mii-pr-icu-extrakorporales-verfahren: StructureDefinition.snapshot.element[64].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-extrakorporales-verfahren: StructureDefinition.snapshot.element[138].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-extrakorporales-verfahren could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, haemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.' -> 'Ein extrakorporales Verfahren als Prozedur, zum Beispiel extrakorporale Membranoxygenierung, Hämofiltration, Dialyse oder Apherese. Einzelne Einstellungen und Messwerte werden mit den Profilen der Parameter von extrakorporalen Verfahren erfasst.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, hemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.' -> 'Ein extrakorporales Verfahren als Prozedur, zum Beispiel extrakorporale Membranoxygenierung, Hämofiltration, Dialyse oder Apherese. Einzelne Einstellungen und Messwerte werden mit den Profilen der Parameter von extrakorporalen Verfahren erfasst.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-klinische-beurteilung.json ==
@@ -6183,6 +6188,8 @@ WARNING: StructureDefinition/mii-pr-icu-klinische-beurteilung: StructureDefiniti
 WARNING: StructureDefinition/mii-pr-icu-klinische-beurteilung: StructureDefinition.snapshot.element[8].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.3.0-ballot-tc1 (from hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo' to 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo|5.4.1'
 WARNING: StructureDefinition/mii-pr-icu-klinische-beurteilung: StructureDefinition.differential.element[2].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.3.0-ballot-tc1 (from hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo' to 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo|5.4.1'
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-klinische-beurteilung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of whether parenteral nutrition is actually being administered at a specified time or throughout a specified period. Present means administration is in progress; known absent means it was assessed as not in progress. This is not an order, indication or contraindication, and does not replace the underlying administration record.' -> 'Beurteilung, ob zu einem bestimmten Zeitpunkt oder während eines bestimmten Zeitraums tatsächlich parenterale Ernährung verabreicht wird. Vorhanden bedeutet, dass die Verabreichung läuft; bekanntermaßen nicht vorhanden bedeutet, dass beurteilt wurde, dass sie nicht läuft. Dies ist keine Anordnung, Indikation oder Kontraindikation und ersetzt nicht die zugrunde liegende Dokumentation der Verabreichung.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Reusable categorical clinical assessment with explicit question, patient, effective time and assessor. Concrete profiles define the clinical question and permitted result values. Observation.status represents the documentation status, not the clinical result.' -> 'Wiederverwendbare kategoriale klinische Beurteilung mit expliziter Fragestellung, Patient, klinisch relevantem Zeitpunkt oder Zeitraum und beurteilender Person. Konkrete Profile definieren die klinische Fragestellung und die zulässigen Ergebniswerte. Observation.status beschreibt den Dokumentationsstatus, nicht das klinische Ergebnis.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.json ==
@@ -6313,6 +6320,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-er
 INFORMATION: StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung: StructureDefinition.differential.element[2].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung: StructureDefinition.snapshot.element[18].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of whether parenteral nutrition is actually being administered at a specified time or throughout a specified period. Present means administration is in progress; known absent means it was assessed as not in progress. This is not an order, indication or contraindication, and does not replace the underlying administration record.' -> 'Beurteilung, ob zu einem bestimmten Zeitpunkt oder während eines bestimmten Zeitraums tatsächlich parenterale Ernährung verabreicht wird. Vorhanden bedeutet, dass die Verabreichung läuft; bekanntermaßen nicht vorhanden bedeutet, dass beurteilt wurde, dass sie nicht läuft. Dies ist keine Anordnung, Indikation oder Kontraindikation und ersetzt nicht die zugrunde liegende Dokumentation der Verabreichung.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-bauchlage.json ==
@@ -6433,6 +6441,7 @@ WARNING: StructureDefinition/mii-pr-icu-kontraindikation-bauchlage: StructureDef
 INFORMATION: StructureDefinition/mii-pr-icu-kontraindikation-bauchlage: StructureDefinition.snapshot.element[23].pattern.ofType(CodeableConcept): Reference to experimental CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0
 INFORMATION: StructureDefinition/mii-pr-icu-kontraindikation-bauchlage: StructureDefinition.differential.element[1].pattern.ofType(CodeableConcept): Reference to experimental CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-kontraindikation-bauchlage could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of contraindications to prone positioning. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result.' -> 'Beurteilung von Kontraindikationen gegen Bauchlage. Vorhanden bedeutet, dass mindestens eine Kontraindikation festgestellt wurde; bekanntermaßen nicht vorhanden bedeutet, dass bei der Beurteilung keine festgestellt wurde. Eine fehlende oder nicht verfügbare Beurteilung ist kein negatives Ergebnis.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung.json ==
@@ -6553,6 +6562,7 @@ WARNING: StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung: St
 INFORMATION: StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung: StructureDefinition.snapshot.element[23].pattern.ofType(CodeableConcept): Reference to experimental CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0
 INFORMATION: StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung: StructureDefinition.differential.element[1].pattern.ofType(CodeableConcept): Reference to experimental CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of contraindications to enteral nutrition. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result.' -> 'Beurteilung von Kontraindikationen gegen enterale Ernährung. Vorhanden bedeutet, dass mindestens eine Kontraindikation festgestellt wurde; bekanntermaßen nicht vorhanden bedeutet, dass bei der Beurteilung keine festgestellt wurde. Eine fehlende oder nicht verfügbare Beurteilung ist kein negatives Ergebnis.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.json ==
@@ -6673,6 +6683,7 @@ WARNING: StructureDefinition/mii-pr-icu-kontraindikation-medikamentoese-thrombos
 INFORMATION: StructureDefinition/mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe: StructureDefinition.snapshot.element[23].pattern.ofType(CodeableConcept): Reference to experimental CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0
 INFORMATION: StructureDefinition/mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe: StructureDefinition.differential.element[1].pattern.ofType(CodeableConcept): Reference to experimental CodeSystem https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of contraindications to pharmacological thromboprophylaxis. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result.' -> 'Beurteilung von Kontraindikationen gegen medikamentöse Thromboseprophylaxe. Vorhanden bedeutet, dass mindestens eine Kontraindikation festgestellt wurde; bekanntermaßen nicht vorhanden bedeutet, dass bei der Beurteilung keine festgestellt wurde. Eine fehlende oder nicht verfügbare Beurteilung ist kein negatives Ergebnis.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.json ==
@@ -6793,6 +6804,7 @@ INFORMATION: StructureDefinition.differential.element[2].binding.valueSet: Pinne
 WARNING: StructureDefinition/mii-pr-icu-kontraindikationsbeurteilung: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 WARNING: StructureDefinition/mii-pr-icu-kontraindikationsbeurteilung: StructureDefinition.snapshot.element[8].type[0].profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '5.4.1', found versions: 4.0.1 (from hl7.fhir.r4.core#4.0.1), 5.2.0 (from hl7.fhir.uv.extensions.r4#5.2.0), 5.3.0 (from hl7.fhir.uv.extensions.r4#5.3.0), 5.3.0-ballot-tc1 (from hl7.fhir.uv.extensions.r4#5.3.0-ballot-tc1), 5.4.1 (from hl7.fhir.uv.extensions.r4#5.4.1). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo' to 'http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo|5.4.1'
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-kontraindikationsbeurteilung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of the presence or absence of contraindications to one specified intervention. The assessment code identifies the intervention. The result does not itself state whether treatment was performed or whether a contraindication is absolute or relative.' -> 'Beurteilung des Vorliegens oder Nichtvorliegens von Kontraindikationen gegen eine bestimmte Intervention. Der Beurteilungscode bezeichnet die Intervention. Das Ergebnis sagt für sich genommen weder aus, ob die Behandlung durchgeführt wurde, noch ob eine Kontraindikation absolut oder relativ ist.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-monitoring-und-vitaldaten.json ==
@@ -6942,6 +6954,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten: Structure
 INFORMATION: StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten: StructureDefinition.snapshot.element[54].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Independent counterpart of the ISiK 6.0.0 monitoring profile, with module-specific measurement-code value-set bindings and exactly one coding in the required vital-signs category slice. Terminology bindings are extensible: a suitable concept from the bound value set must be used when available; concepts outside the value set may be used when it does not cover the measurement.' -> 'Eigenständiges Gegenstück zum Monitoring-Profil aus ISiK 6.0.0 mit modulspezifischen ValueSet-Bindungen für Messcodes und genau einer Codierung im verpflichtenden Vitalzeichen-Kategorie-Slice. Die Terminologiebindungen sind extensible: Ein passendes Konzept aus dem gebundenen ValueSet muss verwendet werden, sofern vorhanden; Konzepte außerhalb des ValueSets dürfen verwendet werden, wenn dieses die Messgröße nicht abdeckt.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.json ==
@@ -7850,6 +7863,7 @@ INFORMATION: StructureDefinition.snapshot.element[154].constraint[0].source: Pin
 INFORMATION: StructureDefinition.differential.element[0].constraint[0].source: Pinned the version of https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-bmi to 2027.0.0
 WARNING: StructureDefinition/mii-pr-icu-muv-bmi: StructureDefinition.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-muv-bmi could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body mass index (BMI) calculated from body weight and height, expressed in kg/m2.' -> 'Aus Körpergewicht und Körpergröße berechneter Body-Mass-Index (BMI), angegeben in kg/m2.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie.json ==
@@ -8092,6 +8106,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalor
 INFORMATION: StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie: StructureDefinition.snapshot.element[48].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body-weight-normalized energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method.' -> 'Körpergewichtsbezogener Energieverbrauch, ermittelt durch indirekte Kalorimetrie über einen Berichtszeitraum, angegeben in kcal/kg/d. LOINC- und IEEE-Codierungen bezeichnen die Messgröße und die Methode.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-geburtsgewicht.json ==
@@ -8328,6 +8343,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-muv-geburtsgewicht: StructureDefinit
 INFORMATION: StructureDefinition/mii-pr-icu-muv-geburtsgewicht: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-muv-geburtsgewicht: StructureDefinition.snapshot.element[48].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-muv-geburtsgewicht could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body weight measured at birth, expressed in grams. The effective time refers to the birth-weight measurement, even when documented later.' -> 'Bei Geburt gemessenes Körpergewicht, angegeben in Gramm. Der klinisch relevante Zeitpunkt bezieht sich auf die Messung des Geburtsgewichts, auch bei späterer Dokumentation.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-herzfrequenz.json ==
@@ -10120,6 +10136,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-muv-koerpergroesse: StructureDefinit
 INFORMATION: StructureDefinition/mii-pr-icu-muv-koerpergroesse: StructureDefinition.snapshot.element[40].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-muv-koerpergroesse could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body height of a child expressed as a percentile for age, compared with a reference population.' -> 'Körpergröße eines Kindes als altersbezogenes Perzentil im Vergleich zu einer Referenzpopulation.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body height, expressed in centimeters. Recumbent body length and birth length are represented by their dedicated profiles.' -> 'Körpergröße, angegeben in Zentimetern. Körperlänge im Liegen und Körperlänge bei Geburt werden durch eigene Profile abgebildet.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerpergroesse-perzentil.json ==
@@ -10608,6 +10625,8 @@ INFORMATION: StructureDefinition/mii-pr-icu-muv-koerperlaenge: StructureDefiniti
 INFORMATION: StructureDefinition/mii-pr-icu-muv-koerperlaenge: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-muv-koerperlaenge: StructureDefinition.snapshot.element[48].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-muv-koerperlaenge could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body length measured at birth, expressed in centimeters. The effective time refers to the measurement at birth, even when the result is documented later.' -> 'Bei Geburt gemessene Körperlänge, angegeben in Zentimetern. Der klinisch relevante Zeitpunkt bezieht sich auf die Messung bei Geburt, auch bei späterer Dokumentation des Ergebnisses.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Recumbent body length, expressed in centimeters. Measurements specifically recorded as birth length use the dedicated birth-length profile.' -> 'Körperlänge im Liegen, angegeben in Zentimetern. Messungen, die ausdrücklich als Körperlänge bei Geburt dokumentiert werden, verwenden das eigene Geburtslängenprofil.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt.json ==
@@ -10844,6 +10863,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt: Struct
 INFORMATION: StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt: StructureDefinition.snapshot.element[21].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt: StructureDefinition.snapshot.element[48].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Body length measured at birth, expressed in centimeters. The effective time refers to the measurement at birth, even when the result is documented later.' -> 'Bei Geburt gemessene Körperlänge, angegeben in Zentimetern. Der klinisch relevante Zeitpunkt bezieht sich auf die Messung bei Geburt, auch bei späterer Dokumentation des Ergebnisses.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.json ==
@@ -12022,7 +12042,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-parameter-von-beatmung: StructureDef
 INFORMATION: StructureDefinition/mii-pr-icu-parameter-von-beatmung: StructureDefinition.snapshot.element[44].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: StructureDefinition/mii-pr-icu-parameter-von-beatmung: StructureDefinition.snapshot.element[52].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-parameter-von-beatmung could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialised ventilation profiles derive from it.' -> 'Generisches Profil für eine einzelne Einstellung oder Messung der maschinellen Beatmung, identifiziert über SNOMED-CT-, LOINC- und IEEE-11073-Codes. Die spezialisierten Beatmungsprofile leiten davon ab.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialized ventilation profiles derive from it.' -> 'Generisches Profil für eine einzelne Einstellung oder Messung der maschinellen Beatmung, identifiziert über SNOMED-CT-, LOINC- und IEEE-11073-Codes. Die spezialisierten Beatmungsprofile leiten davon ab.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.json ==
@@ -12207,7 +12227,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfah
 INFORMATION: StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren: StructureDefinition.snapshot.element[52].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren: StructureDefinition.snapshot.element[60].pattern.ofType(Coding): The repeating element has a pattern. The pattern will apply to all the repeats (this has not been clear to all users)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-INFORMATION: StructureDefinition.description: Unused 'de' translation 'Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialised profiles for extracorporeal procedures derive from it.' -> 'Generisches Profil für eine einzelne Einstellung oder Messung eines extrakorporalen Verfahrens, etwa einen Druck, Fluss, ein Volumen oder eine Dauer. Die spezialisierten Profile für extrakorporale Verfahren leiten davon ab.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialized profiles for extracorporeal procedures derive from it.' -> 'Generisches Profil für eine einzelne Einstellung oder Messung eines extrakorporalen Verfahrens, etwa einen Druck, Fluss, ein Volumen oder eine Dauer. Die spezialisierten Profile für extrakorporale Verfahren leiten davon ab.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score.json ==
@@ -12525,6 +12545,19 @@ INFORMATION: StructureDefinition/mii-pr-icu-score: StructureDefinition.different
 INFORMATION: StructureDefinition/mii-pr-icu-score: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Total score of the Behavioral Pain Scale (BPS) for mechanically ventilated adults. The total ranges from 3 to 12.' -> 'Gesamtwert der Behavioral Pain Scale (BPS) für maschinell beatmete Erwachsene. Der Gesamtwert reicht von 3 bis 12.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Overall result of the Confusion Assessment Method for the ICU (CAM-ICU) delirium screening, recorded as positive or negative.' -> 'Gesamtergebnis des Delirscreenings mit der Confusion Assessment Method for the ICU (CAM-ICU), dokumentiert als positiv oder negativ.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Cornell Assessment of Pediatric Delirium (CAPD): a delirium screening instrument for the pediatric intensive care unit. Validated for ages 0 to 21 years, including preverbal children and children with developmental delay. Requires RASS >= -3.' -> 'Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbaler und entwicklungsverzögerter Kinder. Voraussetzung RASS >= -3'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of sedation depth, pain and distress in nonverbal children using the COMFORT-Behavior scale (COMFORT-B).' -> 'Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B).'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of overall pain intensity using the Faces Pain Scale Revised (FPS-R). The score is recorded as a quantitative value. By interdisciplinary consensus, intermediate values are permitted in addition to the published scale of 0|2|4|6|8|10 because they are used in clinical practice.' -> 'Erfassung der globalen Schmerzintensität mittels Faces Pain Scale Revised (FPS-R). Der Score wird als quantitativer Wert dokumentiert. Im interdisziplinären Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Intensive Care Delirium Screening Checklist (ICDSC) for delirium assessment. Evaluates 8 items over a shift (usually 8-12 hours). Each item scores 0 (absent) or 1 (present). Total score ranges from 0-8. A score of 4 or higher indicates a positive delirium screen.' -> 'Intensive Care Delirium Screening Checklist (ICDSC) zur Delirbeurteilung. Bewertet acht Merkmale über eine Schicht (üblicherweise 8 bis 12 Stunden). Jedes Merkmal erhält 0 (nicht vorhanden) oder 1 (vorhanden) Punkte. Der Gesamtwert reicht von 0 bis 8. Ein Wert ab 4 zeigt ein positives Delirscreening an.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children.' -> 'Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of overall pain intensity using the Numeric Rating Scale (NRS) from 0 to 10. 0 means no pain; 10 means the worst imaginable pain. The score is recorded as an integer.' -> 'Erfassung der globalen Schmerzintensität mittels Numerischer Ratingskala (NRS) von 0 bis 10. 0 = kein Schmerz, 10 = stärkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Sequential Organ Failure Assessment (SOFA) score for assessing organ dysfunction in critically ill patients. Evaluates six organ systems (respiratory, cardiovascular, hepatic, coagulation, renal, neurological), each scored 0-4 points. Total score ranges from 0 to 24, with higher scores indicating more severe organ dysfunction.' -> 'Sequential Organ Failure Assessment (SOFA) zur Beurteilung von Organdysfunktionen bei kritisch kranken Patienten. Bewertet sechs Organsysteme (Atmung, Herz-Kreislauf, Leber, Gerinnung, Niere und Neurologie) mit jeweils 0 bis 4 Punkten. Der Gesamtwert reicht von 0 bis 24; höhere Werte zeigen eine schwerere Organdysfunktion an.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behavior is not represented in this profile, only the total score.' -> 'Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented.' -> 'Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of overall pain intensity using the Visual Analog Scale (VAS). The measurement is recorded in millimeters (mm) on a 100 mm scale.' -> 'Erfassung der globalen Schmerzintensität mittels Visueller Analogskala (VAS). Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Parent profile for ICU scoring systems. Scores are represented as Observations with the total score in value[x] and their respective items as components. If subitems of observations have independent medical applications or usage, hasMember can be used to implement these. This profile defines common constraints for all ICU scales and scores including sedation, pain, delirium both pediatric and adult as well as Assessments.' -> 'Basisprofil für intensivmedizinische Scores. Scores werden als Observations mit dem Gesamtwert in value[x] und den jeweiligen Einzelmerkmalen als Komponenten dargestellt. Haben Einzelmerkmale eigenständige medizinische Anwendungen oder Verwendungszwecke, können sie mittels hasMember abgebildet werden. Dieses Profil definiert gemeinsame Einschränkungen für alle intensivmedizinischen Skalen und Scores, einschließlich Sedierung, Schmerz, Delir bei Kindern und Erwachsenen sowie Assessments.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-bps.json ==
@@ -12825,6 +12858,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-bps: StructureDefinition.diffe
 INFORMATION: StructureDefinition/mii-pr-icu-score-bps: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-bps: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-bps could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Total score of the Behavioral Pain Scale (BPS) for mechanically ventilated adults. The total ranges from 3 to 12.' -> 'Gesamtwert der Behavioral Pain Scale (BPS) für maschinell beatmete Erwachsene. Der Gesamtwert reicht von 3 bis 12.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-cam-icu.json ==
@@ -13136,6 +13170,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-cam-icu: StructureDefinition.d
 INFORMATION: StructureDefinition/mii-pr-icu-score-cam-icu: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-cam-icu: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-cam-icu could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Overall result of the Confusion Assessment Method for the ICU (CAM-ICU) delirium screening, recorded as positive or negative.' -> 'Gesamtergebnis des Delirscreenings mit der Confusion Assessment Method for the ICU (CAM-ICU), dokumentiert als positiv oder negativ.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-capd.json ==
@@ -13436,6 +13471,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-capd: StructureDefinition.diff
 INFORMATION: StructureDefinition/mii-pr-icu-score-capd: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-capd: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-capd could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Cornell Assessment of Pediatric Delirium (CAPD): a delirium screening instrument for the pediatric intensive care unit. Validated for ages 0 to 21 years, including preverbal children and children with developmental delay. Requires RASS >= -3.' -> 'Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbaler und entwicklungsverzögerter Kinder. Voraussetzung RASS >= -3'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-comfort-b.json ==
@@ -13736,6 +13772,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-comfort-b: StructureDefinition
 INFORMATION: StructureDefinition/mii-pr-icu-score-comfort-b: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-comfort-b: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-comfort-b could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of sedation depth, pain and distress in nonverbal children using the COMFORT-Behavior scale (COMFORT-B).' -> 'Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B).'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-faces-pain-scale-revised.json ==
@@ -14026,6 +14063,7 @@ WARNING: StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised: Structur
 INFORMATION: StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of overall pain intensity using the Faces Pain Scale Revised (FPS-R). The score is recorded as a quantitative value. By interdisciplinary consensus, intermediate values are permitted in addition to the published scale of 0|2|4|6|8|10 because they are used in clinical practice.' -> 'Erfassung der globalen Schmerzintensität mittels Faces Pain Scale Revised (FPS-R). Der Score wird als quantitativer Wert dokumentiert. Im interdisziplinären Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-gcs.json ==
@@ -14910,6 +14948,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-icdsc: StructureDefinition.dif
 INFORMATION: StructureDefinition/mii-pr-icu-score-icdsc: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-icdsc: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-icdsc could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Intensive Care Delirium Screening Checklist (ICDSC) for delirium assessment. Evaluates 8 items over a shift (usually 8-12 hours). Each item scores 0 (absent) or 1 (present). Total score ranges from 0-8. A score of 4 or higher indicates a positive delirium screen.' -> 'Intensive Care Delirium Screening Checklist (ICDSC) zur Delirbeurteilung. Bewertet acht Merkmale über eine Schicht (üblicherweise 8 bis 12 Stunden). Jedes Merkmal erhält 0 (nicht vorhanden) oder 1 (vorhanden) Punkte. Der Gesamtwert reicht von 0 bis 8. Ein Wert ab 4 zeigt ein positives Delirscreening an.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-kuss.json ==
@@ -15210,6 +15249,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-kuss: StructureDefinition.diff
 INFORMATION: StructureDefinition/mii-pr-icu-score-kuss: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-kuss: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-kuss could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children.' -> 'Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-numerische-ratingskala.json ==
@@ -15500,6 +15540,7 @@ WARNING: StructureDefinition/mii-pr-icu-score-numerische-ratingskala: StructureD
 INFORMATION: StructureDefinition/mii-pr-icu-score-numerische-ratingskala: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-numerische-ratingskala: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-numerische-ratingskala could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of overall pain intensity using the Numeric Rating Scale (NRS) from 0 to 10. 0 means no pain; 10 means the worst imaginable pain. The score is recorded as an integer.' -> 'Erfassung der globalen Schmerzintensität mittels Numerischer Ratingskala (NRS) von 0 bis 10. 0 = kein Schmerz, 10 = stärkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sofa.json ==
@@ -16318,6 +16359,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-sofa: StructureDefinition.snap
 WARNING: StructureDefinition/mii-pr-icu-score-sofa: StructureDefinition: The profile fixes the LOINC code 96789-3, which is only for ordering a test (ORDER_OBS = Order), not for reporting a result: it belongs in ServiceRequest.code
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-sofa could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-sofa'): The Implementation Guide contains no examples for this profile
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Sequential Organ Failure Assessment (SOFA) score for assessing organ dysfunction in critically ill patients. Evaluates six organ systems (respiratory, cardiovascular, hepatic, coagulation, renal, neurological), each scored 0-4 points. Total score ranges from 0 to 24, with higher scores indicating more severe organ dysfunction.' -> 'Sequential Organ Failure Assessment (SOFA) zur Beurteilung von Organdysfunktionen bei kritisch kranken Patienten. Bewertet sechs Organsysteme (Atmung, Herz-Kreislauf, Leber, Gerinnung, Niere und Neurologie) mit jeweils 0 bis 4 Punkten. Der Gesamtwert reicht von 0 bis 24; höhere Werte zeigen eine schwerere Organdysfunktion an.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sos.json ==
@@ -16618,6 +16660,8 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-sos: StructureDefinition.diffe
 INFORMATION: StructureDefinition/mii-pr-icu-score-sos: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-sos: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-sos could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behavior is not represented in this profile, only the total score.' -> 'Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores.'
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented.' -> 'Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-sos-pd.json ==
@@ -16918,6 +16962,7 @@ INFORMATION: StructureDefinition/mii-pr-icu-score-sos-pd: StructureDefinition.di
 INFORMATION: StructureDefinition/mii-pr-icu-score-sos-pd: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-sos-pd: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-sos-pd could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behavior is not represented in this profile, only the total score.' -> 'Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-score-visuelle-analogskala.json ==
@@ -17215,6 +17260,7 @@ WARNING: StructureDefinition/mii-pr-icu-score-visuelle-analogskala: StructureDef
 INFORMATION: StructureDefinition/mii-pr-icu-score-visuelle-analogskala: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/mii-pr-icu-score-visuelle-analogskala: StructureDefinition.snapshot.element[52].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/mii-pr-icu-score-visuelle-analogskala could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.description: Unused 'de' translation 'Assessment of overall pain intensity using the Visual Analog Scale (VAS). The measurement is recorded in millimeters (mm) on a 100 mm scale.' -> 'Erfassung der globalen Schmerzintensität mittels Visueller Analogskala (VAS). Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.'
 
 
 == fsh-generated/resources/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.json ==
@@ -22908,9 +22954,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-percent-1: ValueSet.compose.inc
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-percent-1: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-percent-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-percent-1'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 3c6073e9-936b-4a2a-aa26-2b1fdc0f80c1
+Information: X-Request-Id: e5e1dd36-7a60-40cc-833f-19ae4c84cd5d
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-percent-1'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: ceb83a82-65e2-4cf4-a648-1223dc1f305f
+Information: X-Request-Id: de6a1af8-00c1-499e-ac3c-14e25f9edc35
 ERROR: /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-percent-1: URL Mismatch https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-percent-1 vs https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1
 
 
@@ -22921,9 +22967,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute: ValueSet
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-beats-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 0a75bb45-2e87-43e1-8351-4fa50071e95f
+Information: X-Request-Id: 5221a567-776c-4847-b4b5-0bc7f293ae56
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-beats-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 032144a0-b4f5-48f7-bc95-0fa118ace8b2
+Information: X-Request-Id: dcaaf76f-6c53-457c-b44d-1550c1b4f214
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute.json ==
@@ -22932,9 +22978,9 @@ WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute: ValueSet.j
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-breaths-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: b6690946-7f0d-4a6a-8f94-e729de2d9d07
+Information: X-Request-Id: 3a7ef7be-6143-4a50-a079-f2c3124ecec8
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-breaths-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: ccbefdba-6dd1-4c42-b044-fe6de223564e
+Information: X-Request-Id: 5c0abc6c-7bc3-450e-aa3c-bf1c429158ee
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2.json ==
@@ -22946,9 +22992,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2: ValueSet.com
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 396ed07e-880e-494d-9cea-a13a6d17694a
+Information: X-Request-Id: 385ca341-20ab-403b-8977-e707ccb19c3e
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: f775ca1d-7837-4a64-ae88-12f3e8b720c7
+Information: X-Request-Id: 14224eb2-dfb6-46a2-8bc7-45ef617c1149
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute.json ==
@@ -22958,9 +23004,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute: ValueSet.com
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: e6675113-c4bc-4707-9957-38c0945b9781
+Information: X-Request-Id: dec9e1a5-0598-4911-90a1-0fb8cd663609
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: b880319b-2d2f-410a-a7b3-742ab6d9a7cf
+Information: X-Request-Id: dbb20cc2-9d26-4107-a59d-0ccd5dd0833e
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter.json ==
@@ -22972,9 +23018,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremet
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 87b53627-f161-4665-9abf-0f430a47eded
+Information: X-Request-Id: 541bc985-c720-4ba5-9223-513d74335066
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: cfa6a866-0443-4e52-9865-244177910a8b
+Information: X-Request-Id: debbf209-fdd0-4399-8477-2f30dcba511c
 
 
 == input/resources/Parameters-expansion-manifest.json ==

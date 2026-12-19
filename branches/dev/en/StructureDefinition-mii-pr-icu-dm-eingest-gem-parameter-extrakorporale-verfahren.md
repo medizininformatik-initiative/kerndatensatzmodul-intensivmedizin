@@ -6,8 +6,8 @@
 
 **Recommendation:** For measured as well as set values we can distinguish two cases (see also the page [Description of module](index.md)):
 
-1. The device that recorded the measured value / on which a value was set is **known** and is to be modelled.
-1. The device is **not known and cannot be modelled**, or the device is **known but cannot/should not be modelled**.
+1. The device that recorded the measured value / on which a value was set is **known** and is to be modeled.
+1. The device is **not known and cannot be modeled**, or the device is **known but cannot/should not be modeled**.
 
 The information whether a value is measured or set is carried by the DeviceMetric; the information which device was involved is carried by a Device resource referenced from the DeviceMetric. For the two cases above we propose the following:
 
@@ -43,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-dm-ein
   "name" : "MII_PR_ICU_Devicemetric_Eingestellte_Gemessene_Parameter_Extrakorporale_Verfahren",
   "title" : "MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahren",
   "status" : "active",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

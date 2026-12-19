@@ -4,10 +4,10 @@
 
 Observation "arterial pressure" is a characteristic of the generic profile for [parameters of extracorporeal procedures (Observation)](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md). See there for more information regarding explanations of the items, or reference of the entries in the FHIR resource to the logical model.
 
-Both pressures are measured in the device. The meaning of "arterial" and "venous" depends on the procedure and follows the usual device labelling:
+Both pressures are measured in the device. The meaning of "arterial" and "venous" depends on the procedure and follows the usual device labeling:
 
 * **Extracorporeal gas exchange (e.g. ECMO):** the "venous pressure" is measured in the drainage line from the patient to the pump, the "arterial pressure" in the line returning blood to the patient.
-* **Renal replacement therapy (e.g. haemodialysis, CRRT):** the "arterial pressure" is measured in the access line drawing blood from the patient to the pump, the "venous pressure" in the line returning blood to the patient.
+* **Renal replacement therapy (e.g. hemodialysis, CRRT):** the "arterial pressure" is measured in the access line drawing blood from the patient to the pump, the "venous pressure" in the line returning blood to the patient.
 
 **Usages:**
 
@@ -37,7 +37,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-ect-ar
   "name" : "MII_PR_ICU_ECT_Arterieller_Druck",
   "title" : "MII PR ICU Arterieller Druck",
   "status" : "active",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -37,7 +37,7 @@
   <title value="MII PR ICU Klinische Beurteilung Parenterale Ernaehrung"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-12-19T13:57:17+00:00"/>
+  <date value="2026-12-19T20:38:41+00:00"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -826,7 +826,7 @@
         <rules value="open"/>
       </slicing>
       <short value="Classification of  type of observation"/>
-      <definition value="General category of the observation. Specialisations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery."/>
+      <definition value="General category of the observation. Specializations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery."/>
       <comment value="In addition to the required category valueset, this element allows various categorization schemes based on the owner’s definition of the category and effectively multiple categories can be used at once.  The level of granularity is defined by the category concepts in the value set."/>
       <requirements value="Used for filtering what observations are retrieved and displayed."/>
       <min value="1"/>
@@ -1026,7 +1026,7 @@
       <path value="Observation.category"/>
       <sliceName value="therapy"/>
       <short value="Therapy category"/>
-      <definition value="General category of the observation. Specialisations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery."/>
+      <definition value="General category of the observation. Specializations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery."/>
       <comment value="In addition to the required category valueset, this element allows various categorization schemes based on the owner’s definition of the category and effectively multiple categories can be used at once.  The level of granularity is defined by the category concepts in the value set."/>
       <requirements value="Used for filtering what observations are retrieved and displayed."/>
       <min value="1"/>
@@ -1231,7 +1231,7 @@
     <element id="Observation.code">
       <path value="Observation.code"/>
       <short value="Type of observation (code / type)"/>
-      <definition value="Identifies the clinical assessment question. Where an intervention is being assessed, the question must identify that intervention. Specialised profiles define appropriate codes and result value sets."/>
+      <definition value="Identifies the clinical assessment question. Where an intervention is being assessed, the question must identify that intervention. Specialized profiles define appropriate codes and result value sets."/>
       <comment value="*All* code-value and, if present, component.code-component.value pairs need to be taken into account to correctly understand the meaning of the observation."/>
       <requirements value="Knowing what kind of observation is being made is essential to understanding the observation."/>
       <alias value="Name"/>

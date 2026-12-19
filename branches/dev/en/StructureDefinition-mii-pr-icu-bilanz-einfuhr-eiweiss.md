@@ -10,7 +10,7 @@ This draft records **protein intake as an accumulated mass in grams**. Use `effe
 
 LOINC [9079-5](https://loinc.org/9079-5/) explicitly denotes estimated intake and [9080-3](https://loinc.org/9080-3/) measured intake. These method-specific concepts are not required as equivalents to this general profile. No equivalent general IEEE 11073 intake code was identified.
 
-The profile derives from the local generic nutritional intake profile, which derives from `Observation`, avoiding the fluid-specific codes and millilitre units of the ISiK fluid-balance base. Document the included oral, enteral and parenteral contributions in `note`; no specific route is implied.
+The profile derives from the local generic nutritional intake profile, which derives from `Observation`, avoiding the fluid-specific codes and milliliter units of the ISiK fluid-balance base. Document the included oral, enteral and parenteral contributions in `note`; no specific route is implied.
 
 The SNOMED concept includes protein derivatives.
 
@@ -45,7 +45,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Bilanz Einfuhr Eiweiß",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

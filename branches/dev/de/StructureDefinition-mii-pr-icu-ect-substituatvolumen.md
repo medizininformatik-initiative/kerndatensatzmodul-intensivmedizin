@@ -68,7 +68,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-e
   "name" : "MII_PR_ICU_ECT_Substituatvolumen",
   "title" : "MII PR ICU Substituatvolumen",
   "status" : "active",
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -77,7 +77,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-e
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.",
+  "description" : "Volume of substitution fluid given during a renal replacement procedure such as hemofiltration.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

@@ -1385,7 +1385,7 @@
         <reference value="StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch"/>
       </reference>
       <name value="MII PR ICU Bilanz Ernährung Generisch"/>
-      <description value="Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts."/>
+      <description value="Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1451,7 +1451,7 @@
         <reference value="StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung"/>
       </reference>
       <name value="MII PR ICU Dauer Haemodialysesitzung"/>
-      <description value="Duration of a single haemodialysis session."/>
+      <description value="Duration of a single hemodialysis session."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1605,7 +1605,7 @@
         <reference value="StructureDefinition/mii-pr-icu-extrakorporales-verfahren"/>
       </reference>
       <name value="MII PR ICU Extrakorporales Verfahren"/>
-      <description value="An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, haemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles."/>
+      <description value="An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, hemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1627,7 +1627,7 @@
         <reference value="StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss"/>
       </reference>
       <name value="MII PR ICU Haemodialyse Blutfluss"/>
-      <description value="Blood flow through the extracorporeal circuit during haemodialysis."/>
+      <description value="Blood flow through the extracorporeal circuit during hemodialysis."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1671,7 +1671,7 @@
         <reference value="StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren"/>
       </reference>
       <name value="MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren"/>
-      <description value="Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation."/>
+      <description value="Concentration of ionized calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1858,7 +1858,7 @@
         <reference value="StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie"/>
       </reference>
       <name value="MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie"/>
-      <description value="Body-weight-normalised energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method."/>
+      <description value="Body-weight-normalized energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1945,7 +1945,7 @@
         <reference value="StructureDefinition/mii-pr-icu-muv-koerpergroesse"/>
       </reference>
       <name value="MII PR ICU MUV Koerpergroesse"/>
-      <description value="Body height, expressed in centimetres. Recumbent body length and birth length are represented by their dedicated profiles."/>
+      <description value="Body height, expressed in centimeters. Recumbent body length and birth length are represented by their dedicated profiles."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1967,7 +1967,7 @@
         <reference value="StructureDefinition/mii-pr-icu-muv-koerperlaenge"/>
       </reference>
       <name value="MII PR ICU MUV Koerperlaenge"/>
-      <description value="Recumbent body length, expressed in centimetres. Measurements specifically recorded as birth length use the dedicated birth-length profile."/>
+      <description value="Recumbent body length, expressed in centimeters. Measurements specifically recorded as birth length use the dedicated birth-length profile."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -1978,7 +1978,7 @@
         <reference value="StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt"/>
       </reference>
       <name value="MII PR ICU MUV Koerperlaenge Bei Geburt"/>
-      <description value="Body length measured at birth, expressed in centimetres. The effective time refers to the measurement at birth, even when the result is documented later."/>
+      <description value="Body length measured at birth, expressed in centimeters. The effective time refers to the measurement at birth, even when the result is documented later."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2033,7 +2033,7 @@
         <reference value="StructureDefinition/mii-pr-icu-parameter-von-beatmung"/>
       </reference>
       <name value="MII PR ICU Parameter von Beatmung"/>
-      <description value="Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialised ventilation profiles derive from it."/>
+      <description value="Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialized ventilation profiles derive from it."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2044,7 +2044,7 @@
         <reference value="StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren"/>
       </reference>
       <name value="MII PR ICU Parameter von Extrakorporalen Verfahren"/>
-      <description value="Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialised profiles for extracorporeal procedures derive from it."/>
+      <description value="Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialized profiles for extracorporeal procedures derive from it."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2110,7 +2110,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-capd"/>
       </reference>
       <name value="MII PR ICU Score CAPD"/>
-      <description value="Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbale und entwicklungsverzögerte Kinder. Voraussetzung RASS &gt;= -3"/>
+      <description value="Cornell Assessment of Pediatric Delirium (CAPD): a delirium screening instrument for the pediatric intensive care unit. Validated for ages 0 to 21 years, including preverbal children and children with developmental delay. Requires RASS &gt;= -3."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2121,7 +2121,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-comfort-b"/>
       </reference>
       <name value="MII PR ICU Score COMFORT-B"/>
-      <description value="Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B)."/>
+      <description value="Assessment of sedation depth, pain and distress in nonverbal children using the COMFORT-Behavior scale (COMFORT-B)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2132,7 +2132,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised"/>
       </reference>
       <name value="MII PR ICU Score Faces Pain Scale Revised"/>
-      <description value="Erfassung der globalen Schmerzintensitaet mittels Faces Pain Scale Revised (FPS-R).&#xA;Der Score wird als quantitativer Wert dokumentiert. Im interdisziplinaeren Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden."/>
+      <description value="Assessment of overall pain intensity using the Faces Pain Scale Revised (FPS-R). The score is recorded as a quantitative value. By interdisciplinary consensus, intermediate values are permitted in addition to the published scale of 0|2|4|6|8|10 because they are used in clinical practice."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2164,7 +2164,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-kuss"/>
       </reference>
       <name value="MII PR ICU Score KUSS"/>
-      <description value="Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert."/>
+      <description value="Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2175,7 +2175,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-numerische-ratingskala"/>
       </reference>
       <name value="MII PR ICU Score Numerische Ratingskala"/>
-      <description value="Erfassung der globalen Schmerzintensitaet mittels Numerischer Ratingskala (NRS) von 0 bis 10.&#xA;0 = kein Schmerz, 10 = staerkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert."/>
+      <description value="Assessment of overall pain intensity using the Numeric Rating Scale (NRS) from 0 to 10. 0 means no pain; 10 means the worst imaginable pain. The score is recorded as an integer."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2197,7 +2197,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-sos"/>
       </reference>
       <name value="MII PR ICU Score SOS"/>
-      <description value="Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores."/>
+      <description value="Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2208,7 +2208,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-sos-pd"/>
       </reference>
       <name value="MII PR ICU Score SOS-PD"/>
-      <description value="Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores."/>
+      <description value="Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behavior is not represented in this profile, only the total score."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2219,7 +2219,7 @@
         <reference value="StructureDefinition/mii-pr-icu-score-visuelle-analogskala"/>
       </reference>
       <name value="MII PR ICU Score Visuelle Analogskala"/>
-      <description value="Erfassung der globalen Schmerzintensitaet mittels Visueller Analogskala (VAS).&#xA;Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert."/>
+      <description value="Assessment of overall pain intensity using the Visual Analog Scale (VAS). The measurement is recorded in millimeters (mm) on a 100 mm scale."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2274,7 +2274,7 @@
         <reference value="StructureDefinition/mii-pr-icu-ect-substituatfluss"/>
       </reference>
       <name value="MII PR ICU Substituatfluss"/>
-      <description value="Flow rate of the substitution fluid given during a renal replacement procedure such as haemofiltration."/>
+      <description value="Flow rate of the substitution fluid given during a renal replacement procedure such as hemofiltration."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -2285,7 +2285,7 @@
         <reference value="StructureDefinition/mii-pr-icu-ect-substituatvolumen"/>
       </reference>
       <name value="MII PR ICU Substituatvolumen"/>
-      <description value="Volume of substitution fluid given during a renal replacement procedure such as haemofiltration."/>
+      <description value="Volume of substitution fluid given during a renal replacement procedure such as hemofiltration."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

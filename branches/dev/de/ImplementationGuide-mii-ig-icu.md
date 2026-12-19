@@ -2017,7 +2017,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch"
       },
       "name" : "MII PR ICU Bilanz Ernährung Generisch",
-      "description" : "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
+      "description" : "Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
       "exampleBoolean" : false
     },
     {
@@ -2113,7 +2113,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung"
       },
       "name" : "MII PR ICU Dauer Haemodialysesitzung",
-      "description" : "Duration of a single haemodialysis session.",
+      "description" : "Duration of a single hemodialysis session.",
       "exampleBoolean" : false
     },
     {
@@ -2337,7 +2337,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-extrakorporales-verfahren"
       },
       "name" : "MII PR ICU Extrakorporales Verfahren",
-      "description" : "An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, haemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.",
+      "description" : "An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, hemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.",
       "exampleBoolean" : false
     },
     {
@@ -2369,7 +2369,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss"
       },
       "name" : "MII PR ICU Haemodialyse Blutfluss",
-      "description" : "Blood flow through the extracorporeal circuit during haemodialysis.",
+      "description" : "Blood flow through the extracorporeal circuit during hemodialysis.",
       "exampleBoolean" : false
     },
     {
@@ -2433,7 +2433,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren"
       },
       "name" : "MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren",
-      "description" : "Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
+      "description" : "Concentration of ionized calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
       "exampleBoolean" : false
     },
     {
@@ -2705,7 +2705,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie"
       },
       "name" : "MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie",
-      "description" : "Body-weight-normalised energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method.",
+      "description" : "Body-weight-normalized energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method.",
       "exampleBoolean" : false
     },
     {
@@ -2832,7 +2832,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-muv-koerpergroesse"
       },
       "name" : "MII PR ICU MUV Koerpergroesse",
-      "description" : "Body height, expressed in centimetres. Recumbent body length and birth length are represented by their dedicated profiles.",
+      "description" : "Body height, expressed in centimeters. Recumbent body length and birth length are represented by their dedicated profiles.",
       "exampleBoolean" : false
     },
     {
@@ -2864,7 +2864,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-muv-koerperlaenge"
       },
       "name" : "MII PR ICU MUV Koerperlaenge",
-      "description" : "Recumbent body length, expressed in centimetres. Measurements specifically recorded as birth length use the dedicated birth-length profile.",
+      "description" : "Recumbent body length, expressed in centimeters. Measurements specifically recorded as birth length use the dedicated birth-length profile.",
       "exampleBoolean" : false
     },
     {
@@ -2880,7 +2880,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt"
       },
       "name" : "MII PR ICU MUV Koerperlaenge Bei Geburt",
-      "description" : "Body length measured at birth, expressed in centimetres. The effective time refers to the measurement at birth, even when the result is documented later.",
+      "description" : "Body length measured at birth, expressed in centimeters. The effective time refers to the measurement at birth, even when the result is documented later.",
       "exampleBoolean" : false
     },
     {
@@ -2960,7 +2960,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-parameter-von-beatmung"
       },
       "name" : "MII PR ICU Parameter von Beatmung",
-      "description" : "Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialised ventilation profiles derive from it.",
+      "description" : "Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialized ventilation profiles derive from it.",
       "exampleBoolean" : false
     },
     {
@@ -2976,7 +2976,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren"
       },
       "name" : "MII PR ICU Parameter von Extrakorporalen Verfahren",
-      "description" : "Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialised profiles for extracorporeal procedures derive from it.",
+      "description" : "Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialized profiles for extracorporeal procedures derive from it.",
       "exampleBoolean" : false
     },
     {
@@ -3072,7 +3072,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-capd"
       },
       "name" : "MII PR ICU Score CAPD",
-      "description" : "Cornell Assessment of Pediatric Delirium (CAPD) - Screening-Instrument für Delir auf der pädiatrischen Intensivstation. Validiert für Alter von 0 bis 21 Jahren, einschließlich präverbale und entwicklungsverzögerte Kinder. Voraussetzung RASS >= -3",
+      "description" : "Cornell Assessment of Pediatric Delirium (CAPD): a delirium screening instrument for the pediatric intensive care unit. Validated for ages 0 to 21 years, including preverbal children and children with developmental delay. Requires RASS >= -3.",
       "exampleBoolean" : false
     },
     {
@@ -3088,7 +3088,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-comfort-b"
       },
       "name" : "MII PR ICU Score COMFORT-B",
-      "description" : "Einschätzung von Sedierungstiefe, Schmerzen und Distress bei nonverbalen Kindern mittels COMFORT-Behavior-Skala (COMFORT-B).",
+      "description" : "Assessment of sedation depth, pain and distress in nonverbal children using the COMFORT-Behavior scale (COMFORT-B).",
       "exampleBoolean" : false
     },
     {
@@ -3104,7 +3104,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised"
       },
       "name" : "MII PR ICU Score Faces Pain Scale Revised",
-      "description" : "Erfassung der globalen Schmerzintensitaet mittels Faces Pain Scale Revised (FPS-R).\nDer Score wird als quantitativer Wert dokumentiert. Im interdisziplinaeren Konsens werden neben der publizierten Skalierung 0|2|4|6|8|10 auch die Zwischenwerte zugelassen, da diese klinisch Anwendung finden.",
+      "description" : "Assessment of overall pain intensity using the Faces Pain Scale Revised (FPS-R). The score is recorded as a quantitative value. By interdisciplinary consensus, intermediate values are permitted in addition to the published scale of 0|2|4|6|8|10 because they are used in clinical practice.",
       "exampleBoolean" : false
     },
     {
@@ -3151,7 +3151,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-kuss"
       },
       "name" : "MII PR ICU Score KUSS",
-      "description" : "Kindliche Unbehagens- und Schmerzskala (KUSS) - Fremdbeobachtungsskala für den postoperativen Schmerz bei Kindern von der Geburt bis zum Ende des 4. Lebensjahres. Für sedierte, beatmete oder relaxierte Kinder nicht validiert.",
+      "description" : "Kindliche Unbehagens- und Schmerzskala (KUSS): an observational scale for postoperative pain in children from birth to the end of their fourth year of life. Not validated for sedated, ventilated or neuromuscularly blocked children.",
       "exampleBoolean" : false
     },
     {
@@ -3167,7 +3167,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-numerische-ratingskala"
       },
       "name" : "MII PR ICU Score Numerische Ratingskala",
-      "description" : "Erfassung der globalen Schmerzintensitaet mittels Numerischer Ratingskala (NRS) von 0 bis 10.\n0 = kein Schmerz, 10 = staerkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert.",
+      "description" : "Assessment of overall pain intensity using the Numeric Rating Scale (NRS) from 0 to 10. 0 means no pain; 10 means the worst imaginable pain. The score is recorded as an integer.",
       "exampleBoolean" : false
     },
     {
@@ -3199,7 +3199,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-sos"
       },
       "name" : "MII PR ICU Score SOS",
-      "description" : "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores.",
+      "description" : "Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented.",
       "exampleBoolean" : false
     },
     {
@@ -3215,7 +3215,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-sos-pd"
       },
       "name" : "MII PR ICU Score SOS-PD",
-      "description" : "Früherkennung von Delirium bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. Der Scope dieses Profils liegt auf dem Assessment des Deliriums, für die Entzugssymptomatik ist das Profil MII_PR_ICU_Score_SOS zu verwenden. Die elterliche Verhaltensbeurteilung des Kindes wird in diesem Profil nicht abgebildet, nur der Gesamtwert des Scores.",
+      "description" : "Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behavior is not represented in this profile, only the total score.",
       "exampleBoolean" : false
     },
     {
@@ -3231,7 +3231,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-score-visuelle-analogskala"
       },
       "name" : "MII PR ICU Score Visuelle Analogskala",
-      "description" : "Erfassung der globalen Schmerzintensitaet mittels Visueller Analogskala (VAS).\nDer Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert.",
+      "description" : "Assessment of overall pain intensity using the Visual Analog Scale (VAS). The measurement is recorded in millimeters (mm) on a 100 mm scale.",
       "exampleBoolean" : false
     },
     {
@@ -3311,7 +3311,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-ect-substituatfluss"
       },
       "name" : "MII PR ICU Substituatfluss",
-      "description" : "Flow rate of the substitution fluid given during a renal replacement procedure such as haemofiltration.",
+      "description" : "Flow rate of the substitution fluid given during a renal replacement procedure such as hemofiltration.",
       "exampleBoolean" : false
     },
     {
@@ -3327,7 +3327,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "StructureDefinition/mii-pr-icu-ect-substituatvolumen"
       },
       "name" : "MII PR ICU Substituatvolumen",
-      "description" : "Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.",
+      "description" : "Volume of substitution fluid given during a renal replacement procedure such as hemofiltration.",
       "exampleBoolean" : false
     },
     {

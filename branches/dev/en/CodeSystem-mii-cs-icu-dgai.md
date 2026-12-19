@@ -25,7 +25,7 @@ This Code system is referenced in the definition of the following value sets:
   "title" : "MII CS ICU DGAI",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -68,7 +68,7 @@ This Code system is referenced in the definition of the following value sets:
   {
     "code" : "ped-sos-pd",
     "display" : "pediatric SOS-PD",
-    "definition" : "Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium (SOS-PD).\nThis profile covers only the pediatric delirium assessment score, although the instrument also includes SOS.\nParental behavioural assessment is not captured. For withdrawal symptoms use MII_PR_ICU_Score_SOS."
+    "definition" : "Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium (SOS-PD).\nThis profile covers only the pediatric delirium assessment score, although the instrument also includes SOS.\nParental behavioral assessment is not captured. For withdrawal symptoms use MII_PR_ICU_Score_SOS."
   },
   {
     "code" : "bps",

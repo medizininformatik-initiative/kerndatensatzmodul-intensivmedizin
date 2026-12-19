@@ -43,7 +43,7 @@
   <name value="MII_PR_ICU_Score_SOS"/>
   <title value="MII PR ICU Score SOS"/>
   <status value="draft"/>
-  <date value="2026-12-19T13:57:17+00:00"/>
+  <date value="2026-12-19T20:38:41+00:00"/>
   <publisher value="Medizininformatik Initiative"/>
   <contact>
     <name value="Medizininformatik Initiative"/>
@@ -52,7 +52,7 @@
       <value value="https://www.medizininformatik-initiative.de/"/>
     </telecom>
   </contact>
-  <description value="Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores."/>
+  <description value="Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>

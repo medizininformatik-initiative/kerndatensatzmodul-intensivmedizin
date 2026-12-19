@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR ICU Bilanz Ernährung Generisch ( Abstract Experimental ) 
 
-Abstract base for quantitative nutritional intake observations. Concrete profiles specify nutrient/energy, codes, unit and amount-versus-rate semantics. The identity-code value set is extensible. This base has no fluid-balance codes, fixed category or millilitre constraint. Patient, effective time, coding version and complete quantities are required; either a quantity or dataAbsentReason must be present. Periods require start and end. Performer retains all standard FHIR reference types.
+Abstract base for quantitative nutritional intake observations. Concrete profiles specify nutrient/energy, codes, unit and amount-versus-rate semantics. The identity-code value set is extensible. This base has no fluid-balance codes, fixed category or milliliter constraint. Patient, effective time, coding version and complete quantities are required; either a quantity or dataAbsentReason must be present. Periods require start and end. Performer retains all standard FHIR reference types.
 
 **Usages:**
 
@@ -32,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Bilanz Ernährung Generisch",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-19T13:57:17+00:00",
+  "date" : "2026-12-19T20:38:41+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -41,7 +41,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
       "value" : "https://www.medizininformatik-initiative.de/"
     }]
   }],
-  "description" : "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
+  "description" : "Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -171,7 +171,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
         "ordered" : false,
         "rules" : "open"
       },
-      "definition" : "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specialisations may require a period. issued records when this observation was made available.",
+      "definition" : "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specializations may require a period. issued records when this observation was made available.",
       "min" : 1,
       "type" : [{
         "code" : "dateTime"
