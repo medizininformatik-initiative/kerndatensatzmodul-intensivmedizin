@@ -766,7 +766,7 @@
           "reference": "StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch"
         },
         "name": "MII PR ICU Bilanz Ernährung Generisch",
-        "description": "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
+        "description": "Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
         "exampleBoolean": false
       },
       {
@@ -814,7 +814,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung"
         },
         "name": "MII PR ICU Dauer Haemodialysesitzung",
-        "description": "Duration of a single haemodialysis session.",
+        "description": "Duration of a single hemodialysis session.",
         "exampleBoolean": false
       },
       {
@@ -926,7 +926,7 @@
           "reference": "StructureDefinition/mii-pr-icu-extrakorporales-verfahren"
         },
         "name": "MII PR ICU Extrakorporales Verfahren",
-        "description": "An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, haemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.",
+        "description": "An extracorporeal procedure as a procedure, for example extracorporeal membrane oxygenation, hemofiltration, dialysis or apheresis. Individual settings and measurements are recorded with the Parameter von extrakorporalen Verfahren profiles.",
         "exampleBoolean": false
       },
       {
@@ -942,7 +942,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss"
         },
         "name": "MII PR ICU Haemodialyse Blutfluss",
-        "description": "Blood flow through the extracorporeal circuit during haemodialysis.",
+        "description": "Blood flow through the extracorporeal circuit during hemodialysis.",
         "exampleBoolean": false
       },
       {
@@ -974,7 +974,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren"
         },
         "name": "MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren",
-        "description": "Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
+        "description": "Concentration of ionized calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
         "exampleBoolean": false
       },
       {
@@ -1110,7 +1110,7 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie"
         },
         "name": "MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie",
-        "description": "Body-weight-normalised energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method.",
+        "description": "Body-weight-normalized energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method.",
         "exampleBoolean": false
       },
       {
@@ -1173,7 +1173,7 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-koerpergroesse"
         },
         "name": "MII PR ICU MUV Koerpergroesse",
-        "description": "Body height, expressed in centimetres. Recumbent body length and birth length are represented by their dedicated profiles.",
+        "description": "Body height, expressed in centimeters. Recumbent body length and birth length are represented by their dedicated profiles.",
         "exampleBoolean": false
       },
       {
@@ -1189,7 +1189,7 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-koerperlaenge"
         },
         "name": "MII PR ICU MUV Koerperlaenge",
-        "description": "Recumbent body length, expressed in centimetres. Measurements specifically recorded as birth length use the dedicated birth-length profile.",
+        "description": "Recumbent body length, expressed in centimeters. Measurements specifically recorded as birth length use the dedicated birth-length profile.",
         "exampleBoolean": false
       },
       {
@@ -1197,7 +1197,7 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt"
         },
         "name": "MII PR ICU MUV Koerperlaenge Bei Geburt",
-        "description": "Body length measured at birth, expressed in centimetres. The effective time refers to the measurement at birth, even when the result is documented later.",
+        "description": "Body length measured at birth, expressed in centimeters. The effective time refers to the measurement at birth, even when the result is documented later.",
         "exampleBoolean": false
       },
       {
@@ -1237,7 +1237,7 @@
           "reference": "StructureDefinition/mii-pr-icu-parameter-von-beatmung"
         },
         "name": "MII PR ICU Parameter von Beatmung",
-        "description": "Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialised ventilation profiles derive from it.",
+        "description": "Generic profile for a single setting or measurement of mechanical ventilation, identified by SNOMED CT, LOINC and IEEE 11073 codes. The specialized ventilation profiles derive from it.",
         "exampleBoolean": false
       },
       {
@@ -1245,7 +1245,7 @@
           "reference": "StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren"
         },
         "name": "MII PR ICU Parameter von Extrakorporalen Verfahren",
-        "description": "Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialised profiles for extracorporeal procedures derive from it.",
+        "description": "Generic profile for a single setting or measurement of an extracorporeal procedure, such as a pressure, flow, volume or duration. The specialized profiles for extracorporeal procedures derive from it.",
         "exampleBoolean": false
       },
       {
@@ -1364,7 +1364,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-sos-pd"
         },
         "name": "MII PR ICU Score SOS-PD",
-        "description": "Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behaviour is not represented in this profile, only the total score.",
+        "description": "Early detection of delirium in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium. This profile covers assessment of delirium; use MII_PR_ICU_Score_SOS for withdrawal symptoms. Parental assessment of the child's behavior is not represented in this profile, only the total score.",
         "exampleBoolean": false
       },
       {
@@ -1372,7 +1372,7 @@
           "reference": "StructureDefinition/mii-pr-icu-score-visuelle-analogskala"
         },
         "name": "MII PR ICU Score Visuelle Analogskala",
-        "description": "Assessment of overall pain intensity using the Visual Analogue Scale (VAS). The measurement is recorded in millimetres (mm) on a 100 mm scale.",
+        "description": "Assessment of overall pain intensity using the Visual Analog Scale (VAS). The measurement is recorded in millimeters (mm) on a 100 mm scale.",
         "exampleBoolean": false
       },
       {
@@ -1412,7 +1412,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-substituatfluss"
         },
         "name": "MII PR ICU Substituatfluss",
-        "description": "Flow rate of the substitution fluid given during a renal replacement procedure such as haemofiltration.",
+        "description": "Flow rate of the substitution fluid given during a renal replacement procedure such as hemofiltration.",
         "exampleBoolean": false
       },
       {
@@ -1420,7 +1420,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-substituatvolumen"
         },
         "name": "MII PR ICU Substituatvolumen",
-        "description": "Volume of substitution fluid given during a renal replacement procedure such as haemofiltration.",
+        "description": "Volume of substitution fluid given during a renal replacement procedure such as hemofiltration.",
         "exampleBoolean": false
       },
       {
