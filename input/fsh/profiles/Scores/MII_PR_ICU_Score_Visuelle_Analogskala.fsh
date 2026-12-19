@@ -9,7 +9,7 @@ Description: "Assessment of overall pain intensity using the Visual Analogue Sca
 * component 0..0
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-visuelle-analogskala"
 * ^version = "2026.0.0"
-* ^status = #draft
+* ^status = #active
 
 * obeys mii-icu-painscale-vas
 

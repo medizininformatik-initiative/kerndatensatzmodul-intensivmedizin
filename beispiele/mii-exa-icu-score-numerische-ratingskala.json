@@ -39,11 +39,7 @@
     ]
   },
   "subject": {
-    "type": "Patient",
-    "identifier": {
-      "system": "http://example.com",
-      "value": "1234"
-    }
+    "reference": "Patient/mii-exa-icu-patient"
   },
   "effectiveDateTime": "2021-12-06T00:52:00+01:00",
   "valueInteger": 3

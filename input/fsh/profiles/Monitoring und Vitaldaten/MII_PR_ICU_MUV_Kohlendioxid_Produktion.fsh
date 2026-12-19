@@ -6,7 +6,7 @@ Description: "Carbon dioxide production (VCO2): the volume of carbon dioxide the
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-kohlendioxid-produktion"
-* ^status = #draft
+* ^status = #active
 * ^purpose = "Das Profil bezieht sich auf die Darstellung der Kohlendioxidproduktion (VCO2) in L/min"
 
 * obeys mii-icu-val-xor-dar
