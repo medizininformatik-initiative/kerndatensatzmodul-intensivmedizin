@@ -74,7 +74,6 @@ Everything below **propagates** to a module (the bootstrap keeps it). This is ho
 | `go-publish.yml` | `workflow_dispatch` **only** | Production `-go-publish`; `publish:false` = full dry run by default | published IG | — | **always human-triggered** |
 | `dependency-check.yml` | schedule (Mon 06:00 UTC); `workflow_dispatch` | Version drift (IG Publisher, SUSHI, Jekyll, both templates, FHIR deps, the skill catalog) → one tracking issue | `dependencies` issue | `ENABLE_DEPENDENCY_CHECK` (ON) | proposals only |
 | `security-scan.yml` | schedule (Mon 07:00 UTC); PR to `dev`; `workflow_dispatch` | OSV + Trivy (fs + dev-container image) | SARIF in Security tab | `ENABLE_SECURITY_SCAN` (ON) | no |
-| `sync-ig-template.yml` | schedule (Mon 05:00 UTC); `workflow_dispatch`; PR to `dev` (check only) | Keeps the vendored `ig-template/` in step with `ig-template-mii-kds@dev`; opens a PR on drift, fails a PR whose mirror is stale | sync PR | `ENABLE_TEMPLATE_SYNC` (ON) | never auto-merges |
 | `sync-skills.yml` | schedule (Mon 05:30 UTC); `workflow_dispatch`; PR to `dev` (check only) | Keeps the vendored catalog skills (`skills/fhir-ig-analysis`, `skills/fhir-ig-translation`) in step with the ref pinned in `skills-lock.json`; opens a repair PR on drift, fails a PR whose copies are stale. Never moves the pin — that is `scripts/sync-skills.sh --ref vX.Y.Z`, proposed by `dependency-check.yml` | sync PR | `ENABLE_SKILLS_SYNC` (ON) | never auto-merges |
 
 Notes:
@@ -94,10 +93,6 @@ Notes:
   `go-publish.yml` with `publish: true` *requires* the value `true` — it hard-fails
   without it.
 - **Dependabot** is switched by its config presence, not an `if:`.
-- **The vendored-template sync** needs the `IG_TEMPLATE_REPO_URL` variable while
-  the template repos have not moved (see
-  [recipes/first-run-setup.md](recipes/first-run-setup.md) step 5). If the
-  source is unreachable the job skips with a notice instead of failing.
 - On **this template repo**, some jobs intentionally skip or substitute demo
   placeholder values (the repo ships `{{…}}` values); in a real module they run for
   real. The workflow header comments say which.
@@ -116,7 +111,6 @@ covers the *secrets* that enable the gated features.
 | Convention check | `ENABLE_CONVENTION_CHECK` | ON |
 | Dependency check | `ENABLE_DEPENDENCY_CHECK` | ON |
 | Security scan | `ENABLE_SECURITY_SCAN` | ON |
-| Vendored template sync | `ENABLE_TEMPLATE_SYNC` | ON |
 | Vendored skills sync | `ENABLE_SKILLS_SYNC` | ON |
 | Publisher version comparison | `ENABLE_VERSION_COMPARISON` | ON (no-op while `version-comparison` is commented out) |
 | Module release (CalVer) | `ENABLE_MODULE_RELEASE` | ON |
@@ -132,8 +126,8 @@ The rows marked **template only** have no effect in a module: the bootstrap
 deletes `release-please.yml`, `notify-zulip.yml` and `release-demo.yml`, so a
 module's announcement is governed by `ZULIP_API_KEY` and `ENABLE_ZULIP_ANNOUNCE`
 alone.
-`IG_TEMPLATE_REPO_URL`, `SUSHI_VERSION` and `JAVA_VALIDATOR_VERSION` are plain
-variables, not toggles — the last two override the versions `validation.yml`
+`SUSHI_VERSION` and `JAVA_VALIDATOR_VERSION` are plain
+variables, not toggles — they override the versions `validation.yml`
 passes to the MII reusable workflows, and unset means the pinned defaults there
 (see [maintenance.md](maintenance.md#where-each-pin-lives-single-source-of-truth)).
 

@@ -11,7 +11,7 @@ the current version — but their governance is not settled yet.
 | Question | Current answer |
 | --- | --- |
 | Is the template registered in [`FHIR/ig-registry`](https://github.com/FHIR/ig-registry)? | **No — and it must not be**, until the maintainer explicitly says so. |
-| Is the package published to a FHIR package registry? | **No.** Modules consume the template as a vendored folder (`ig-template/`, kept current automatically — see `scripts/sync-ig-template.sh` in this repo). |
+| Is the package published to a FHIR package registry? | **No.** This module references the template repository by URL in `ig.ini` (`template = https://github.com/medizininformatik-initiative/ig-template-mii-kds`); the IG Publisher fetches it at build time. |
 | Which GitHub organisation will own these repos? | **`medizininformatik-initiative`** is the agreed TARGET organisation. Canonical URLs and package ids already name it; navigation links point at the current organisation so they resolve today, and are swept to the target organisation in one tracked pass at transfer time. |
 | Have they moved yet? | **No.** They still live in the pre-move organisation; the transfer happens on an explicit decision. Until then some links here point at the future location, and CI bridges the gap via the `IG_TEMPLATE_REPO_URL` repository variable (module template) — remove it after the move. |
 | What happens at the move? | The one-pass link sweep plus the file deletions and edits listed in [migration cleanup](migration-cleanup.md). |
@@ -85,7 +85,7 @@ Only on an explicit decision by the maintainer. At that point:
 
 1. Register the template in `FHIR/ig-registry` (`templates.json`) and name the
    owner.
-2. Publish the package so modules can switch from the vendored folder to a
+2. Publish the package so modules can switch from the repository URL to a
    pinned package reference (see
    `docs/recipes/switch-template-to-published.md`).
 3. Update this file.

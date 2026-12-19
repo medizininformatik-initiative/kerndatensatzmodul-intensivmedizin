@@ -11,8 +11,6 @@
 #   skills if this repo only pointed at the catalog. They are therefore VENDORED:
 #   a pinned copy in skills/, refreshed by this script (and the scheduled
 #   workflow that runs it), with CI failing when the copy drifts from the pin.
-#   Same shape as scripts/sync-ig-template.sh, deliberately: one vendoring idiom
-#   in this repository, not two.
 #
 #   The vendoring is done by the catalog's OWN documented installer
 #   (`npx skills add …/tree/<ref> --copy`), not by a bespoke copy: the installer
@@ -56,7 +54,7 @@ done
 repo_root="$(cd "$(dirname "$0")/.." && pwd)"
 lock="${repo_root}/skills-lock.json"
 
-# --probe: is the catalog reachable? Mirrors resolve-ig-template-source.sh, so a
+# --probe: is the catalog reachable? So a
 # transient GitHub outage makes the drift check SKIP with a ::notice instead of
 # failing a pull request for a reason its author cannot act on.
 if [ "${MODE}" = "probe" ]; then
