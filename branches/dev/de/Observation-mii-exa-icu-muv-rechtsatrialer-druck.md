@@ -1,9 +1,5 @@
 # Muv Rechtsatrialer Druck - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Rechtsatrialer Druck**
-
 ## Beispiel Observation: Muv Rechtsatrialer Druck
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [SD MII ICU Rechtsatrialer Druck](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-rechtsatrialer-druck)
+Profil: [SD MII ICU Rechtsatrialer Druck](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-rechtsatrialer-druck)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Rechtsatrialer Druck](https://simplifier.net/resolve?scope=
 
 **code**: Right atrial pressure (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100
 

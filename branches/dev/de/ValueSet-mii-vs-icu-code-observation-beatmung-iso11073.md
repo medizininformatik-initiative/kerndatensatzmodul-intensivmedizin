@@ -1,18 +1,6 @@
 # MII VS ICU Code Observation Beatmung ISO11073 - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Code Observation Beatmung ISO11073**
-
 ## ValueSet: MII VS ICU Code Observation Beatmung ISO11073 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-beatmung-iso11073 | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Code_Observation_Beatmung_ISO11073 |
-
- 
-Dieses ValueSet enthält Codes für die im Kontext einer Beatmung verwendeten Parameter. 
 
  **References** 
 

@@ -1,9 +1,5 @@
 # Bilanz Kalorienbedarf Pro Tag - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Bilanz Kalorienbedarf Pro Tag**
-
 ## Example Observation: Bilanz Kalorienbedarf Pro Tag
 
 -------

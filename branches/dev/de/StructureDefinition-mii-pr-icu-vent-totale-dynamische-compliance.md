@@ -1,18 +1,6 @@
 # MII PR ICU Totale Dynamische Compliance - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Totale Dynamische Compliance**
-
 ## Ressourcenprofil: MII PR ICU Totale Dynamische Compliance ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_VENT_Totale_Dynamische_Compliance |
-
- 
-Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed. 
 
 ## Fachliche Abgrenzung
 
@@ -39,8 +27,8 @@ Quellen: [SNOMED-CT-Auskunft](https://tx.fhir.org/r4/CodeSystem/$lookup?system=h
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-vent-totale-dynamische-compliance](Observation-mii-exa-icu-vent-totale-dynamische-compliance.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-vent-totale-dynamische-compliance](Observation-mii-exa-icu-vent-totale-dynamische-compliance.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.json)
 
@@ -66,18 +54,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 1 element(1 nested mandatory element)
- Must-Support: 3 elements
- Prohibited: 5 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -95,18 +71,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
-
-** Summary **
-
-Mandatory: 1 element(1 nested mandatory element)
- Must-Support: 3 elements
- Prohibited: 5 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
 
  
 
@@ -126,7 +90,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "title" : "MII PR ICU Totale Dynamische Compliance",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

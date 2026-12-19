@@ -1,18 +1,6 @@
 # MII VS ICU CAM-ICU Result - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU CAM-ICU Result**
-
 ## ValueSet: MII VS ICU CAM-ICU Result 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/cam-icu-result | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_VS_ICU_CAM_ICU_Result |
-
- 
-CAM-ICU assessment result: positive (delirium present) or negative (no delirium) 
 
  **References** 
 
@@ -42,7 +30,7 @@ CAM-ICU assessment result: positive (delirium present) or negative (no delirium)
   "title" : "MII VS ICU CAM-ICU Result",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

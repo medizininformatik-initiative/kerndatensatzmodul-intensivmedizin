@@ -1,9 +1,5 @@
 # Vent Gemessene Parameter Beatmung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Vent Gemessene Parameter Beatmung**
-
 ## Beispiel DeviceMetric: Vent Gemessene Parameter Beatmung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.md)
+Profil: [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.md)
 
 **type**: Artificial ventilation (regime/therapy)
 

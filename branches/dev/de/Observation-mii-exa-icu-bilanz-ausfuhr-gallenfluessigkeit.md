@@ -1,9 +1,5 @@
 # Bilanz Ausfuhr Gallenfluessigkeit - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Ausfuhr Gallenfluessigkeit**
-
 ## Beispiel Observation: Bilanz Ausfuhr Gallenfluessigkeit
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit)
+Profil: [MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit](https://simplifier.net/r
 
 **code**: Volume of drainage of bile duct (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

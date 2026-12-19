@@ -1,13 +1,10 @@
 # Profile - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Profile**
-
 ## Profile
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-### Interaktive Profilübersicht
+#### Interaktive Profilübersicht
 
 ℹ️ Die Basisprofile der Familie **Monitoring und Vitaldaten** werden im gematik-Package `de.gematik.isik 6.0.0` gepflegt — die vollständige, versionsgenaue Liste steht unten in der bernsteinfarbenen Sektion [ISiK-gehostete Profile](#isik-hosted-profiles).
 
@@ -49,11 +46,11 @@ Es gibt jeweils mindestens ein **generisches Profil** für die im Datenmodell de
 
 Außerdem gibt es **spezifische Profile**, welche jeweils die Code- und Einheiten-Zugehörigkeiten **fixieren**. Diese Spezifischen Ressourcen sind unter anderem als **Handreichung für den Implementierer** gedacht und sollen dabei helfen, die Hürde der korrekten semantischen Annotation zu verringern und die Interoperabilität zu verbessern. Die spezifische Profile sind all jene, die sich innerhalb einer Gruppe an die o.g. generischen Profile anschließen.
 
-### Geräteinformationen
+#### Geräteinformationen
 
 Wir betrachten **messende sowie eingestellte Geräte** (siehe auch [Beschreibung Modul](index.md)). Dies stellt das Mindestmaß an Unterscheidung dar, die wir zur Abbildung der in diesem Modul modellierten Daten benötigen. Die Information, ob der Wert gemessen, oder eingestellt ist, trägt die DeviceMetric. Welches Gerät eingestellt wird bzw. einen Wert misst, beschreibt eine Device-Ressource. Das Device wird aus der DeviceMetric heraus referenziert. Je nach Menge der verfügbaren Informationen bieten sich hier verschiedene Modellierungslevel an:
 
-## 1. keine Geräteinformationen
+### 1. keine Geräteinformationen
 
 ![](devices-statisch-b91929487b.png) Für eine Gruppe von Werten, die sich eine gemeinsame Messmethode und ein gemeinsames Messgerät teilen, kann ein gemeinsames solches Paar aus DeviceMetric und Device angelegt werden, welches aus Observation.device heraus referenziert wird. Dies ins insbesondere dann notwendig, wenn keine Geräteinformationen vorhanden sind.
 
@@ -76,11 +73,11 @@ Zusammenfassend brauchen wir je eine Ressourcen für jede Kombination aus Observ
 | :--- | :--- |
 | Observation.category | gemessen/eingestellt/… |
 
-## 2. Gerätetyp
+### 2. Gerätetyp
 
 Entsprechend der beiden mit "optional*" markierten Felder unter 1. kann man außerdem Device-Ressourcen erzeugen. Dies macht insbesondere dann Sinn, wenn man zusätzliche Informationen für Geräteklassen angeben kann, wie bspw. den gleichen Hersteller für alle Beatmungsgeräte.
 
-## 3. Geräteeigenschaften
+### 3. Geräteeigenschaften
 
 ![](devices-dynamisch-gerate-modelliert-fc6ffe20c2.png) Sollten zu den messenden und eingestellten Geräten weitere Informationen bekannt sein, oder gar Geräte-IDs kommuniziert werden, so kann für jedes so über eine Geräte-ID identifizierbare Gerät eine eigene Ressource angelegt werden. Obiges Schaubild versucht, die möglichen Beziehungen zu illustrieren. Einerseits kann ein Gerät (DeviceMetric und Device) im Laufe der Zeit Werte für unterschiedliche Patienten erzeugen, andererseits können zur selben Zeit für einen einzelnen Patienten mehrere Geräte Werte liefern.
 

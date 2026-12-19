@@ -1,9 +1,5 @@
 # Score Capd - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Score Capd**
-
 ## Beispiel Observation: Score Capd
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Score CAPD](StructureDefinition-mii-pr-icu-score-capd.md)
+Profil: [MII PR ICU Score CAPD](StructureDefinition-mii-pr-icu-score-capd.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Score CAPD](StructureDefinition-mii-pr-icu-score-capd.md)
 
 **code**: pediatric CAPD
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-11-18 09:00:00+0100
 

@@ -1,9 +1,5 @@
 # MII PR ICU Bilanz Einfuhr Orale Fluessigkeit - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Profiles**](profiles.md)
-* **MII PR ICU Bilanz Einfuhr Orale Fluessigkeit**
-
 ## MII PR ICU Bilanz Einfuhr Orale Fluessigkeit
 
 "Balance import of oral fluids (Observation)" is a characteristic of the generic profile for [(Liquid) balances (Observation)](extern-mii-pr-icu-bilanz.md). See there for more detailed information regarding explanations of the items or reference of the entries in the FHIR resource to the Logical Model.
@@ -20,5 +16,5 @@ How to read: [Reading StructureDefinitions](https://build.fhir.org/ig/FHIR/ig-gu
 
 ### Definitions
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 

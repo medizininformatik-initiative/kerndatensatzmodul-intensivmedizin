@@ -1,9 +1,5 @@
 # Ect Eingestellte Parameter Ecmo - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Ect Eingestellte Parameter Ecmo**
-
 ## Beispiel DeviceMetric: Ect Eingestellte Parameter Ecmo
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahren](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.md)
+Profil: [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahren](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.md)
 
 **type**: Extracorporeal circulation procedure (procedure)
 

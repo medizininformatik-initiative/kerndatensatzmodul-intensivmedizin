@@ -1,18 +1,6 @@
 # MII Logical Model Intensivmedizin - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII Logical Model Intensivmedizin**
-
 ## Logical Model: MII Logical Model Intensivmedizin 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/LogicalModel/Intensivmedizin | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_LM_ICU |
-
- 
-Logische Repräsentation des Erweiterungsmodul Intensivmedizin 
 
 **Usages:**
 
@@ -22,7 +10,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -41,7 +29,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-lm-intensivme
   "name" : "MII_LM_ICU",
   "title" : "MII Logical Model Intensivmedizin",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

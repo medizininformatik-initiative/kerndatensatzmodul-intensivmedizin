@@ -1,18 +1,6 @@
 # MII PR ICU Bilanz Einfuhr Kohlenhydrate - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Bilanz Einfuhr Kohlenhydrate**
-
 ## Resource Profile: MII PR ICU Bilanz Einfuhr Kohlenhydrate ( Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-kohlenhydrate | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Bilanz_Einfuhr_Kohlenhydrate |
-
- 
-Carbohydrate intake as an accumulated mass in grams over the documented interval. This is distinct from carbohydrate requirements, prescribed targets, energy intake and carbohydrate intake rates. 
 
 This draft records **carbohydrate intake in grams**, not calories, a prescribed target or a rate. Use `effectivePeriod` for the accumulation interval; if the interval is unknown, record the ascertainment time in `effectiveDateTime`. `issued` is the availability time of the observation. A quantity and `dataAbsentReason` are mutually exclusive.
 
@@ -35,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -55,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Bilanz Einfuhr Kohlenhydrate",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

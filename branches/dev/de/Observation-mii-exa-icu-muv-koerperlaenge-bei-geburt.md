@@ -1,9 +1,5 @@
 # Muv Koerperlaenge Bei Geburt - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Koerperlaenge Bei Geburt**
-
 ## Beispiel Observation: Muv Koerperlaenge Bei Geburt
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU MUV Koerperlaenge Bei Geburt](StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt.md)
+Profil: [MII PR ICU MUV Koerperlaenge Bei Geburt](StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt.md)
 
 **status**: Final
 

@@ -1,9 +1,5 @@
 # Kontraindikation Bauchlage - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Kontraindikation Bauchlage**
-
 ## Example Observation: Kontraindikation Bauchlage
 
 -------
@@ -18,7 +14,7 @@ Profile: [MII PR ICU Kontraindikation Bauchlage](StructureDefinition-mii-pr-icu-
 
 **code**: Contraindication to prone positioning
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-11-20 08:00:00+0100
 

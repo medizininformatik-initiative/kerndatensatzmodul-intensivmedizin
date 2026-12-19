@@ -1,9 +1,5 @@
 # Score Visuelle Analogskala - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Score Visuelle Analogskala**
-
 ## Example Observation: Score Visuelle Analogskala
 
 -------
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Score Visuelle Analogskala](StructureDefinition-mii-pr-icu-
 
 **code**: Visual analog scale pain score (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2021-12-06 00:52:00+0100
 

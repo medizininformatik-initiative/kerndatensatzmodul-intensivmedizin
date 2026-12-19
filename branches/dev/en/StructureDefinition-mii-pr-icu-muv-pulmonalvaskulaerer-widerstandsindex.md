@@ -1,18 +1,6 @@
 # MII PR ICU MUV Pulmonalvaskulaerer Widerstandsindex - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU MUV Pulmonalvaskulaerer Widerstandsindex**
-
 ## Resource Profile: MII PR ICU MUV Pulmonalvaskulaerer Widerstandsindex 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-pulmonalvaskulaerer-widerstandsindex | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_MUV_Pulmonalvaskulaerer_Widerstandsindex |
-
- 
-Pulmonary vascular resistance index: the resistance of the pulmonary circulation, indexed to the body surface area. 
 
 **Usages:**
 
@@ -23,7 +11,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -42,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-muv-pu
   "name" : "MII_PR_ICU_MUV_Pulmonalvaskulaerer_Widerstandsindex",
   "title" : "MII PR ICU MUV Pulmonalvaskulaerer Widerstandsindex",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

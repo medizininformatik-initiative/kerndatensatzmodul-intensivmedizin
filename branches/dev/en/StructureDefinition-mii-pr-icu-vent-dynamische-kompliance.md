@@ -1,18 +1,6 @@
 # MII PR ICU Dynamische Compliance (Legacy) - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Dynamische Compliance (Legacy)**
-
 ## Resource Profile: MII PR ICU Dynamische Compliance (Legacy) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance | *Version*:2027.0.0 |
-| Retired as of 2026-12-15 | *Computable Name*:MII_PR_ICU_VENT_Dynamische_Kompliance |
-
- 
-Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone. 
 
 ## Clinical distinction
 
@@ -48,7 +36,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -67,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-d
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance",
   "title" : "MII PR ICU Dynamische Compliance (Legacy)",
   "status" : "retired",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

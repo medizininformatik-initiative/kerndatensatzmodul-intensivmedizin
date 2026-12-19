@@ -1,18 +1,6 @@
 # mii-sp-icu-observation-bodysite - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-icu-observation-bodysite**
-
 ## SearchParameter: mii-sp-icu-observation-bodysite 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-bodysite | *Version*:2027.0.0 |
-| Active as of 2025-02-11 | *Computable Name*:MII_SP_ICU_Observation_BodySite |
-
- 
-Suchparameter für Observation.bodySite 
 
 
 

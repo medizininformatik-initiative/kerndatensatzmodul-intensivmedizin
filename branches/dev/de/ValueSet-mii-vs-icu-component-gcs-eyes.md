@@ -1,15 +1,6 @@
 # MII VS ICU Component GCS Eyes - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Component GCS Eyes**
-
 ## ValueSet: MII VS ICU Component GCS Eyes 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-component-gcs-eyes | *Version*:2027.0.0 |
-| Draft Stand: 2026-07-28 | *Maschinenlesbarer Name*:MII_VS_ICU_Component_GCS_Eyes |
 
  **References** 
 

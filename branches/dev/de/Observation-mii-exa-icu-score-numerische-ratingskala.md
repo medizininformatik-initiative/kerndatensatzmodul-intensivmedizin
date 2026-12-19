@@ -1,9 +1,5 @@
 # Score Numerische Ratingskala - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Score Numerische Ratingskala**
-
 ## Beispiel Observation: Score Numerische Ratingskala
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-icu-score-numerische-ratingskala.md)
+Profil: [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-icu-score-numerische-ratingskala.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-ic
 
 **code**: Numeric Pain Rating Scale score
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2021-12-06 00:52:00+0100
 

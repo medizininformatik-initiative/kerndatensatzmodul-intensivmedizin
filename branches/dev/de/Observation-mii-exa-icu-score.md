@@ -1,9 +1,5 @@
 # Score - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Score**
-
 ## Beispiel Observation: Score
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Score](StructureDefinition-mii-pr-icu-score.md)
+Profil: [MII PR ICU Score](StructureDefinition-mii-pr-icu-score.md)
 
 **status**: Final
 

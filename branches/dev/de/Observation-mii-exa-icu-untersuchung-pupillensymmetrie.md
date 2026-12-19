@@ -1,9 +1,5 @@
 # Untersuchung Pupillensymmetrie - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Untersuchung Pupillensymmetrie**
-
 ## Beispiel Observation: Untersuchung Pupillensymmetrie
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Untersuchung Pupillensymmetrie](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillensymmetrie)
+Profil: [MII PR ICU Untersuchung Pupillensymmetrie](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillensymmetrie)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Untersuchung Pupillensymmetrie](https://simplifier.net/reso
 
 **code**: Finding of proportion of pupil (finding)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

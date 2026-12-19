@@ -1,18 +1,6 @@
 # MII VS ICU Unit equivalent UCUM breaths per minute - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Unit equivalent UCUM breaths per minute**
-
 ## ValueSet: MII VS ICU Unit equivalent UCUM breaths per minute 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Unit_equivalent_UCUM_breaths_per_minute |
-
- 
-Dieses ValueSet enthält äquivalente Codes für Atemzüge pro Minute. 
 
  **References** 
 

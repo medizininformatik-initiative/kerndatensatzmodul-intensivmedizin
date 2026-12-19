@@ -1,9 +1,5 @@
 # Ect Gemessene Parameter Ecmo - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Ect Gemessene Parameter Ecmo**
-
 ## Example DeviceMetric: Ect Gemessene Parameter Ecmo
 
 -------

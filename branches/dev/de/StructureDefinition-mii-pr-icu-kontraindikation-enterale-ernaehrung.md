@@ -1,18 +1,6 @@
 # MII PR ICU Kontraindikation Enterale Ernaehrung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Kontraindikation Enterale Ernaehrung**
-
 ## Ressourcenprofil: MII PR ICU Kontraindikation Enterale Ernaehrung ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-kontraindikation-enterale-ernaehrung | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Kontraindikation_Enterale_Ernaehrung |
-
- 
-Assessment of contraindications to enteral nutrition. Present means at least one contraindication was identified; known absent means the assessment found none. Missing or unavailable assessment is not a negative result. 
 
 Der DGAI-Beurteilungscode benennt die Maßnahme. Present (52101004) bedeutet, dass mindestens eine Kontraindikation festgestellt wurde; Absent (2667000) bedeutet, dass Kontraindikationen geprüft und als nicht vorhanden beurteilt wurden. Fehlende Dokumentation oder eine fehlende Beurteilung ist kein negatives Ergebnis: hierfür dataAbsentReason verwenden. Das Ergebnis unterscheidet weder absolute von relativen Kontraindikationen noch dokumentiert es allein einen Therapieverzicht. Begründung in note, codierte Diagnosen oder Befunde als Referenzen über workflow-supportingInfo erfassen. Bei veränderter klinischer Situation erneut beurteilen; effective[x] ist der fachliche Zeitbezug, issued der Dokumentationszeitpunkt.
 
@@ -20,8 +8,8 @@ Zugehöriges Issue: [NRA-19](https://imi-uka.atlassian.net/browse/NRA-19).
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-kontraindikation-enterale-ernaehrung](Observation-mii-exa-icu-kontraindikation-enterale-ernaehrung.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-kontraindikation-enterale-ernaehrung](Observation-mii-exa-icu-kontraindikation-enterale-ernaehrung.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung.json)
 
@@ -47,8 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Kontraindikationsbeurteilung](Stru
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Kontraindikationsbeurteilung](StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.md) 
 
-** Summary **
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -66,8 +52,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Kontraindikationsbeurteilung](Stru
 #### Constraints
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Kontraindikationsbeurteilung](StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.md) 
-
-** Summary **
 
  
 
@@ -87,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-k
   "title" : "MII PR ICU Kontraindikation Enterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

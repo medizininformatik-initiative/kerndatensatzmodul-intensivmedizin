@@ -1,23 +1,11 @@
 # MII PR ICU Bilanz Einfuhr Kalorien 24h - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Bilanz Einfuhr Kalorien 24h**
-
 ## Ressourcenprofil: MII PR ICU Bilanz Einfuhr Kalorien 24h 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-kalorien-24h | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h |
-
- 
-Calorie intake over 24 hours, as part of the fluid and nutrition balance. The period it covers is required. 
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.json)
 
@@ -43,18 +31,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Bilanz_Ernaehrung_Generisch](Struc
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Bilanz_Ernaehrung_Generisch](StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.md) 
 
-** Summary **
-
-Mandatory: 2 elements(8 nested mandatory elements)
- Must-Support: 24 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category.coding
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -73,18 +49,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Bilanz_Ernaehrung_Generisch](Struc
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Bilanz_Ernaehrung_Generisch](StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.md) 
 
-** Summary **
-
-Mandatory: 2 elements(8 nested mandatory elements)
- Must-Support: 24 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category.coding
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.csv), [Excel](../StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.sch) 
@@ -102,7 +66,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "name" : "MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h",
   "title" : "MII PR ICU Bilanz Einfuhr Kalorien 24h",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

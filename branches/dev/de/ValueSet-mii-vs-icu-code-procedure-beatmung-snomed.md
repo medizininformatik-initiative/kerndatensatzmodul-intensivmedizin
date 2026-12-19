@@ -1,15 +1,6 @@
 # MII VS ICU Code Procedure Beatmung SNOMED - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Code Procedure Beatmung SNOMED**
-
 ## ValueSet: MII VS ICU Code Procedure Beatmung SNOMED 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-procedure-beatmung-snomed | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Code_Procedure_Beatmung_SNOMED |
 
  **References** 
 

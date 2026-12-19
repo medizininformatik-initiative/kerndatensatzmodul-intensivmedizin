@@ -1,9 +1,5 @@
 # Muv Energieverbrauch Indirekte Kalorimetrie - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Energieverbrauch Indirekte Kalorimetrie**
-
 ## Example Observation: Muv Energieverbrauch Indirekte Kalorimetrie
 
 -------

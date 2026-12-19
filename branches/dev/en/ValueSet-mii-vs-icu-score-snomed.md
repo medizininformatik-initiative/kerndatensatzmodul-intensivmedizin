@@ -1,18 +1,6 @@
 # MII VS Score SNOMED CT - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS Score SNOMED CT**
-
 ## ValueSet: MII VS Score SNOMED CT 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-snomed | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_VS_ICU_Score_SNOMED |
-
- 
-Value set for cores - SNOMED CT codes 
 
  **References** 
 
@@ -42,7 +30,7 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "title" : "MII VS Score SNOMED CT",
   "status" : "draft",
   "experimental" : false,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

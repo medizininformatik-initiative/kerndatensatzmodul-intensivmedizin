@@ -1,18 +1,6 @@
 # MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss**
-
 ## Ressourcenprofil: MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Inspiratorischem_Gasfluss |
-
- 
-Airway pressure on a ventilator measured at zero inspiratory gas flow. 
 
 Dieses Profil erfasst den Atemwegsdruck am Beatmungsgerät bei **inspiratorischem Nullfluss** mit [LOINC 20060-0](https://loinc.org/20060-0/). Es bildet keinen endexspiratorischen Druck (PEEP) ab. Es leitet sich von [Parameter von Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) ab.
 
@@ -20,8 +8,8 @@ Der bisherige Profilname und die Canonical bezeichneten irrtümlich exspiratoris
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-eingest](Observation-mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-eingest.md) and [Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-gemess](Observation-mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-gemess.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-eingest](Observation-mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-eingest.md) and [Observation/mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-gemess](Observation-mii-exa-icu-vent-atemwegsdruck-bei-null-inspiratori-gasf-gemess.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.json)
 
@@ -47,17 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 2 elements
- Prohibited: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -76,17 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 2 elements
- Prohibited: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.csv), [Excel](../StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.sch) 
@@ -104,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Inspiratorischem_Gasfluss",
   "title" : "MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

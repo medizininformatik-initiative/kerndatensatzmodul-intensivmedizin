@@ -1,23 +1,11 @@
 # MII PR ICU Score CAM-ICU - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Score CAM-ICU**
-
 ## Ressourcenprofil: MII PR ICU Score CAM-ICU 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-cam-icu | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Score_CAM_ICU |
-
- 
-Overall result of the Confusion Assessment Method for the ICU (CAM-ICU) delirium screening, recorded as positive or negative. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-score-cam-icu-absent](Observation-mii-exa-icu-score-cam-icu-absent.md) and [Observation/mii-exa-icu-score-cam-icu](Observation-mii-exa-icu-score-cam-icu.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-score-cam-icu-absent](Observation-mii-exa-icu-score-cam-icu-absent.md) and [Observation/mii-exa-icu-score-cam-icu](Observation-mii-exa-icu-score-cam-icu.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-score-cam-icu.json)
 
@@ -45,12 +33,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-icu-score.md) 
 
-** Summary **
-
-Mandatory: 2 elements(1 nested mandatory element)
- Must-Support: 5 elements
- Prohibited: 5 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -71,12 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-icu-score.md) 
 
-** Summary **
-
-Mandatory: 2 elements(1 nested mandatory element)
- Must-Support: 5 elements
- Prohibited: 5 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-score-cam-icu.csv), [Excel](../StructureDefinition-mii-pr-icu-score-cam-icu.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-score-cam-icu.sch) 
@@ -94,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_CAM_ICU",
   "title" : "MII PR ICU Score CAM-ICU",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,9 +1,5 @@
 # Score Sos Pd - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Score Sos Pd**
-
 ## Beispiel Observation: Score Sos Pd
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Score SOS-PD](StructureDefinition-mii-pr-icu-score-sos-pd.md)
+Profil: [MII PR ICU Score SOS-PD](StructureDefinition-mii-pr-icu-score-sos-pd.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Score SOS-PD](StructureDefinition-mii-pr-icu-score-sos-pd.m
 
 **code**: pediatric SOS-PD
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-11-18 09:00:00+0100
 

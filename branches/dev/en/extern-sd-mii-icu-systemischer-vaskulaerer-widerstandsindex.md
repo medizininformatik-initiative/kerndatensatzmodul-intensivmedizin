@@ -1,9 +1,5 @@
 # SD MII ICU Systemischer Vaskulaerer Widerstandsindex - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Profiles**](profiles.md)
-* **SD MII ICU Systemischer Vaskulaerer Widerstandsindex**
-
 ## SD MII ICU Systemischer Vaskulaerer Widerstandsindex
 
 Dieses Profil dient der spezialisierten Abbildung des systemisch-vaskulären Widerstandsindex in der Akutmedizin.
@@ -18,5 +14,5 @@ How to read: [Reading StructureDefinitions](https://build.fhir.org/ig/FHIR/ig-gu
 
 ### Definitions
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 

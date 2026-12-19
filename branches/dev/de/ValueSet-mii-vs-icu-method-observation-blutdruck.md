@@ -1,18 +1,6 @@
 # MII VS ICU Method Observation Blutdruck - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Method Observation Blutdruck**
-
 ## ValueSet: MII VS ICU Method Observation Blutdruck 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-method-observation-blutdruck | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Method_Observation_Blutdruck |
-
- 
-Dieses ValueSet enthält Codes zur Angabe, ob ein Blutdruck invasiv oder nicht-invasiv gemessen ist. 
 
  **References** 
 

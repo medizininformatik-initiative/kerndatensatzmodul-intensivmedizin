@@ -1,24 +1,16 @@
 # Startseite - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
-
 ## Startseite
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ImplementationGuide/mii-ig-icu | *Version*:2027.0.0 |
-| Draft Stand: 2026-09-15 | *Maschinenlesbarer Name*:MII_IG_ICU |
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Erweiterungsmoduls 'Intensivmedizin' der Medizininformatik-Initiative. Im Folgenden werden die Use-Cases des Moduls sowie die dazugehörigen FHIR-Profile und Terminologie Ressourcen in ihrer Form beschrieben.
 
-## Impressum
+### Impressum
 
 Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden und unterliegt per Governance-Prozess dem Abstimmungsverfahren des Interoperabilitätsforums und der Technischen Komitees von HL7 Deutschland e.V.
 
-## Ansprechpartner
+### Ansprechpartner
 
 * Felix Erdfelder
 * Margaux Gatrio
@@ -29,7 +21,7 @@ Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden 
 Fragen zu der vorliegenden Publikation können jederzeit unter [https://chat.fhir.org](https://chat.fhir.org) im Stream 'german/mi-initiative' gestellt werden. 
  Anmerkungen und Kritik werden in Form von 'Issues' im Simplifier-Projekt stets gern entgegengenommen.
 
-## Autoren (in alphabetischer Reihenfolge)
+### Autoren (in alphabetischer Reihenfolge)
 
 * Felix Erdfelder
 * Margaux Gatrio
@@ -38,14 +30,14 @@ Fragen zu der vorliegenden Publikation können jederzeit unter [https://chat.fhi
 * Tim Steinbach
 * Alexander Zautke
 
-## Ehemalige Autoren (in alphabetischer Reihenfolge)
+### Ehemalige Autoren (in alphabetischer Reihenfolge)
 
 * Berke Dincel
 * Ludwig C. Hinske
 * Larissa Neumann
 * Lily Wissing
 
-## Copyright-Hinweis, Nutzungshinweise
+### Copyright-Hinweis, Nutzungshinweise
 
 Copyright © 2019: TMF e. V., Charlottenstraße 42, 10117 Berlin
 
@@ -55,7 +47,7 @@ Zu den Nutzungsrechten der zugrunde liegenden FHIR-Technologie siehe die FHIR-Ba
 
 Einige verwendete Codesysteme werden von anderen Organisationen herausgegeben und gepflegt. Es gilt das Copyright der dort jeweils aufgeführten Herausgeber (Publisher).
 
-## Disclaimer
+### Disclaimer
 
 Der Inhalt dieses Dokuments ist öffentlich. Zu beachten ist, dass Teile dieses Dokuments auf FHIR Version R4 beruhen, für die das Copyright von HL7 International gilt.
 
@@ -71,13 +63,13 @@ Für jede Datenarten wird jeweils mindestens ein generisches Profil zur Aufnahme
 
 Die Profilierung erstreckt sich ebenfalls über die zugrundeliegenden Prozeduren (Anwendungen von extrakorporalen Verfahren, Beatmungs- und Messverfahren), die beteiligten Geräte sowie deren Firmware- und Konfigurationsversion.
 
-### Monitoring- bzw. Vitaldaten
+#### Monitoring- bzw. Vitaldaten
 
 Monitoring- bzw. Vitaldaten umfassen Daten wie z.B.: Blutdruck (arteriell, zentralvenös, pulmonalarteriell, ventrikulär, artrial…), Herzfrequenz, Temperatur, hämodynamisches Monitoring (Herzzeitvolumen, Herzschlagvolumen, systemischer- und pulmonaler Gefäßwiederstand, etc.), pulsoxymetrischen Sauerstoffsättigung prä- und postduktal etc.
 
 Die etablierten Monitoring- und Vitaldaten-Profile wurden mit der Version 2025.0.0 in ISiK überführt und werden seitdem dort in enger Kooperation weiter gepflegt. Maßgeblich ist die jeweils aktuelle Version des [ISiK-Leitfadens ICU](https://gemspec.gematik.de/ig/fhir/isik/icu/latest/index.html). Zur besseren Lesbarkeit sind diese Profile zusätzlich in diesem Leitfaden enthalten.
 
-### Parameter von extrakorporalen Verfahren
+#### Parameter von extrakorporalen Verfahren
 
 Parameter von extrakorporalen Verfahren (extrakorporale Membranoxygenierung, Hämofiltration, Dialyse, Apharese …) umfassen Daten wie: Blutfluss, Gasfluss, Dialysatfluss, venöser und arterieller Druck etc.. Zugänge sind noch nicht Teil der hier profilierten Entwicklungsstufe 2 und sollen perspektivisch in gesonderte spezifischen Profilen modelliert werden.
 
@@ -94,13 +86,13 @@ Wir unterscheiden zwei Arten von gemessenen und eingestellten Werten (siehe obig
 1. Das Gerät, welches den Messwert erhoben hat/bei dem ein Wert eingestellt wurde, ist bekannt. Es korrespondiert zu den Ressourcen mit * (also „ **eingestellter Wert*** “ und „ **Gerät*** “). In diesem Fall ist das physische Gerät bekannt. Es gibt damit (im Rahmen der übergeordneten Prozedur) mindestens eine DeviceMetric, auf welche alle (bzw. die zutreffenden) Observations verweisen. Diese DeviceMetric enthält dann (neben gemessen/eingestellt) eine Referenz auf dasjenige Gerät, welches die Messwerte erzeugt, bzw. wo ein Wert eingestellt wurde.
 1. Das Gerät ist nicht bekannt, bzw. soll nicht modelliert werden. Es korrespondiert zu den Ressourcen mit ** (also „ **eingestellter Wert**** " und „ **Gerät**** “). In diesem Fall ist das physische Gerät nicht bekannt. Observations zeigen jeweils auf eine generische Ressource für eingestellter Wert bzw. gemessener Wert. Diese beiden können wiederum auf ein generisches Gerät verweisen. Die DeviceMetrics sagen aus, dass es sich bei der Observation um einen eingestellten bzw. gemessenen Wert im Rahmen eines extrakorporalen Verfahrens (siehe Procedure.category = Observation.category = DeviceMetric.type) handelt, das Device sagt, dass es sich um bspw. ein ECMO-Gerät handelt. In diesem Fall können diese selben drei FHIR-Ressourcen verwendet werden, um alle Werte, die im Rahmen von ECMOs gemessen, oder eingestellt wurden, zu annotieren.
 
-### Beatmungswerte
+#### Beatmungswerte
 
 Beatmungswerte umfassen Daten wie z.B.Beatmungsart (Modus), Plateaudruck, endexspiratorischer Druck, Unterstützungsdruck, Compliance, inspiratorische Sauerstofffraktion (FiO2), endexspiratorischen CO2 – Partialdruck, Tidalvolumen, spontane und mechanische Atemfrequenz, etc.. Atemwege und Zugänge sind noch nicht Teil der hier profilierten Entwicklungsstufe 2 und sollen perspektivisch in gesonderte spezifischen Profilen modelliert werden.
 
 Beatmungswerte werden analog zu Parametern von extrakorporalen Verfahren profiliert.
 
-### Semantische Annotation
+#### Semantische Annotation
 
 Die semantische Annotation referenziert mindestens einen Primärcode der Terminologien LOINC und/oder SNOMED CT. Des Weiteren wird wann immer möglich eine semantische Annotation nach ISO/IEEE 11073-10101 hinzugefügt, um eine Interoperabilität mit der Medizingeräten- bzw. Medizinproduktekommunikation zu ermöglich. Ebenfalls wird auf eine semantische Interoperabilität mit dem AKTIN Datensatz geachtet.
 

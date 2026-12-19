@@ -1,25 +1,13 @@
 # MII PR ICU Blutfluss Cardiovasculaeres Geraet - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Blutfluss Cardiovasculaeres Geraet**
-
 ## Ressourcenprofil: MII PR ICU Blutfluss Cardiovasculaeres Geraet 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_ECT_Blutfluss_Cardiovasculaeres_Geraet |
-
- 
-Blood flow through a cardiovascular device, such as a ventricular assist device or an extracorporeal circuit. 
 
 Dies ist eine Ausprägung des generischen Profils zu [Parameter von extrakorporalen Verfahren](profiles.md). Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-eingestel](Observation-mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-eingestel.md) and [Observation/mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-gemessen](Observation-mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-gemessen.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-eingestel](Observation-mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-eingestel.md) and [Observation/mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-gemessen](Observation-mii-exa-icu-ect-blutfluss-durch-cardiovasculaer-geraet-gemessen.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet.json)
 
@@ -45,11 +33,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Extrakorporalen_Verf
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Extrakorporalen_Verfahren](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Prohibited: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -68,11 +51,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Extrakorporalen_Verf
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Extrakorporalen_Verfahren](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md) 
 
-** Summary **
-
-Mandatory: 1 element
- Prohibited: 2 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet.csv), [Excel](../StructureDefinition-mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet.sch) 
@@ -90,7 +68,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-e
   "name" : "MII_PR_ICU_ECT_Blutfluss_Cardiovasculaeres_Geraet",
   "title" : "MII PR ICU Blutfluss Cardiovasculaeres Geraet",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

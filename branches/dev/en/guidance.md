@@ -1,8 +1,5 @@
 # Guidance - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Guidance**
-
 ## Guidance
 
 ### Application scenario in productive use:

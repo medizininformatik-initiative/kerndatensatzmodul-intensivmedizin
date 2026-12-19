@@ -1,23 +1,11 @@
 # MII PR ICU MUV Koerpergroesse Perzentil (altersabhaengig) - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU MUV Koerpergroesse Perzentil (altersabhaengig)**
-
 ## Ressourcenprofil: MII PR ICU MUV Koerpergroesse Perzentil (altersabhaengig) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerpergroesse-perzentil | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Koerpergroesse_Perzentil |
-
- 
-Body height of a child expressed as a percentile for age, compared with a reference population. 
 
 **Usages:**
 
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
-* This Profile is not used by any profiles in this Specification
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* This Profil is not used by any profiles in this Specification
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-koerpergroesse-perzentil.json)
 
@@ -35,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
+Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
 
 #### Terminology Bindings (Differential)
 
@@ -45,19 +33,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?s
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
-
-** Summary **
-
-Mandatory: 3 elements(7 nested mandatory elements)
- Must-Support: 37 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.effective[x]
+Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -67,7 +43,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
+Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
 
 #### Terminology Bindings (Differential)
 
@@ -79,19 +55,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?s
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
-
-** Summary **
-
-Mandatory: 3 elements(7 nested mandatory elements)
- Must-Support: 37 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding
-* The element 1 is sliced based on the value of Observation.effective[x]
+Diese Struktur ist abgeleitet von [VitalSignDE](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign) 
 
  
 
@@ -110,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Koerpergroesse_Perzentil",
   "title" : "MII PR ICU MUV Koerpergroesse Perzentil (altersabhaengig)",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,18 +1,6 @@
 # MII PR ICU Kategoriale Klinische Beurteilung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Kategoriale Klinische Beurteilung**
-
 ## Ressourcenprofil: MII PR ICU Kategoriale Klinische Beurteilung ( Abstrakt Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-klinische-beurteilung | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Klinische_Beurteilung |
-
- 
-Reusable categorical clinical assessment with explicit question, patient, effective time and assessor. Concrete profiles define the clinical question and permitted result values. Observation.status represents the documentation status, not the clinical result. 
 
 Abstrakte Basis für kategoriale klinische Beurteilungen. Das konkrete Profil legt die Frage und das Ergebnis-ValueSet fest. Kontraindikationen und aktueller Therapiestatus sind unterschiedliche Beurteilungsfragen. Observation.status beschreibt den Dokumentationsstatus; valueCodeableConcept enthält das klinische Ergebnis. Genau ein Ergebnis oder dataAbsentReason, Patient und fachlicher Zeitbezug sind erforderlich. performer benennt Beurteilende, note die Begründung und workflow-supportingInfo die zugrunde liegenden klinischen Informationen.
 
@@ -22,7 +10,7 @@ Das Kategorie-Coding ist offen und Must Support. Die generische Beurteilung verl
 
 **Usages:**
 
-* Derived from this Profile: [MII PR ICU Klinische Beurteilung Parenterale Ernaehrung](StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.md) and [MII PR ICU Kontraindikationsbeurteilung](StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.md)
+* Derived from this Profil: [MII PR ICU Klinische Beurteilung Parenterale Ernaehrung](StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.md) and [MII PR ICU Kontraindikationsbeurteilung](StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-klinische-beurteilung.json)
 
@@ -52,23 +40,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements(5 nested mandatory elements)
- Must-Support: 30 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-supportingInfo.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -91,23 +62,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements(5 nested mandatory elements)
- Must-Support: 30 elements
-
-**Extensions**
-
-This structure refers to these extensions:
-
-* [http://hl7.org/fhir/StructureDefinition/workflow-supportingInfo](http://hl7.org/fhir/extensions/5.3.0/StructureDefinition-workflow-supportingInfo.html)
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-klinische-beurteilung.csv), [Excel](../StructureDefinition-mii-pr-icu-klinische-beurteilung.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-klinische-beurteilung.sch) 
@@ -126,7 +80,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-k
   "title" : "MII PR ICU Kategoriale Klinische Beurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

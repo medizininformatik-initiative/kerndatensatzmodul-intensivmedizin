@@ -1,9 +1,5 @@
 # Vent Eingestellter Inspiratorischer Gasfluss - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Vent Eingestellter Inspiratorischer Gasfluss**
-
 ## Example Observation: Vent Eingestellter Inspiratorischer Gasfluss
 
 -------
@@ -22,7 +18,7 @@ Profile: [MII PR ICU Eingestellter Inspiratorischer Gasfluss](StructureDefinitio
 
 **code**: Inspiratory flow setting Ventilator
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

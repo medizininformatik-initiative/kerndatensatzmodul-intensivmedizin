@@ -1,18 +1,6 @@
 # MII PR ICU Dynamische Compliance (Legacy) - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Dynamische Compliance (Legacy)**
-
 ## Ressourcenprofil: MII PR ICU Dynamische Compliance (Legacy) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-kompliance | *Version*:2027.0.0 |
-| Retired Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_VENT_Dynamische_Kompliance |
-
- 
-Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone. 
 
 ## Fachliche Abgrenzung
 
@@ -41,8 +29,8 @@ Quellen: [SNOMED-CT-Auskunft](https://tx.fhir.org/r4/CodeSystem/$lookup?system=h
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-vent-dynamische-kompliance](Observation-mii-exa-icu-vent-dynamische-kompliance.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-vent-dynamische-kompliance](Observation-mii-exa-icu-vent-dynamische-kompliance.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.json)
 
@@ -68,10 +56,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 4 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -90,10 +74,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 4 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.csv), [Excel](../StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.sch) 
@@ -111,7 +91,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance",
   "title" : "MII PR ICU Dynamische Compliance (Legacy)",
   "status" : "retired",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,9 +1,5 @@
 # Bilanz Einfuhr Fett - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Einfuhr Fett**
-
 ## Beispiel Observation: Bilanz Einfuhr Fett
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Einfuhr Fett](StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.md)
+Profil: [MII PR ICU Bilanz Einfuhr Fett](StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.md)
 
 **status**: Final
 

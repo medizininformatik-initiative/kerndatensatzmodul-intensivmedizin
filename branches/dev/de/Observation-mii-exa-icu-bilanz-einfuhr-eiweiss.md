@@ -1,9 +1,5 @@
 # Bilanz Einfuhr Eiweiss - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Einfuhr Eiweiss**
-
 ## Beispiel Observation: Bilanz Einfuhr Eiweiss
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Einfuhr Eiweiß](StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss.md)
+Profil: [MII PR ICU Bilanz Einfuhr Eiweiß](StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss.md)
 
 **status**: Final
 

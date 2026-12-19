@@ -1,9 +1,5 @@
 # Muv Arterieller Blutdruck - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Arterieller Blutdruck**
-
 ## Example Observation: Muv Arterieller Blutdruck
 
 -------
@@ -20,7 +16,7 @@ Profile: [MII PR ICU MUV Arterieller Blutdruck](StructureDefinition-mii-pr-icu-m
 
 **code**: Systemic arterial pressure (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100
 

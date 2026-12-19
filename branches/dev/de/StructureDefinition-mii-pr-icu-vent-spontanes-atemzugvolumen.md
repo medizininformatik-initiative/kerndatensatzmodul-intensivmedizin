@@ -1,18 +1,6 @@
 # MII PR ICU Spontanes Atemzugvolumen - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Spontanes Atemzugvolumen**
-
 ## Ressourcenprofil: MII PR ICU Spontanes Atemzugvolumen 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontanes-atemzugvolumen | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_VENT_Spontanes_Atemzugvolumen |
-
- 
-Spontaneous tidal volume: the volume of gas per breath the patient breathes without mechanical support. 
 
 > **Written during migration - review before release.** TODO:REVIEW Der EN-Guide hatte keine Gegenseite zu dieser Seite; die englische Fassung unter input/intro-notes/StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen-intro.md wurde bei der Migration uebersetzt. Diese deutsche Fassung ist das Original.
 
@@ -20,8 +8,8 @@ Dies ist eine Ausprägung des generischen Profils zu [Parameter von Beatmung (Ob
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-vent-spontanes-atemzugvolumen](Observation-mii-exa-icu-vent-spontanes-atemzugvolumen.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-vent-spontanes-atemzugvolumen](Observation-mii-exa-icu-vent-spontanes-atemzugvolumen.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.json)
 
@@ -47,11 +35,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 2 elements
- Prohibited: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -70,11 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureD
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Parameter_Von_Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md) 
 
-** Summary **
-
-Mandatory: 2 elements
- Prohibited: 2 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.csv), [Excel](../StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.sch) 
@@ -92,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Spontanes_Atemzugvolumen",
   "title" : "MII PR ICU Spontanes Atemzugvolumen",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

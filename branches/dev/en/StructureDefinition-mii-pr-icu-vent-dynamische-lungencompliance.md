@@ -1,18 +1,6 @@
 # MII PR ICU Dynamische Lungencompliance - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Dynamische Lungencompliance**
-
 ## Resource Profile: MII PR ICU Dynamische Lungencompliance ( Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_VENT_Dynamische_Lungencompliance |
-
- 
-Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis. 
 
 ## Clinical distinction
 
@@ -46,7 +34,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -66,7 +54,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-d
   "title" : "MII PR ICU Dynamische Lungencompliance",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

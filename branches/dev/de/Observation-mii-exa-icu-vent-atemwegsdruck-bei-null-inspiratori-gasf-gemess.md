@@ -1,9 +1,5 @@
 # Vent Atemwegsdruck Bei Null Inspiratori Gasf Gemess - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Vent Atemwegsdruck Bei Null Inspiratori Gasf Gemess**
-
 ## Beispiel Observation: Vent Atemwegsdruck Bei Null Inspiratori Gasf Gemess
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss](StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.md)
+Profil: [MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss](StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.md)
 
 **partOf**: [Procedure Positive pressure airway ventilation (regime/therapy)](Procedure-mii-exa-icu-vent-beatmung.md)
 
@@ -22,7 +18,7 @@ Profile: [MII PR ICU Atemwegsdruck bei inspiratorischem Nullfluss](StructureDefi
 
 **code**: Airway pressure --at zero inspiratory flow on ventilator
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

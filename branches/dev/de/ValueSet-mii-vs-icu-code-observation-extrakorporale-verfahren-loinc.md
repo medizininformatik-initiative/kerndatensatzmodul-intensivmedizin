@@ -1,18 +1,6 @@
 # MII VS ICU Code Observation extrakorporale Verfahren LOINC - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Code Observation extrakorporale Verfahren LOINC**
-
 ## ValueSet: MII VS ICU Code Observation extrakorporale Verfahren LOINC 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-loinc | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Code_Observation_extrakorporale_Verfahren_LOINC |
-
- 
-Dieses ValueSet enthält Codes für die im Kontext von extrakoralen Verfahren eingestellten oder gemessenen Parametern. 
 
  **References** 
 

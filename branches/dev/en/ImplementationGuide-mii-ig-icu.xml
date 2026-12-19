@@ -9,7 +9,7 @@
   </meta>
   <language value="en"/>
   <text>
-    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-icu</b></p><a name="mii-ig-icu"> </a><a name="hcmii-ig-icu"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_ICU</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ImplementationGuide/mii-ig-icu</pre><div><p>FHIR profiles for representing intensive care unit data - PDMS data and high-resolution biosignal data - as part of the MII core data set.</p>
+    <status value="generated"/><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: ImplementationGuide mii-ig-icu</b></p><a name="mii-ig-icu"> </a><a name="hcmii-ig-icu"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px">Language: en</p><p style="margin-bottom: 0px">Profiles: <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-shareableimplementationguide.html">CRMI Shareable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-publishableimplementationguide.html">CRMI Publishable ImplementationGuide</a>, <a href="http://hl7.org/fhir/uv/crmi/STU2/StructureDefinition-crmi-implementationguide.html">CRMI ImplementationGuide</a></p></div><h2>MII_IG_ICU</h2><p>The official URL for this implementation guide is: </p><pre>https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ImplementationGuide/mii-ig-icu</pre><div><p>FHIR profiles for representing intensive care unit data - PDMS data and high-resolution biosignal data - as part of the MII core data set.</p>
 </div></div>
   </text>
   <extension url="http://hl7.org/fhir/StructureDefinition/resource-approvalDate">
@@ -193,469 +193,13 @@
     <version value="2026.0.0"/>
   </dependsOn>
   <definition>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="copyrightyear"/>
-      </extension>
-      <extension url="value">
-        <valueString value="2023+"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="releaselabel"/>
-      </extension>
-      <extension url="value">
-        <valueString value="ballot"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-data"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/data"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="i18n-default-lang"/>
-      </extension>
-      <extension url="value">
-        <valueString value="en"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="i18n-lang"/>
-      </extension>
-      <extension url="value">
-        <valueString value="de"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="translation-sources"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/translations/de"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludexml"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludejson"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludettl"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="version-comparison"/>
-      </extension>
-      <extension url="value">
-        <valueString value="2027.0.0-ballot"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludemap"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="init"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="progress"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="context"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="logging"/>
-      </extension>
-      <extension url="value">
-        <valueString value="tx"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="pin-canonicals"/>
-      </extension>
-      <extension url="value">
-        <valueString value="pin-all"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-expansion-params"/>
-      </extension>
-      <extension url="value">
-        <valueString value="../../input/resources/Parameters-expansion-manifest.json"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="pin-manifest"/>
-      </extension>
-      <extension url="value">
-        <valueString value="mii-param-icu-manifest"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="suppress-mappings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/v3"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="suppress-mappings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/v3/cda"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/modul-icu/CapabilityStatement/metadata"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/LogicalModel/Intensivmedizin"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-mittlerem-expiratorischem-gasfluss"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungsvolumen-pro-minute-maschineller-beatmung"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontanes-mechanisches-atemzugvolumen-waehrend-beatmung"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-beatmung"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-blutdruck"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-extrakorporale-verfahren"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-monitoring-und-vitaldaten"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/cam-icu-result"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="special-url"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-loinc"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="autoload-resources"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-liquid"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/liquid"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-qa"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/qa"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-temp"/>
-      </extension>
-      <extension url="value">
-        <valueString value="temp/pages"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-output"/>
-      </extension>
-      <extension url="value">
-        <valueString value="output"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-suppressed-warnings"/>
-      </extension>
-      <extension url="value">
-        <valueString value="input/ignoreWarnings.txt"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="path-history"/>
-      </extension>
-      <extension url="value">
-        <valueString value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/history.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-html"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="template-md"/>
-      </extension>
-      <extension url="value">
-        <valueString value="template-page-md.html"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-contact"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-context"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-copyright"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-jurisdiction"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-license"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-publisher"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-version"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="apply-wg"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="active-tables"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="fmm-definition"/>
-      </extension>
-      <extension url="value">
-        <valueString value="http://hl7.org/fhir/versions.html#maturity"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="propagate-status"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="excludelogbinaryformat"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="tabbed-snapshots"/>
-      </extension>
-      <extension url="value">
-        <valueString value="true"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="wantGen-ttl"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
-      <extension url="code">
-        <valueString value="wantGen-ttl-html"/>
-      </extension>
-      <extension url="value">
-        <valueString value="false"/>
-      </extension>
-    </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters">
       <valueReference>
         <reference value="Parameters/expansion-parameters"/>
       </valueReference>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
-      <valueCode value="hl7.fhir.uv.tools.r4#1.1.2"/>
+      <valueCode value="hl7.fhir.uv.tools.r4#1.3.1"/>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
@@ -923,7 +467,7 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
-        <valueCode value="path-liquid"/>
+        <valueCode value="path-liquid-template"/>
       </extension>
       <extension url="value">
         <valueString value="template/liquid"/>
@@ -931,10 +475,26 @@
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
       <extension url="code">
-        <valueCode value="path-liquid"/>
+        <valueCode value="path-liquid-template"/>
       </extension>
       <extension url="value">
         <valueString value="input/liquid"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="input/images-source"/>
+      </extension>
+    </extension>
+    <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+      <extension url="code">
+        <valueCode value="path-image-source"/>
+      </extension>
+      <extension url="value">
+        <valueString value="template/images-source"/>
       </extension>
     </extension>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
@@ -4625,752 +4185,470 @@
       <exampleBoolean value="true"/>
     </resource>
     <page>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-        <valueUrl value="toc.html"/>
-      </extension>
       <nameUrl value="toc.html"/>
       <title value="Table of Contents"/>
       <generation value="html"/>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="index.html"/>
-        </extension>
         <nameUrl value="index.html"/>
         <title value="Home"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="guidance.html"/>
-        </extension>
         <nameUrl value="guidance.html"/>
         <title value="Guidance"/>
         <generation value="markdown"/>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="implementer-guidance.html"/>
-          </extension>
           <nameUrl value="implementer-guidance.html"/>
           <title value="Guidance for Implementers"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="uml-diagrams.html"/>
-          </extension>
           <nameUrl value="uml-diagrams.html"/>
           <title value="UML Diagrams"/>
           <generation value="markdown"/>
         </page>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="security-and-privacy.html"/>
-        </extension>
         <nameUrl value="security-and-privacy.html"/>
         <title value="Security and Privacy"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="profiles.html"/>
-        </extension>
         <nameUrl value="profiles.html"/>
         <title value="Profiles"/>
         <generation value="markdown"/>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz.html"/>
           <title value="MII PR ICU Bilanz"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-blutverlust.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-blutverlust.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Blutverlust"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Drainage Generisch"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-magensonde.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-magensonde.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Magensonde"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-op-drainage.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-op-drainage.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr OP Drainage"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Pankreasdrainage"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-stuhlgang.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-stuhlgang.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Stuhlgang"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-urin.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-urin.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Urin"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-ausfuhr-wunddrainage.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-ausfuhr-wunddrainage.html"/>
           <title value="MII PR ICU Bilanz Ausfuhr Wunddrainage"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Abgepumpte Muttermilch"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Enterale Fluessigkeit"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-muttermilch.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-muttermilch.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Muttermilch"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Orale Fluessigkeit"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Saeuglingsnahrung"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-einfuhr-spendermilch.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-einfuhr-spendermilch.html"/>
           <title value="MII PR ICU Bilanz Einfuhr Spendermilch"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html"/>
           <title value="MII PR ICU Bilanz Tagesbilanz Fluessigkeit"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html"/>
           <title value="MII PR ICU MUV zerebraler Perfusionsdruck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-score-rass.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-score-rass.html"/>
           <title value="MII PR ICU Score RASS"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-untersuchung-pupillenbefund.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-untersuchung-pupillenbefund.html"/>
           <title value="MII PR ICU Untersuchung Pupillenbefund"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-untersuchung-pupillenform.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-untersuchung-pupillenform.html"/>
           <title value="MII PR ICU Untersuchung Pupillenform"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-untersuchung-pupillengroesse.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-untersuchung-pupillengroesse.html"/>
           <title value="MII PR ICU Untersuchung Pupillengroesse"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html"/>
           <title value="MII PR ICU Untersuchung Pupillenlichtreaktion Direkt"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html"/>
           <title value="MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-mii-pr-icu-untersuchung-pupillensymmetrie.html"/>
-          </extension>
           <nameUrl value="extern-mii-pr-icu-untersuchung-pupillensymmetrie.html"/>
           <title value="MII PR ICU Untersuchung Pupillensymmetrie"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-herzzeitvolumen.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-herzzeitvolumen.html"/>
           <title value="SD MII ICU Herzzeitvolumen"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-ideales-koerpergewicht.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-ideales-koerpergewicht.html"/>
           <title value="SD MII ICU Ideales Koerpergewicht"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-intrakranieller-druck-icp.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-intrakranieller-druck-icp.html"/>
           <title value="SD MII ICU Intrakranieller Druck ICP"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpergewicht-percentil-altersabhaengig.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpergewicht-percentil-altersabhaengig.html"/>
           <title value="SD MII ICU Koerpergewicht Percentil Altersabhaengig"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpergroesse-percentil-altersabhaengig.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpergroesse-percentil-altersabhaengig.html"/>
           <title value="SD MII ICU Koerpergroesse Percentil"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerperkerntemperatur-stirn.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerperkerntemperatur-stirn.html"/>
           <title value="SD MII ICU Koerperkerntemperatur Stirn"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-achsel.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-achsel.html"/>
           <title value="SD MII ICU Koerpertemperatur Achsel"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-atemwege.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-atemwege.html"/>
           <title value="SD MII ICU Koerpertemperatur Atemwege"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-blut.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-blut.html"/>
           <title value="SD MII ICU Koerpertemperatur Blut"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-brust.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-brust.html"/>
           <title value="SD MII ICU Koerpertemperatur Brust"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-brustwirbelsaeule.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-brustwirbelsaeule.html"/>
           <title value="SD MII ICU Koerpertemperatur Brustwirbelsaeule"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-gelenk.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-gelenk.html"/>
           <title value="SD MII ICU Koerpertemperatur Gelenk"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-generisch.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-generisch.html"/>
           <title value="SD MII ICU Koerpertemperatur Generisch"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-halswirbelsaeule.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-halswirbelsaeule.html"/>
           <title value="SD MII ICU Koerpertemperatur Halswirbelsaeule"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-harnblase.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-harnblase.html"/>
           <title value="SD MII ICU Koerpertemperatur Harnblase"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-kern.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-kern.html"/>
           <title value="SD MII ICU Koerpertemperatur Kern"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-leiste.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-leiste.html"/>
           <title value="SD MII ICU Koerpertemperatur Leiste"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-lendenwirbelsaeule.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-lendenwirbelsaeule.html"/>
           <title value="SD MII ICU Koerpertemperatur Lendenwirbelsaeule"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-myokard.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-myokard.html"/>
           <title value="SD MII ICU Koerpertemperatur Myokard"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-nasal.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-nasal.html"/>
           <title value="SD MII ICU Koerpertemperatur nasal"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-nasen-rachen-raum.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-nasen-rachen-raum.html"/>
           <title value="SD MII ICU Koerpertemperatur Nasen-Rachen-Raum"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-rektal.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-rektal.html"/>
           <title value="SD MII ICU Koerpertemperatur rektal"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-speiseroehre.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-speiseroehre.html"/>
           <title value="SD MII ICU Koerpertemperatur Speiseroehre"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-stirn.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-stirn.html"/>
           <title value="SD MII ICU Koerpertemperatur Stirn"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-trommelfell.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-trommelfell.html"/>
           <title value="SD MII ICU Koerpertemperatur Trommelfell"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html"/>
           <title value="SD MII ICU Koerpertemperatur unter der Zunge"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-koerpertemperatur-vaginal.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-koerpertemperatur-vaginal.html"/>
           <title value="SD MII ICU Koerpertemperatur vaginal"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksatrialer-druck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksatrialer-druck.html"/>
           <title value="SD MII ICU Linksatrialer Druck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung.html"/>
           <title value="SD MII ICU Linksventrikulaerer Herzindex durch Indikatorverduennung"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung.html"/>
           <title value="SD MII ICU Linksventrikulaeres Schlagvolumen Durch Indikatorverduennung"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventri-schlagvolumenindex-durch-indikatorverd.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventri-schlagvolumenindex-durch-indikatorverd.html"/>
           <title value="SD MII ICU Linksventrikulaerer Schlagvolumenindex Durch Indikatorverduennung"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventrikulaerer-druck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventrikulaerer-druck.html"/>
           <title value="SD MII ICU Linksventrikulaerer Druck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventrikulaerer-herzindex.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventrikulaerer-herzindex.html"/>
           <title value="SD MII ICU Linksventrikulaerer Herzindex"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventrikulaeres-schlagvolumen.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventrikulaeres-schlagvolumen.html"/>
           <title value="SD MII ICU Linksventrikulaeres Schlagvolumen"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-linksventrikulaeres-schlagvolumenindex.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-linksventrikulaeres-schlagvolumenindex.html"/>
           <title value="SD MII ICU Linksventrikulaeres Schlagvolumenindex"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html"/>
           <title value="SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-monitoring-und-vitaldaten.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-monitoring-und-vitaldaten.html"/>
           <title value="SD MII ICU Monitoring und Vitaldaten"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-o2saettigung-im-arteriellen-blut-durch-pulsoxymetrie.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-o2saettigung-im-arteriellen-blut-durch-pulsoxymetrie.html"/>
           <title value="SD MII ICU Sauerstoffsaettigung Im Arteriellen Blut Durch Pulsoxymetrie"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-o2saettigung-im-blut-postduktal-durch-pulsoxymetrie.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-o2saettigung-im-blut-postduktal-durch-pulsoxymetrie.html"/>
           <title value="SD MII ICU Sauerstoffsaettigung Im Blut Postduktal Durch Pulsoxymetrie"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-o2saettigung-im-blut-preduktal-durch-pulsoxymetrie.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-o2saettigung-im-blut-preduktal-durch-pulsoxymetrie.html"/>
           <title value="SD MII ICU Sauerstoffsaettigung Im Blut Preduktal Durch Pulsoxymetrie"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-pulmonalarterieller-blutdruck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-pulmonalarterieller-blutdruck.html"/>
           <title value="SD MII ICU Pulmonalarterieller Blutdruck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-pulmonalarterieller-wedge-druck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-pulmonalarterieller-wedge-druck.html"/>
           <title value="SD MII ICU Pulmonalarterieller Wedge Druck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-pulmonalvaskulaerer-widerstandsindex.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-pulmonalvaskulaerer-widerstandsindex.html"/>
           <title value="SD MII ICU Pulmonalvaskulaerer Widerstandsindex"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-puls.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-puls.html"/>
           <title value="SD MII ICU Puls"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-rechtsatrialer-druck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-rechtsatrialer-druck.html"/>
           <title value="SD MII ICU Rechtsatrialer Druck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-rechtsventrikulaerer-druck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-rechtsventrikulaerer-druck.html"/>
           <title value="SD MII ICU Rechtsventrikulaerer Druck"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-sonstige-pulsatile-druecke-generisch.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-sonstige-pulsatile-druecke-generisch.html"/>
           <title value="SD MII ICU Sonstige pulsatile Druecke Generisch"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-systemischer-vaskulaerer-widerstandsindex.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-systemischer-vaskulaerer-widerstandsindex.html"/>
           <title value="SD MII ICU Systemischer Vaskulaerer Widerstandsindex"/>
           <generation value="markdown"/>
         </page>
         <page>
-          <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-            <valueUrl value="extern-sd-mii-icu-zentralvenoeser-blutdruck.html"/>
-          </extension>
           <nameUrl value="extern-sd-mii-icu-zentralvenoeser-blutdruck.html"/>
           <title value="SD MII ICU Zentralvenoeser Blutdruck"/>
           <generation value="markdown"/>
         </page>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="capability-statements.html"/>
-        </extension>
         <nameUrl value="capability-statements.html"/>
         <title value="Capability Statements"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="search-parameters.html"/>
-        </extension>
         <nameUrl value="search-parameters.html"/>
         <title value="Search Parameters"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="logical-models.html"/>
-        </extension>
         <nameUrl value="logical-models.html"/>
         <title value="Logical Models"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="value-sets.html"/>
-        </extension>
         <nameUrl value="value-sets.html"/>
         <title value="Value Sets"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="examples.html"/>
-        </extension>
         <nameUrl value="examples.html"/>
         <title value="Examples"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="downloads.html"/>
-        </extension>
         <nameUrl value="downloads.html"/>
         <title value="Downloads"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="changes.html"/>
-        </extension>
         <nameUrl value="changes.html"/>
         <title value="Changelog"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="version-history.html"/>
-        </extension>
         <nameUrl value="version-history.html"/>
         <title value="Versioning"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="ImplementationGuide-mii-ig-icu.html"/>
-        </extension>
         <nameUrl value="ImplementationGuide-mii-ig-icu.html"/>
         <title value="MII ImplementationGuide Resource"/>
         <generation value="markdown"/>
       </page>
       <page>
-        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-page-name">
-          <valueUrl value="translationinfo.html"/>
-        </extension>
         <nameUrl value="translationinfo.html"/>
         <title value="Translation Information"/>
         <generation value="markdown"/>
@@ -5434,7 +4712,7 @@
     </parameter>
     <parameter>
       <code value="path-pages"/>
-      <value value="template/config"/>
+      <value value="input/assets"/>
     </parameter>
     <parameter>
       <code value="path-pages"/>

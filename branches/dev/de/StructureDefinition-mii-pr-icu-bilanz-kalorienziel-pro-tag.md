@@ -1,18 +1,6 @@
 # MII PR ICU Kalorienziel pro Tag - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Kalorienziel pro Tag**
-
 ## Ressourcenprofil: MII PR ICU Kalorienziel pro Tag ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Bilanz_Kalorienziel_Pro_Tag |
-
- 
-Documented target for daily calorie intake, expressed in kcal/(24.h). This is the intended energy intake, not an estimated energy requirement, measured energy expenditure or actual nutritional intake. 
 
 Dieses Profil bildet das dokumentierte tägliche Kalorienzufuhrziel aus NRA-21 (Target calorie intake) mit DGAI `calorie-goal-in-24-h` ab. Es unterscheidet sich von [geschätztem Energiebedarf](StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.md), [tatsächlicher Kalorienzufuhr](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.md) und gemessenem Energieverbrauch.
 
@@ -24,8 +12,8 @@ Die Kategorie bleibt optional, ohne feste Vorgabe für Untersuchung, Vitalzeiche
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag](Observation-mii-exa-icu-bilanz-kalorienziel-pro-tag.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag](Observation-mii-exa-icu-bilanz-kalorienziel-pro-tag.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.json)
 
@@ -53,18 +41,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements(14 nested mandatory elements)
- Must-Support: 36 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -85,18 +61,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements(14 nested mandatory elements)
- Must-Support: 36 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.csv), [Excel](../StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.sch) 
@@ -115,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Kalorienziel pro Tag",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

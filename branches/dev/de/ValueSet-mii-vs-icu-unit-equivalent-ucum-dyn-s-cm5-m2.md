@@ -1,18 +1,6 @@
 # MII VS ICU Unit equivalent UCUM dyn.s/cm5/m2 - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Unit equivalent UCUM dyn.s/cm5/m2**
-
 ## ValueSet: MII VS ICU Unit equivalent UCUM dyn.s/cm5/m2 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2 | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Unit_equivalent_UCUM_dyn_s_cm5_m2 |
-
- 
-Dieses ValueSet enthält äquivalente Codes für dyn.s/cm5/m2. 
 
  **References** 
 

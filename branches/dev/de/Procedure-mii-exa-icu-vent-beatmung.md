@@ -1,9 +1,5 @@
 # Vent Beatmung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Vent Beatmung**
-
 ## Beispiel Procedure: Vent Beatmung
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Beatmung](StructureDefinition-mii-pr-icu-beatmung.md)
+Profil: [MII PR ICU Beatmung](StructureDefinition-mii-pr-icu-beatmung.md)
 
 **status**: Completed
 

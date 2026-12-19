@@ -1,24 +1,12 @@
 # MII PR ICU Kontraindikationsbeurteilung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Kontraindikationsbeurteilung**
-
 ## Ressourcenprofil: MII PR ICU Kontraindikationsbeurteilung ( Abstrakt Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-kontraindikationsbeurteilung | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Kontraindikationsbeurteilung |
-
- 
-Assessment of the presence or absence of contraindications to one specified intervention. The assessment code identifies the intervention. The result does not itself state whether treatment was performed or whether a contraindication is absolute or relative. 
 
 Der DGAI-Beurteilungscode benennt die Maßnahme. Present (52101004) bedeutet, dass mindestens eine Kontraindikation festgestellt wurde; Absent (2667000) bedeutet, dass Kontraindikationen geprüft und als nicht vorhanden beurteilt wurden. Fehlende Dokumentation oder eine fehlende Beurteilung ist kein negatives Ergebnis: hierfür dataAbsentReason verwenden. Das Ergebnis unterscheidet weder absolute von relativen Kontraindikationen noch dokumentiert es allein einen Therapieverzicht. Begründung in note, codierte Diagnosen oder Befunde als Referenzen über workflow-supportingInfo erfassen. Bei veränderter klinischer Situation erneut beurteilen; effective[x] ist der fachliche Zeitbezug, issued der Dokumentationszeitpunkt.
 
 **Usages:**
 
-* Derived from this Profile: [MII PR ICU Kontraindikation Bauchlage](StructureDefinition-mii-pr-icu-kontraindikation-bauchlage.md), [MII PR ICU Kontraindikation Enterale Ernaehrung](StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung.md) and [MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe](StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md)
+* Derived from this Profil: [MII PR ICU Kontraindikation Bauchlage](StructureDefinition-mii-pr-icu-kontraindikation-bauchlage.md), [MII PR ICU Kontraindikation Enterale Ernaehrung](StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung.md) and [MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe](StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.json)
 
@@ -46,10 +34,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDe
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDefinition-mii-pr-icu-klinische-beurteilung.md) 
 
-** Summary **
-
-Prohibited: 2 elements
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -70,10 +54,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDe
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDefinition-mii-pr-icu-klinische-beurteilung.md) 
 
-** Summary **
-
-Prohibited: 2 elements
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.csv), [Excel](../StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.sch) 
@@ -92,7 +72,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-k
   "title" : "MII PR ICU Kontraindikationsbeurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

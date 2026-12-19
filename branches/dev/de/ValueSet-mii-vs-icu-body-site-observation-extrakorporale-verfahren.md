@@ -1,18 +1,6 @@
 # MII VS ICU BodySite Observation extrakorporale Verfahren - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU BodySite Observation extrakorporale Verfahren**
-
 ## ValueSet: MII VS ICU BodySite Observation extrakorporale Verfahren 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-extrakorporale-verfahren | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_BodySite_Observation_extrakorporale_Verfahren |
-
- 
-Dieses ValueSet enthält Codes für bodySites für die im Kontext von extrakoralen Verfahren eingestellten oder gemessenen Parametern. 
 
  **References** 
 

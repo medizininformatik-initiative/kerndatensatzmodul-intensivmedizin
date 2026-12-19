@@ -1,15 +1,12 @@
 # Änderungshistorie - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* **Änderungshistorie**
-
 ## Änderungshistorie
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
 Alle Änderungen sind hier gelistet.
 
-## Änderungen in 2027.0.0-ballot
+### Änderungen in 2027.0.0-ballot
 
 * **`BREAKING`** Vollständige Codierungen in der Score-Familie (NRA-485 / NRA-1241): Jede vorhandene klinische Codierung benötigt system, code und version, auch bei interpretation, Fehlgründen und Komponenten. Beide Kategorie-Slices weisen system und code ausdrücklich als Pflichtfelder aus. Optionale Konzepte bleiben optional; reine Textangaben bleiben zulässig, sofern andere Regeln sie erlauben. Bedingte Invarianten erhalten numerische value[x]-Alternativen. Displays bleiben optional; Displaytexte und Terminologieversionen werden nicht festgeschrieben. Bisher zulässige unvollständige Codierungen können nun bei der Validierung scheitern ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
 * `feat` Sieben in Jira für AP3 freigegebene ICU-Profile ohne DGAI-Messcodes als aktiv veröffentlichen: FPS-R, NRS, VAS, Geburtsgewicht, Körperlänge bei Geburt, Energieverbrauch durch indirekte Kalorimetrie und VCO2. Benötigte Score-/Monitoring-Basen bleiben im Release erhalten. Alle DGAI-codierten Profile und das DGAI-CodeSystem bleiben Draft; Instanzregeln und bestehende Unterstützungspflichten bleiben unverändert. Andere Entwürfe bleiben Draft; siehe [Freigabezuordnung und Ausnahmen](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/blob/change/activate-ap3-approved-profiles/docs/reports/ap3-profile-activation-2026-12-15.md) ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
@@ -57,16 +54,16 @@ Ballot-Release — erste formale Publikation dieses Moduls über den HL7 IG Publ
 * `fix` Die Score-Basis liefert nun Systemmuster auf Coding-Ebene für den Diskriminator `pattern:$this`. GCS und Wong-Baker-FACES erlauben `dataAbsentReason` anstelle des Gesamtwerts; Wert und Fehlgrund bleiben gegenseitig ausgeschlossen. Das GCS-Beispiel enthält jetzt einen numerischen Gesamtwert und die erwartete Score-Einheit.
 * `fix` Das IEEE-11073-ValueSet für extrakorporale Parameter verwendet die eigene Canonical `...-iso11073` statt der kollidierenden LOINC-Canonical. Seine generische extensible Bindung umfasst die IEEE-11073-Nomenklatur; spezifische Profile wählen passende Messgrößen. Für IEEE gedachte Referenzen müssen die korrigierte Canonical verwenden; die LOINC-Canonical bleibt unverändert.
 
-### Bekannte Einschränkungen
+#### Bekannte Einschränkungen
 
 * Der QA-Report listet weiterhin eine erhebliche Zahl an Errors. **Alle sind triagiert, keiner ist ein inhaltlicher Defekt dieses Moduls** — dominierende Ursachen sind ein IG-Publisher-Bug in der Batch-Terminologie-Validierung (Upstream-Fix offen: [org.hl7.fhir.core#2460](https://github.com/hapifhir/org.hl7.fhir.core/pull/2460)), in Profil-Patterns gepinnte Display-Texte, die von den offiziellen Terminologie-Displays abweichen ([#79](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/79)), sowie die Terminologieserver-Semantik bei versionierten SNOMED-CT-Codings ([#83](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/83)). Vollständige Aufschlüsselung: Seite **Examples**, Abschnitt „Bekannte Validierungsbefunde".
 * Zwei Profil-Designkonflikte sind in Diskussion: die Category-Bindings der Atemfrequenz-/ECT-Druck-Profile gegen die geerbte FHIR-Core-`vital-signs`-Pflicht sowie die Messort-Temperatur-Codes gegen das `ISiKKernTempSctVS` (ISiK 6.0.0).
 * `full-ig.zip` wird auf der Downloads-Seite nicht angeboten — das Archiv überschreitet GitHubs 100-MB-Dateilimit.
 * Das Package ist noch nicht auf Simplifier publiziert; bis dahin bitte das `package.tgz` dieser Publikation nutzen.
 
-## Änderungen in 2026.0.0
+### Änderungen in 2026.0.0
 
-### ⚠️ Breaking Changes
+#### ⚠️ Breaking Changes
 
 Diese Änderungen erfordern möglicherweise Anpassungen in bestehenden Implementierungen:
 
@@ -79,31 +76,31 @@ Neue Version nach der Ballotierung
 * `fix` Ausbesserung kleinerer Fehler - gematik
 * `fix` Anpassung der Namenskonvention
 
-## Änderungen in 2025.0.4
+### Änderungen in 2025.0.4
 
 * `fix` Kopfunmfang: Slice ersetzt durch fixed Value
 * `fix` VS Category-Fixed entfernt
 
-## Änderungen in 2025.0.2
+### Änderungen in 2025.0.2
 
 * Anpassung/Konsistente Schreibweise der verwendeten ValueSets
 * Category-Codesystem der Bilanzen korrigiert
 
-## Änderungen in 2025.0.1
+### Änderungen in 2025.0.1
 
 * Abhängigkeit zu den Basisprofilen in Version 1.5.1
 
-## Änderungen in 2025.0.0
+### Änderungen in 2025.0.0
 
 * KDS-ICU-Vitaldaten in ISIK 4 übernommen
 * Aktualisierung der Beatmungsprozeduren auf die aktuelle SNOMED CT-Version
 * Profilierung grundlegender Bilanzfaktoren
 
-## Änderungen in 2024.0.0-alpha2
+### Änderungen in 2024.0.0-alpha2
 
 * Aktualisiertes Valueset für Ventilation Codes.
 
-## Änderungen in 2024.0.0-alpha1
+### Änderungen in 2024.0.0-alpha1
 
 * Alpha Release für ISIK4. Lediglich Monitoring und Vitalzeichen werden zur Anwendung empfohlen.
 

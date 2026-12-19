@@ -1,18 +1,6 @@
 # MII VS ICU Code Monitoring und Vitaldaten SNOMED - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU Code Monitoring und Vitaldaten SNOMED**
-
 ## ValueSet: MII VS ICU Code Monitoring und Vitaldaten SNOMED 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-monitoring-und-vitaldaten-snomed | *Version*:2027.0.0 |
-| Active as of 2025-02-11 | *Computable Name*:MII_VS_ICU_Code_Monitoring_und_Vitaldaten_SNOMED |
-
- 
-Dieses ValueSet enthält Codes für Vitaldaten sowie Daten aus dem Patientenmonitoring. 
 
  **References** 
 

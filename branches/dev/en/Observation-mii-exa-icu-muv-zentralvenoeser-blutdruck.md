@@ -1,9 +1,5 @@
 # Muv Zentralvenoeser Blutdruck - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Zentralvenoeser Blutdruck**
-
 ## Example Observation: Muv Zentralvenoeser Blutdruck
 
 -------
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Zentralvenoeser Blutdruck](https://simplifier.net/resolve?s
 
 **code**: Central venous pressure (CVP)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

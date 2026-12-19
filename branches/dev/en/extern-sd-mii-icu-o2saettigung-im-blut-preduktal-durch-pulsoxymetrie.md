@@ -1,9 +1,5 @@
 # SD MII ICU Sauerstoffsaettigung Im Blut Preduktal Durch Pulsoxymetrie - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Profiles**](profiles.md)
-* **SD MII ICU Sauerstoffsaettigung Im Blut Preduktal Durch Pulsoxymetrie**
-
 ## SD MII ICU Sauerstoffsaettigung Im Blut Preduktal Durch Pulsoxymetrie
 
 Dieses Profil dient der spezialisierten Abbildung der Sauerstoffsättigung im Blut preduktal durch Pulsoxymetrie in der Akutmedizin.
@@ -18,5 +14,5 @@ How to read: [Reading StructureDefinitions](https://build.fhir.org/ig/FHIR/ig-gu
 
 ### Definitions
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 

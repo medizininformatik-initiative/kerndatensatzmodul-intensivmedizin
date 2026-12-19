@@ -1,9 +1,5 @@
 # Vent Eingestellte Parameter Beatmung - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Vent Eingestellte Parameter Beatmung**
-
 ## Example DeviceMetric: Vent Eingestellte Parameter Beatmung
 
 -------

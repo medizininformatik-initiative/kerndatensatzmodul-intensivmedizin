@@ -1,18 +1,6 @@
 # mii-sp-icu-device-property-type - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-icu-device-property-type**
-
 ## SearchParameter: mii-sp-icu-device-property-type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-device-property-type | *Version*:2027.0.0 |
-| Active as of 2025-02-11 | *Computable Name*:MII_SP_ICU_Device_Property_Type |
-
- 
-Suchparameter für Device.property.type 
 
 
 

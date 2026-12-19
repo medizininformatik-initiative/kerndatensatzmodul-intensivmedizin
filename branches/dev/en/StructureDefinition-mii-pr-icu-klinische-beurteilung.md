@@ -1,18 +1,6 @@
 # MII PR ICU Kategoriale Klinische Beurteilung - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Kategoriale Klinische Beurteilung**
-
 ## Resource Profile: MII PR ICU Kategoriale Klinische Beurteilung ( Abstract Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-klinische-beurteilung | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Klinische_Beurteilung |
-
- 
-Reusable categorical clinical assessment with explicit question, patient, effective time and assessor. Concrete profiles define the clinical question and permitted result values. Observation.status represents the documentation status, not the clinical result. 
 
 Abstract base for categorical clinical assessments. The concrete profile identifies the clinical question and its result value set. Contraindications and current treatment status are separate assessment questions. Observation.status is the documentation status, while valueCodeableConcept carries the clinical result. Record exactly one result or dataAbsentReason, the patient and the effective time. Use performer for the assessor, note for reasoning and workflow-supportingInfo for supporting clinical records.
 
@@ -28,7 +16,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -48,7 +36,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
   "title" : "MII PR ICU Kategoriale Klinische Beurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

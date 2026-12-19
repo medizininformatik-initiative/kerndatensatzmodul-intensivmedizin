@@ -1,18 +1,6 @@
 # MII PR ICU Bilanz Einfuhr Fett - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Bilanz Einfuhr Fett**
-
 ## Resource Profile: MII PR ICU Bilanz Einfuhr Fett ( Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-einfuhr-fett | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Bilanz_Einfuhr_Fett |
-
- 
-Fat intake as an accumulated mass in grams over the documented interval. This is distinct from fat requirements, prescribed targets, energy intake and fat intake rates. 
 
 This draft records **fat intake as an accumulated mass in grams**. Use `effectivePeriod` for the accumulation interval. Only if the interval is unknown, use `effectiveDateTime` for the ascertainment time. `issued` records availability. A quantity and `dataAbsentReason` are mutually exclusive. The amount must be non-negative; rates, energy values and prescribed targets are outside this profile.
 
@@ -35,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -55,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Bilanz Einfuhr Fett",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,18 +1,6 @@
 # MII PR ICU Klinische Beurteilung Parenterale Ernaehrung - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Klinische Beurteilung Parenterale Ernaehrung**
-
 ## Resource Profile: MII PR ICU Klinische Beurteilung Parenterale Ernaehrung ( Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Klinische_Beurteilung_Parenterale_Ernaehrung |
-
- 
-Assessment of whether parenteral nutrition is actually being administered at a specified time or throughout a specified period. Present means administration is in progress; known absent means it was assessed as not in progress. This is not an order, indication or contraindication, and does not replace the underlying administration record. 
 
 This assessment answers whether parenteral nutrition is actually being administered at `effectiveDateTime` or throughout `effectivePeriod`. Present (52101004) means in progress; known absent (2667000) means assessed as not in progress. An order or indication alone does not establish administration. Use `dataAbsentReason` if the status was not assessed or cannot be determined. The assessment does not replace the administration record; supportingInfo can reference underlying clinical documentation.
 
@@ -35,7 +23,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -55,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
   "title" : "MII PR ICU Klinische Beurteilung Parenterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,18 +1,6 @@
 # MII PR ICU MUV Arterieller Blutdruck - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU MUV Arterieller Blutdruck**
-
 ## Resource Profile: MII PR ICU MUV Arterieller Blutdruck 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-arterieller-blutdruck | *Version*:2027.0.0 |
-| Active as of 2026-12-15 | *Computable Name*:MII_PR_ICU_MUV_Arterieller_Blutdruck |
-
- 
-Arterial blood pressure with systolic, diastolic and mean pressure as components, measured invasively or non-invasively. 
 
 This is a pulsatile pressure. In addition to the properties of the generic profile for [Monitoring and vital data](https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-monitoring-und-vitaldaten), the special features described on the page of the profile for [blood pressure (observation)](StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.md) also apply to this. See there for more detailed information regarding explanations of the items or reference of the entries in the FHIR resource to the Logical Model.
 
@@ -25,7 +13,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -44,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-muv-ar
   "name" : "MII_PR_ICU_MUV_Arterieller_Blutdruck",
   "title" : "MII PR ICU MUV Arterieller Blutdruck",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

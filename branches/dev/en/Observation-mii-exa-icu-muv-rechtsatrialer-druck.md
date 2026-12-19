@@ -1,9 +1,5 @@
 # Muv Rechtsatrialer Druck - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Rechtsatrialer Druck**
-
 ## Example Observation: Muv Rechtsatrialer Druck
 
 -------
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Rechtsatrialer Druck](https://simplifier.net/resolve?scope=
 
 **code**: Right atrial pressure (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100
 

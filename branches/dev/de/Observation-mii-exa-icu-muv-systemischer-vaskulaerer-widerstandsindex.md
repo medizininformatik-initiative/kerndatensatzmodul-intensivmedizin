@@ -1,9 +1,5 @@
 # Muv Systemischer Vaskulaerer Widerstandsindex - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Systemischer Vaskulaerer Widerstandsindex**
-
 ## Beispiel Observation: Muv Systemischer Vaskulaerer Widerstandsindex
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [SD MII ICU Systemischer Vaskulaerer Widerstandsindex](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-systemischer-vaskulaerer-widerstandsindex)
+Profil: [SD MII ICU Systemischer Vaskulaerer Widerstandsindex](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-systemischer-vaskulaerer-widerstandsindex)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Systemischer Vaskulaerer Widerstandsindex](https://simplifi
 
 **code**: Systemic vascular Resistance index
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

@@ -1,9 +1,5 @@
 # Score Icdsc - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Score Icdsc**
-
 ## Beispiel Observation: Score Icdsc
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Score ICDSC](StructureDefinition-mii-pr-icu-score-icdsc.md)
+Profil: [MII PR ICU Score ICDSC](StructureDefinition-mii-pr-icu-score-icdsc.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Score ICDSC](StructureDefinition-mii-pr-icu-score-icdsc.md)
 
 **code**: Intensive Care Delirium Screening Checklist score (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-11-18 09:00:00+0100
 

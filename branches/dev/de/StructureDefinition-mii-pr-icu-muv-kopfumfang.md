@@ -1,25 +1,13 @@
 # MII PR ICU MUV Kopfumfang - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU MUV Kopfumfang**
-
 ## Ressourcenprofil: MII PR ICU MUV Kopfumfang 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-kopfumfang | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Kopfumfang |
-
- 
-Head circumference, measured as the largest circumference of the head. 
 
 Dies ist eine Ausprägung des generischen Profils zu [Monitoring und Vitaldaten (Observation)](profiles.md). Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-muv-kopfumfang](Observation-mii-exa-icu-muv-kopfumfang.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-muv-kopfumfang](Observation-mii-exa-icu-muv-kopfumfang.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-kopfumfang.json)
 
@@ -37,24 +25,13 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
 
 #### Terminology Bindings
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
-
-** Summary **
-
-Mandatory: 4 elements(5 nested mandatory elements)
- Must-Support: 35 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
+Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -64,7 +41,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
 
  **Snapshot-AnsichtView** 
 
@@ -72,18 +49,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.ne
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
-
-** Summary **
-
-Mandatory: 4 elements(5 nested mandatory elements)
- Must-Support: 35 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
+Diese Struktur ist abgeleitet von [VitalSignDE_Kopfumfang](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-kopfumfang) 
 
  
 
@@ -102,7 +68,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Kopfumfang",
   "title" : "MII PR ICU MUV Kopfumfang",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

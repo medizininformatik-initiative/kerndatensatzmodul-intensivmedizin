@@ -1,9 +1,5 @@
 # Ect Eingestellte Parameter Ecmo - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Ect Eingestellte Parameter Ecmo**
-
 ## Example DeviceMetric: Ect Eingestellte Parameter Ecmo
 
 -------

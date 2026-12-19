@@ -1,23 +1,11 @@
 # MII PR ICU MUV Body Mass Index - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU MUV Body Mass Index**
-
 ## Ressourcenprofil: MII PR ICU MUV Body Mass Index 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-bmi | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_BMI |
-
- 
-Body mass index (BMI) calculated from body weight and height, expressed in kg/m2. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-muv-bmi](Observation-mii-exa-icu-muv-bmi.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-muv-bmi](Observation-mii-exa-icu-muv-bmi.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-bmi.json)
 
@@ -45,18 +33,6 @@ Diese Struktur ist abgeleitet von [observation-bmi](http://hl7.org/fhir/R4/bmi.h
 
 Diese Struktur ist abgeleitet von [observation-bmi](http://hl7.org/fhir/R4/bmi.html) 
 
-** Summary **
-
-Mandatory: 11 elements(5 nested mandatory elements)
- Must-Support: 28 elements
- Fixed: 4 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -77,18 +53,6 @@ Diese Struktur ist abgeleitet von [observation-bmi](http://hl7.org/fhir/R4/bmi.h
 
 Diese Struktur ist abgeleitet von [observation-bmi](http://hl7.org/fhir/R4/bmi.html) 
 
-** Summary **
-
-Mandatory: 11 elements(5 nested mandatory elements)
- Must-Support: 28 elements
- Fixed: 4 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-muv-bmi.csv), [Excel](../StructureDefinition-mii-pr-icu-muv-bmi.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-muv-bmi.sch) 
@@ -106,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_BMI",
   "title" : "MII PR ICU MUV Body Mass Index",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

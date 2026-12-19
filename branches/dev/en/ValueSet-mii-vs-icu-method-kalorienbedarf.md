@@ -1,18 +1,6 @@
 # MII VS ICU Method Kalorienbedarf - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU Method Kalorienbedarf**
-
 ## ValueSet: MII VS ICU Method Kalorienbedarf 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-method-kalorienbedarf | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_VS_ICU_Method_Kalorienbedarf |
-
- 
-SNOMED CT qualifiers for how daily energy requirement was determined. The codes do not identify particular equations. 
 
  **References** 
 
@@ -41,7 +29,7 @@ SNOMED CT qualifiers for how daily energy requirement was determined. The codes 
   "name" : "MII_VS_ICU_Method_Kalorienbedarf",
   "title" : "MII VS ICU Method Kalorienbedarf",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

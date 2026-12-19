@@ -1,15 +1,6 @@
 # MII VS ICU Component GCS Verbal - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU Component GCS Verbal**
-
 ## ValueSet: MII VS ICU Component GCS Verbal 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-component-gcs-verbal | *Version*:2027.0.0 |
-| Draft as of 2026-07-28 | *Computable Name*:MII_VS_ICU_Component_GCS_Verbal |
 
  **References** 
 

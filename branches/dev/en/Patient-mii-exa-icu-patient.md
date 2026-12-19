@@ -1,9 +1,5 @@
 # Patient - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Patient**
-
 ## Example Patient: Patient
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)
+Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)
 
 -------
 

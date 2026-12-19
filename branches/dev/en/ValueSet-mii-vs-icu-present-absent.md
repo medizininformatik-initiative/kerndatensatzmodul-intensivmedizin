@@ -1,18 +1,6 @@
 # MII VS ICU Present Absent - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU Present Absent**
-
 ## ValueSet: MII VS ICU Present Absent 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/present-absent | *Version*:2027.0.0 |
-| Active as of 2026-12-15 | *Computable Name*:MII_VS_ICU_Present_Absent |
-
- 
-Present or absent findings 
 
  **References** 
 
@@ -43,7 +31,7 @@ Present or absent findings
   "title" : "MII VS ICU Present Absent",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

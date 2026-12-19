@@ -1,9 +1,5 @@
 # Bilanz Kalorienziel Pro Tag - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Bilanz Kalorienziel Pro Tag**
-
 ## Example Observation: Bilanz Kalorienziel Pro Tag
 
 -------
@@ -18,7 +14,7 @@ Profile: [MII PR ICU Kalorienziel pro Tag](StructureDefinition-mii-pr-icu-bilanz
 
 **code**: Calorie Goal in 24h
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-12-02 00:00:00+0100 --> 2026-12-03 00:00:00+0100
 

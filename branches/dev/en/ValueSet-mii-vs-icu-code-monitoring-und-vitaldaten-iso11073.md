@@ -1,18 +1,6 @@
 # MII VS ICU Code Monitoring und Vitaldaten ISO11073 - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU Code Monitoring und Vitaldaten ISO11073**
-
 ## ValueSet: MII VS ICU Code Monitoring und Vitaldaten ISO11073 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-monitoring-und-vitaldaten-iso11073 | *Version*:2027.0.0 |
-| Active as of 2025-02-11 | *Computable Name*:MII_VS_ICU_Code_Monitoring_und_Vitaldaten_ISO11073 |
-
- 
-Dieses ValueSet enthält Codes für Vitaldaten sowie Daten aus dem Patientenmonitoring. 
 
  **References** 
 

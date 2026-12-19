@@ -1,9 +1,5 @@
 # Muv Linksventrikulaer Herzind Durch Indikatorverduen - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Linksventrikulaer Herzind Durch Indikatorverduen**
-
 ## Beispiel Observation: Muv Linksventrikulaer Herzind Durch Indikatorverduen
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [SD MII ICU Linksventrikulaerer Herzindex durch Indikatorverduennung](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung)
+Profil: [SD MII ICU Linksventrikulaerer Herzindex durch Indikatorverduennung](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Linksventrikulaerer Herzindex durch Indikatorverduennung](h
 
 **code**: Left ventricular Cardiac index by Indicator dilution
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

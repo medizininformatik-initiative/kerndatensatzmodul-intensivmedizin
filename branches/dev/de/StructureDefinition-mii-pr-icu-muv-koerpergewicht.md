@@ -1,25 +1,13 @@
 # MII PR ICU MUV Koerpergewicht - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU MUV Koerpergewicht**
-
 ## Ressourcenprofil: MII PR ICU MUV Koerpergewicht 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerpergewicht | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_MUV_Koerpergewicht |
-
- 
-Body weight of the patient. 
 
 Dies ist eine Ausprägung des generischen Profils zu [Monitoring und Vitaldaten (Observation)](profiles.md). Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-muv-koerpergewicht](Observation-mii-exa-icu-muv-koerpergewicht.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-muv-koerpergewicht](Observation-mii-exa-icu-muv-koerpergewicht.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-muv-koerpergewicht.json)
 
@@ -37,7 +25,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
 
 #### Constraints
 
@@ -45,20 +33,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifie
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
-
-** Summary **
-
-Mandatory: 5 elements(6 nested mandatory elements)
- Must-Support: 40 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-* The element 1 is sliced based on the value of Observation.effective[x]
+Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
 
  **Schlüsselelemente-Ansicht** 
 
@@ -68,7 +43,7 @@ This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.h
 
  **Differential-Ansicht** 
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
+Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
 
 #### Constraints
 
@@ -78,20 +53,7 @@ Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifie
 
 #### Constraints
 
-Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
-
-** Summary **
-
-Mandatory: 5 elements(6 nested mandatory elements)
- Must-Support: 40 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-* The element 1 is sliced based on the value of Observation.effective[x]
+Diese Struktur ist abgeleitet von [VitalSignDE_Koerpergewicht](https://simplifier.net/resolve?scope=de.basisprofil.r4@1.6.0&amp;canonical=http://fhir.de/StructureDefinition/observation-de-vitalsign-koerpergewicht) 
 
  
 
@@ -110,7 +72,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Koerpergewicht",
   "title" : "MII PR ICU MUV Koerpergewicht",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

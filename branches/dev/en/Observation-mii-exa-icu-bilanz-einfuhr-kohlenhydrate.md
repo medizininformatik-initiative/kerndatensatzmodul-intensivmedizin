@@ -1,9 +1,5 @@
 # Bilanz Einfuhr Kohlenhydrate - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Bilanz Einfuhr Kohlenhydrate**
-
 ## Example Observation: Bilanz Einfuhr Kohlenhydrate
 
 -------

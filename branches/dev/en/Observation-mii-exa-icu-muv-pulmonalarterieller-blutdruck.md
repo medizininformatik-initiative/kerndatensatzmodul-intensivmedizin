@@ -1,9 +1,5 @@
 # Muv Pulmonalarterieller Blutdruck - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Pulmonalarterieller Blutdruck**
-
 ## Example Observation: Muv Pulmonalarterieller Blutdruck
 
 -------
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Pulmonalarterieller Blutdruck](https://simplifier.net/resol
 
 **code**: Blood pressure (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100
 

@@ -1,9 +1,5 @@
 # Muv Kohlendioxid Produktion - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Kohlendioxid Produktion**
-
 ## Beispiel Observation: Muv Kohlendioxid Produktion
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU MUV Kohlendioxid Produktion](StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.md)
+Profil: [MII PR ICU MUV Kohlendioxid Produktion](StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU MUV Kohlendioxid Produktion](StructureDefinition-mii-pr-icu
 
 **code**: Carbon dioxide production (VCO2) in Respiratory system
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-01-01 09:00:00+0100 --> 2026-01-01 09:30:00+0100
 

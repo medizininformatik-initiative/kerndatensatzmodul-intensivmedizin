@@ -1,22 +1,14 @@
 # Home - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Home**
-
 ## Home
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ImplementationGuide/mii-ig-icu | *Version*:2027.0.0 |
-| Draft as of 2026-09-15 | *Computable Name*:MII_IG_ICU |
 
 This specification describes the FHIR representation of the core dataset module 'Intensive Care Medicine' of the Medical Informatics Initiative. The use cases of the module and the associated FHIR profiles and terminology resources are described below.
 
-## Impressum
+### Impressum
 
 This guideline has been created as part of the Medical Informatics Initiative and is subject to the governance process of the Interoperability Forum and the Technical Committees of HL7 Germany e.V.
 
-## Contact person
+### Contact person
 
 * Felix Erdfelder
 * Margaux Gatrio
@@ -27,7 +19,7 @@ This guideline has been created as part of the Medical Informatics Initiative an
 Questions about this publication can be asked at any time at [https://chat.fhir.org](https://chat.fhir.org) in the 'german/mi-initiative' stream. 
  Comments and criticism are always welcome in the form of 'issues' in the Simplifier project.
 
-## Authors (in alphabetic order)
+### Authors (in alphabetic order)
 
 * Felix Erdfelder
 * Margaux Gatrio
@@ -37,14 +29,14 @@ Questions about this publication can be asked at any time at [https://chat.fhir.
 * Tim Steinbach
 * Alexander Zautke
 
-## Ex-Authors (in alphabetic order)
+### Ex-Authors (in alphabetic order)
 
 * Berke Dincel
 * Ludwig C. Hinske
 * Larissa Neumann
 * Lily Wissing
 
-## Copyright, Instructions for us
+### Copyright, Instructions for us
 
 Copyright © 2019: TMF e. V., Charlottenstraße 42, 10117 Berlin
 
@@ -54,7 +46,7 @@ For the rights of use of the underlying FHIR technology, see the FHIR Basis Spec
 
 Some of the code systems used are published and maintained by other organisations. The copyright of the publishers listed there applies.
 
-## Disclaimer
+### Disclaimer
 
 The content of this document is public. Please note that parts of this document are based on FHIR Version R4, which is copyrighted by HL7 International.
 
@@ -70,13 +62,13 @@ At least one generic profile is provided for each data type to accommodate data 
 
 The profiling also covers the underlying procedures (applications of extracorporeal procedures, ventilation and measurement procedures), the devices involved and their firmware and configuration versions.
 
-### Monitoring and vital data
+#### Monitoring and vital data
 
 Monitoring or vital data includes data such as: Blood pressure (arterial, central venous, pulmonary arterial, ventricular, arterial…), heart rate, temperature, haemodynamic monitoring (cardiac output per time period, cardiac output, systemic and pulmonary vascular resistance, etc.), pre- and post-ductal pulse oximetric oxygen saturation, etc.
 
 The established monitoring and vital data profiles were transferred to ISiK in version 2025.0.0 and have been maintained there in close cooperation ever since. The normative source is the current version of the [ISiK ICU guide](https://gemspec.gematik.de/ig/fhir/isik/icu/latest/index.html). For readability, these profiles are also included in this guide.
 
-### Parameters of extracorporeal procedures
+#### Parameters of extracorporeal procedures
 
 Parameters of extracorporeal procedures (extracorporeal membrane oxygenation, haemofiltration, dialysis, apharesis …) include data such as: Blood flow, gas flow, dialysate flow, venous and arterial pressure etc.. Accesses are not yet part of the development stage 2 profiled here and are to be modelled in separate specific profiles in the future.
 
@@ -93,13 +85,13 @@ We distinguish between two types of measured and set values (see figure above):
 1. The device that collected the measured value/for which a value was set is known. It corresponds to the resources with * (i.e. "set value*" and "device*"). In this case, the physical device is known. There is therefore at least one DeviceMetric (as part of the higher-level procedure) to which all (or the applicable) observations refer. This DeviceMetric then contains (in addition to measured/set) a reference to the device that generates the measured values or where a value was set.
 1. The device is not known or should not be modelled. It corresponds to the resources with ** (i.e. "set value** " and "device**"). In this case, the physical device is not known. Observations each point to a generic resource for set value or measured value. These two can in turn refer to a generic device. The DeviceMetrics indicate that the observation is a set or measured value as part of an extracorporeal procedure (see Procedure.category = Observation.category = DeviceMetric.type), the Device indicates that it is an ECMO device, for example. In this case, these same three FHIR resources can be used to annotate all values measured or set in the context of ECMOs.
 
-### Ventilation values
+#### Ventilation values
 
 Ventilation values include data such as ventilation mode, plateau pressure, end-expiratory pressure, support pressure, compliance, inspiratory oxygen fraction (FiO2), end-expiratory CO2 partial pressure, tidal volume, spontaneous and mechanical respiratory rate, etc.. Airways and accesses are not yet part of the development stage 2 profiled here and are to be modelled in separate specific profiles in the future.
 
 Ventilation values are profiled analogue to parameters of extracorporeal procedures.
 
-### Semantic annotation
+#### Semantic annotation
 
 The semantic annotation references at least one primary code of the LOINC and/or SNOMED CT terminologies. Furthermore, a semantic annotation in accordance with ISO/IEEE 11073-10101 is added whenever possible to enable interoperability with medical device and medical product communication. Attention is also paid to semantic interoperability with the AKTIN data set.
 

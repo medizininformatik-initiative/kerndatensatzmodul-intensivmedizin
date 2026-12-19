@@ -1,9 +1,5 @@
 # Bilanz Abnahme Haemofiltration Einzelmesswerte - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Abnahme Haemofiltration Einzelmesswerte**
-
 ## Beispiel Observation: Bilanz Abnahme Haemofiltration Einzelmesswerte
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte)
+Profil: [MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte](https://sim
 
 **code**: Ultrafiltrate fluid loss (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

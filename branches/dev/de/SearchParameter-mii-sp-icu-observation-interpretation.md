@@ -1,18 +1,6 @@
 # mii-sp-icu-observation-interpretation - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-icu-observation-interpretation**
-
 ## SearchParameter: mii-sp-icu-observation-interpretation 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-observation-interpretation | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_SP_ICU_Observation_Interpretation |
-
- 
-Suchparameter für Observation.interpretation 
 
 
 

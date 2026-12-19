@@ -1,15 +1,6 @@
 # MII VS ICU DeviceMetric extrakorporale Verfahren - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU DeviceMetric extrakorporale Verfahren**
-
 ## ValueSet: MII VS ICU DeviceMetric extrakorporale Verfahren 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-devicemetric-extrakorporale-verfahren | *Version*:2027.0.0 |
-| Active as of 2025-02-11 | *Computable Name*:MII_VS_ICU_DeviceMetric_extrakorporale_Verfahren |
 
  **References** 
 

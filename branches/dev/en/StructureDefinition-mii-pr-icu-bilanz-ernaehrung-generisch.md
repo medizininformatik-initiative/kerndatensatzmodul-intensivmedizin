@@ -1,18 +1,6 @@
 # MII PR ICU Bilanz Ernährung Generisch - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Bilanz Ernährung Generisch**
-
 ## Resource Profile: MII PR ICU Bilanz Ernährung Generisch ( Abstract Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Bilanz_Ernaehrung_Generisch |
-
- 
-Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts. 
 
 Abstract base for quantitative nutritional intake observations. Concrete profiles specify nutrient/energy, codes, unit and amount-versus-rate semantics. The identity-code value set is extensible. This base has no fluid-balance codes, fixed category or millilitre constraint. Patient, effective time, coding version and complete quantities are required; either a quantity or dataAbsentReason must be present. Periods require start and end. Performer retains all standard FHIR reference types.
 
@@ -24,7 +12,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -44,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Bilanz Ernährung Generisch",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

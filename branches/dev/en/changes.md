@@ -1,13 +1,10 @@
 # Changelog - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Changelog**
-
 ## Changelog
 
 All changes are listed here.
 
-## Changes in 2027.0.0-ballot
+### Changes in 2027.0.0-ballot
 
 * **`BREAKING`** Score-family coding completeness (NRA-485 / NRA-1241): each supplied clinical Coding requires system, code and version, including interpretation, absence reasons and component fields. Both category slices declare system and code explicitly. Optional concepts remain optional and text-only concepts remain allowed where other rules permit them. Conditional invariants preserve numeric value[x] alternatives; displays remain optional without fixed text or editions. Partial codings previously accepted by a score profile may now fail validation ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
 * `feat` Publish seven Jira AP3-approved ICU profiles without DGAI measurement codes as active: FPS-R, NRS, VAS, birth weight, birth length, indirect-calorimetry energy expenditure and VCO2. Retain the required score/monitoring bases in releases; all DGAI-coded profiles and the DGAI CodeSystem remain draft. This is done without changing instance constraints or introducing new SHALL support obligations. Other drafts remain drafts; see the [approval mapping and exceptions](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/blob/change/activate-ap3-approved-profiles/docs/reports/ap3-profile-activation-2026-12-15.md) ([#222](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222)).
@@ -55,16 +52,16 @@ Ballot release — first formal publication of this module through the HL7 IG Pu
 * `fix` The Score base now supplies coding-level system patterns for its `pattern:$this` discriminator. GCS and Wong-Baker-FACES permit `dataAbsentReason` instead of a total; value and absence reason remain mutually exclusive. The GCS example now contains a numeric total and the expected score unit.
 * `fix` The extracorporeal-parameter IEEE 11073 ValueSet now uses its own `...-iso11073` canonical instead of colliding with the LOINC ValueSet. Its generic extensible binding covers the IEEE 11073 nomenclature; specialised profiles select appropriate metrics. References intended for IEEE must use the corrected canonical; the LOINC canonical is unchanged.
 
-### Known issues
+#### Known issues
 
 * The QA report still lists a substantial number of errors. **All of them are triaged and none is a content defect of this module** — the dominant causes are an IG-Publisher bug in batch terminology validation (upstream fix pending: [org.hl7.fhir.core#2460](https://github.com/hapifhir/org.hl7.fhir.core/pull/2460)), display texts pinned in profile patterns that differ from the official terminology displays ([#79](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/79)), and terminology-server semantics for version-stamped SNOMED CT codings ([#83](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/83)). Full breakdown: **Examples** page, section "Known validation issues".
 * Two profile design conflicts are under discussion: the respiratory-rate/ECT-pressure category bindings versus the inherited FHIR core `vital-signs` requirement, and the body-site temperature codes versus `ISiKKernTempSctVS` (ISiK 6.0.0).
 * `full-ig.zip` is not offered on the Downloads page — the archive exceeds GitHub's 100 MB file limit.
 * The package has not been published to Simplifier yet; use the `package.tgz` of this publication in the meantime.
 
-## Changes in 2026.0.0
+### Changes in 2026.0.0
 
-### ⚠️ Breaking Changes
+#### ⚠️ Breaking Changes
 
 These changes may require adjustments to the structure of implementations:
 
@@ -77,31 +74,31 @@ Neue Version nach der Ballotierung
 * `fix` Correction of minor errors - gematik
 * `fix` Adjustment of the Naming convention
 
-## Changes in 2025.0.4
+### Changes in 2025.0.4
 
 * `fix` "Kopfunmfang": Slice ersetzt durch fixed Value
 * `fix` VS Category-Fixed removed
 
-## Changes in 2025.0.2
+### Changes in 2025.0.2
 
 * Adjustment/Consistent formatting of used ValueSets
 * Category code system for "Bilanzen" corrected
 
-## Changes in 2025.0.1
+### Changes in 2025.0.1
 
 * Dependency on base profiles in version 1.5.1
 
-## Änderungen in 2025.0.0
+### Änderungen in 2025.0.0
 
 * KDS-ICU vital signs incorporated into ISIK 4
 * Ventilation procedures updated to the current SNOMED CT version
 * Profiling of fundamental "Bilanzfaktoren"
 
-## Changes in 2024.0.0-alpha2
+### Changes in 2024.0.0-alpha2
 
 * Updated valueset for ventilation codes.
 
-## Changes in 2024.0.0-alpha1
+### Changes in 2024.0.0-alpha1
 
 * Alpha release for ISIK4. Only monitoring and vital signs are recommended for use.
 

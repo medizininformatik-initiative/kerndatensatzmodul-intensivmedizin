@@ -1,23 +1,11 @@
 # MII PR ICU Score Visuelle Analogskala - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Score Visuelle Analogskala**
-
 ## Ressourcenprofil: MII PR ICU Score Visuelle Analogskala 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-visuelle-analogskala | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Score_Visuelle_Analogskala |
-
- 
-Erfassung der globalen Schmerzintensitaet mittels Visueller Analogskala (VAS). Der Messwert wird in Millimeter (mm) auf einer 100 mm langen Skala dokumentiert. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-score-visuelle-analogskala](Observation-mii-exa-icu-score-visuelle-analogskala.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-score-visuelle-analogskala](Observation-mii-exa-icu-score-visuelle-analogskala.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-score-visuelle-analogskala.json)
 
@@ -45,11 +33,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-icu-score.md) 
 
-** Summary **
-
-Mandatory: 2 elements(4 nested mandatory elements)
- Prohibited: 1 element
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -70,11 +53,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Score](StructureDefinition-mii-pr-icu-score.md) 
 
-** Summary **
-
-Mandatory: 2 elements(4 nested mandatory elements)
- Prohibited: 1 element
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-score-visuelle-analogskala.csv), [Excel](../StructureDefinition-mii-pr-icu-score-visuelle-analogskala.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-score-visuelle-analogskala.sch) 
@@ -92,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_Visuelle_Analogskala",
   "title" : "MII PR ICU Score Visuelle Analogskala",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

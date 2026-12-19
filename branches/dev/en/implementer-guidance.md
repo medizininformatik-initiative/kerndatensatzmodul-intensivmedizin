@@ -1,9 +1,5 @@
 # Guidance for Implementers - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Guidance for Implementers**
-
 ## Guidance for Implementers
 
 ### Compatibility

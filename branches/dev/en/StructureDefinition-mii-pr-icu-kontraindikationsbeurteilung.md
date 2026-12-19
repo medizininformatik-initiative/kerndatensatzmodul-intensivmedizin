@@ -1,18 +1,6 @@
 # MII PR ICU Kontraindikationsbeurteilung - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII PR ICU Kontraindikationsbeurteilung**
-
 ## Resource Profile: MII PR ICU Kontraindikationsbeurteilung ( Abstract Experimental ) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-kontraindikationsbeurteilung | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_PR_ICU_Kontraindikationsbeurteilung |
-
- 
-Assessment of the presence or absence of contraindications to one specified intervention. The assessment code identifies the intervention. The result does not itself state whether treatment was performed or whether a contraindication is absolute or relative. 
 
 The DGAI assessment code identifies the intervention. Present (52101004) means at least one contraindication was identified; known absent (2667000) means contraindications were assessed as absent. Neither missing documentation nor a missing assessment is a negative result: use dataAbsentReason. The result does not classify a contraindication as absolute or relative, and does not itself record a decision to withhold treatment. Record reasoning in note and reference coded diagnoses or findings with workflow-supportingInfo. Reassess when the clinical situation changes; effective[x] is the clinical assessment time, issued is documentation time.
 
@@ -24,7 +12,7 @@ You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir
 
 ### Formal Views of Profile Content
 
- [Description of Profiles, Differentials, Snapshots, and their representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
+ [Description Differentials, Snapshots, and other representations](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#structure-definitions). 
 
  
 
@@ -44,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-kontra
   "title" : "MII PR ICU Kontraindikationsbeurteilung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

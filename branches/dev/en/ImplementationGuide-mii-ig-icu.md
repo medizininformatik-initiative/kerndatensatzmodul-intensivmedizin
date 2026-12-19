@@ -1,8 +1,5 @@
 # MII ImplementationGuide Resource - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **MII ImplementationGuide Resource**
-
 ## MII ImplementationGuide Resource
 
 This ImplementationGuide resource defines the technical details of this publication, including dependencies and publishing parameters.
@@ -17,6 +14,7 @@ This is an R4 IG. None of the features it uses are changed in R4B, so it can be 
 ### IG Dependencies
 
 This IG contains the following dependencies on other IGs.
+
 
 
 
@@ -319,633 +317,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2023+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ballot"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-data"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/data"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "version-comparison"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2027.0.0-ballot"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-icu-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/modul-icu/CapabilityStatement/metadata"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/LogicalModel/Intensivmedizin"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-mittlerem-expiratorischem-gasfluss"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungsvolumen-pro-minute-maschineller-beatmung"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-spontanes-mechanisches-atemzugvolumen-waehrend-beatmung"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-beatmung"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-blutdruck"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-extrakorporale-verfahren"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-bodysite-observation-monitoring-und-vitaldaten"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/cam-icu-result"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-observation-extrakorporale-verfahren-loinc"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -953,7 +324,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1321,7 +692,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
@@ -1332,11 +703,33 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     {
       "extension" : [{
         "url" : "code",
-        "valueCode" : "path-liquid"
+        "valueCode" : "path-liquid-template"
       },
       {
         "url" : "value",
         "valueString" : "input/liquid"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "input/images-source"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "path-image-source"
+      },
+      {
+        "url" : "value",
+        "valueString" : "template/images-source"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -6694,10 +6087,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : true
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -6715,10 +6104,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -6737,10 +6122,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -6758,10 +6139,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -6780,10 +6157,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -6803,10 +6176,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -6825,10 +6194,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -6846,704 +6211,392 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz.html",
           "title" : "MII PR ICU Bilanz",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-blutverlust.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-blutverlust.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Blutverlust",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Drainage Generisch",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-magensonde.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-magensonde.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Magensonde",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-op-drainage.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-op-drainage.html",
           "title" : "MII PR ICU Bilanz Ausfuhr OP Drainage",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Pankreasdrainage",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-stuhlgang.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-stuhlgang.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Stuhlgang",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-urin.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-urin.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Urin",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-wunddrainage.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-ausfuhr-wunddrainage.html",
           "title" : "MII PR ICU Bilanz Ausfuhr Wunddrainage",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-abgepumpte-muttermilch.html",
           "title" : "MII PR ICU Bilanz Einfuhr Abgepumpte Muttermilch",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.html",
           "title" : "MII PR ICU Bilanz Einfuhr Enterale Fluessigkeit",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.html",
           "title" : "MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-muttermilch.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-muttermilch.html",
           "title" : "MII PR ICU Bilanz Einfuhr Muttermilch",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit.html",
           "title" : "MII PR ICU Bilanz Einfuhr Orale Fluessigkeit",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-saeuglingsnahrung.html",
           "title" : "MII PR ICU Bilanz Einfuhr Saeuglingsnahrung",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-einfuhr-spendermilch.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-einfuhr-spendermilch.html",
           "title" : "MII PR ICU Bilanz Einfuhr Spendermilch",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.html",
           "title" : "MII PR ICU Bilanz Tagesbilanz Fluessigkeit",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html",
           "title" : "MII PR ICU MUV zerebraler Perfusionsdruck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-score-rass.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-score-rass.html",
           "title" : "MII PR ICU Score RASS",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-untersuchung-pupillenbefund.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-untersuchung-pupillenbefund.html",
           "title" : "MII PR ICU Untersuchung Pupillenbefund",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-untersuchung-pupillenform.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-untersuchung-pupillenform.html",
           "title" : "MII PR ICU Untersuchung Pupillenform",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-untersuchung-pupillengroesse.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-untersuchung-pupillengroesse.html",
           "title" : "MII PR ICU Untersuchung Pupillengroesse",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html",
           "title" : "MII PR ICU Untersuchung Pupillenlichtreaktion Direkt",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html",
           "title" : "MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-mii-pr-icu-untersuchung-pupillensymmetrie.html"
-          }],
           "nameUrl" : "extern-mii-pr-icu-untersuchung-pupillensymmetrie.html",
           "title" : "MII PR ICU Untersuchung Pupillensymmetrie",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-herzzeitvolumen.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-herzzeitvolumen.html",
           "title" : "SD MII ICU Herzzeitvolumen",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-ideales-koerpergewicht.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-ideales-koerpergewicht.html",
           "title" : "SD MII ICU Ideales Koerpergewicht",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-intrakranieller-druck-icp.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-intrakranieller-druck-icp.html",
           "title" : "SD MII ICU Intrakranieller Druck ICP",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpergewicht-percentil-altersabhaengig.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpergewicht-percentil-altersabhaengig.html",
           "title" : "SD MII ICU Koerpergewicht Percentil Altersabhaengig",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpergroesse-percentil-altersabhaengig.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpergroesse-percentil-altersabhaengig.html",
           "title" : "SD MII ICU Koerpergroesse Percentil",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerperkerntemperatur-stirn.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerperkerntemperatur-stirn.html",
           "title" : "SD MII ICU Koerperkerntemperatur Stirn",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-achsel.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-achsel.html",
           "title" : "SD MII ICU Koerpertemperatur Achsel",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-atemwege.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-atemwege.html",
           "title" : "SD MII ICU Koerpertemperatur Atemwege",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-blut.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-blut.html",
           "title" : "SD MII ICU Koerpertemperatur Blut",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-brust.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-brust.html",
           "title" : "SD MII ICU Koerpertemperatur Brust",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-brustwirbelsaeule.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-brustwirbelsaeule.html",
           "title" : "SD MII ICU Koerpertemperatur Brustwirbelsaeule",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-gelenk.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-gelenk.html",
           "title" : "SD MII ICU Koerpertemperatur Gelenk",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-generisch.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-generisch.html",
           "title" : "SD MII ICU Koerpertemperatur Generisch",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-halswirbelsaeule.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-halswirbelsaeule.html",
           "title" : "SD MII ICU Koerpertemperatur Halswirbelsaeule",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-harnblase.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-harnblase.html",
           "title" : "SD MII ICU Koerpertemperatur Harnblase",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-kern.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-kern.html",
           "title" : "SD MII ICU Koerpertemperatur Kern",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-leiste.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-leiste.html",
           "title" : "SD MII ICU Koerpertemperatur Leiste",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-lendenwirbelsaeule.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-lendenwirbelsaeule.html",
           "title" : "SD MII ICU Koerpertemperatur Lendenwirbelsaeule",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-myokard.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-myokard.html",
           "title" : "SD MII ICU Koerpertemperatur Myokard",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-nasal.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-nasal.html",
           "title" : "SD MII ICU Koerpertemperatur nasal",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-nasen-rachen-raum.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-nasen-rachen-raum.html",
           "title" : "SD MII ICU Koerpertemperatur Nasen-Rachen-Raum",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-rektal.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-rektal.html",
           "title" : "SD MII ICU Koerpertemperatur rektal",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-speiseroehre.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-speiseroehre.html",
           "title" : "SD MII ICU Koerpertemperatur Speiseroehre",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-stirn.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-stirn.html",
           "title" : "SD MII ICU Koerpertemperatur Stirn",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-trommelfell.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-trommelfell.html",
           "title" : "SD MII ICU Koerpertemperatur Trommelfell",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-unter-der-zunge.html",
           "title" : "SD MII ICU Koerpertemperatur unter der Zunge",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-koerpertemperatur-vaginal.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-koerpertemperatur-vaginal.html",
           "title" : "SD MII ICU Koerpertemperatur vaginal",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksatrialer-druck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksatrialer-druck.html",
           "title" : "SD MII ICU Linksatrialer Druck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventri-herzindex-durch-indikatorverduennung.html",
           "title" : "SD MII ICU Linksventrikulaerer Herzindex durch Indikatorverduennung",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung.html",
           "title" : "SD MII ICU Linksventrikulaeres Schlagvolumen Durch Indikatorverduennung",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventri-schlagvolumenindex-durch-indikatorverd.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventri-schlagvolumenindex-durch-indikatorverd.html",
           "title" : "SD MII ICU Linksventrikulaerer Schlagvolumenindex Durch Indikatorverduennung",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventrikulaerer-druck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventrikulaerer-druck.html",
           "title" : "SD MII ICU Linksventrikulaerer Druck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventrikulaerer-herzindex.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventrikulaerer-herzindex.html",
           "title" : "SD MII ICU Linksventrikulaerer Herzindex",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventrikulaeres-schlagvolumen.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventrikulaeres-schlagvolumen.html",
           "title" : "SD MII ICU Linksventrikulaeres Schlagvolumen",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-linksventrikulaeres-schlagvolumenindex.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-linksventrikulaeres-schlagvolumenindex.html",
           "title" : "SD MII ICU Linksventrikulaeres Schlagvolumenindex",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-lv-herzzeitvolumen-durch-indikator.html",
           "title" : "SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-monitoring-und-vitaldaten.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-monitoring-und-vitaldaten.html",
           "title" : "SD MII ICU Monitoring und Vitaldaten",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-o2saettigung-im-arteriellen-blut-durch-pulsoxymetrie.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-o2saettigung-im-arteriellen-blut-durch-pulsoxymetrie.html",
           "title" : "SD MII ICU Sauerstoffsaettigung Im Arteriellen Blut Durch Pulsoxymetrie",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-o2saettigung-im-blut-postduktal-durch-pulsoxymetrie.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-o2saettigung-im-blut-postduktal-durch-pulsoxymetrie.html",
           "title" : "SD MII ICU Sauerstoffsaettigung Im Blut Postduktal Durch Pulsoxymetrie",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-o2saettigung-im-blut-preduktal-durch-pulsoxymetrie.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-o2saettigung-im-blut-preduktal-durch-pulsoxymetrie.html",
           "title" : "SD MII ICU Sauerstoffsaettigung Im Blut Preduktal Durch Pulsoxymetrie",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-pulmonalarterieller-blutdruck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-pulmonalarterieller-blutdruck.html",
           "title" : "SD MII ICU Pulmonalarterieller Blutdruck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-pulmonalarterieller-wedge-druck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-pulmonalarterieller-wedge-druck.html",
           "title" : "SD MII ICU Pulmonalarterieller Wedge Druck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-pulmonalvaskulaerer-widerstandsindex.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-pulmonalvaskulaerer-widerstandsindex.html",
           "title" : "SD MII ICU Pulmonalvaskulaerer Widerstandsindex",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-puls.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-puls.html",
           "title" : "SD MII ICU Puls",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-rechtsatrialer-druck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-rechtsatrialer-druck.html",
           "title" : "SD MII ICU Rechtsatrialer Druck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-rechtsventrikulaerer-druck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-rechtsventrikulaerer-druck.html",
           "title" : "SD MII ICU Rechtsventrikulaerer Druck",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-sonstige-pulsatile-druecke-generisch.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-sonstige-pulsatile-druecke-generisch.html",
           "title" : "SD MII ICU Sonstige pulsatile Druecke Generisch",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-systemischer-vaskulaerer-widerstandsindex.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-systemischer-vaskulaerer-widerstandsindex.html",
           "title" : "SD MII ICU Systemischer Vaskulaerer Widerstandsindex",
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "extern-sd-mii-icu-zentralvenoeser-blutdruck.html"
-          }],
           "nameUrl" : "extern-sd-mii-icu-zentralvenoeser-blutdruck.html",
           "title" : "SD MII ICU Zentralvenoeser Blutdruck",
           "generation" : "markdown"
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -7562,10 +6615,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "search-parameters.html"
-        }],
         "nameUrl" : "search-parameters.html",
         "title" : "Search Parameters",
         "_title" : {
@@ -7584,10 +6633,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -7606,10 +6651,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "value-sets.html"
-        }],
         "nameUrl" : "value-sets.html",
         "title" : "Value Sets",
         "_title" : {
@@ -7628,10 +6669,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -7650,10 +6687,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -7672,10 +6705,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -7694,10 +6723,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -7716,10 +6741,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-icu.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-icu.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -7738,10 +6759,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {
@@ -7818,7 +6835,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "code" : "path-pages",
-      "value" : "template/config"
+      "value" : "input/assets"
     },
     {
       "code" : "path-pages",

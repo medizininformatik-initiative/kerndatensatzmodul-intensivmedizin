@@ -1,9 +1,5 @@
 # Bilanz Einfuhr Fluessigkeit Gesamt - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Bilanz Einfuhr Fluessigkeit Gesamt**
-
 ## Example Observation: Bilanz Einfuhr Fluessigkeit Gesamt
 
 -------
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Bilanz Einfuhr Fluessigkeit Gesamt](https://simplifier.net/
 
 **code**: Total fluid input (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

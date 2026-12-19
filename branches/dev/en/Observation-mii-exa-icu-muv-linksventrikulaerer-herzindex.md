@@ -1,9 +1,5 @@
 # Muv Linksventrikulaerer Herzindex - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Linksventrikulaerer Herzindex**
-
 ## Example Observation: Muv Linksventrikulaerer Herzindex
 
 -------
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Linksventrikulaerer Herzindex](https://simplifier.net/resol
 
 **code**: Left ventricular Cardiac index
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

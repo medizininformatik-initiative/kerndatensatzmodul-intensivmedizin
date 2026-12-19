@@ -1,9 +1,5 @@
 # Bilanz Ausfuhr Fluessigkeit Gesamt - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Ausfuhr Fluessigkeit Gesamt**
-
 ## Beispiel Observation: Bilanz Ausfuhr Fluessigkeit Gesamt
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt)
+Profil: [MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt](https://simplifier.net/
 
 **code**: Total fluid loss
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

@@ -1,9 +1,5 @@
 # Muv Geburtsgewicht - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Geburtsgewicht**
-
 ## Beispiel Observation: Muv Geburtsgewicht
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU MUV Geburtsgewicht](StructureDefinition-mii-pr-icu-muv-geburtsgewicht.md)
+Profil: [MII PR ICU MUV Geburtsgewicht](StructureDefinition-mii-pr-icu-muv-geburtsgewicht.md)
 
 **status**: Final
 

@@ -1,22 +1,10 @@
 # MII PR ICU Bilanz Kalorienbedarf pro Tag - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Bilanz Kalorienbedarf pro Tag**
-
 ## Ressourcenprofil: MII PR ICU Bilanz Kalorienbedarf pro Tag 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-kalorienbedarf-pro-tag | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Bilanz_Kalorienbedarf_Pro_Tag |
-
- 
-Estimated daily energy requirement. This is distinct from measured calorie intake, measured energy expenditure and a prescribed nutrition target. 
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-bilanz-kalorienbedarf-pro-tag](Observation-mii-exa-icu-bilanz-kalorienbedarf-pro-tag.md)
+* Examples for this Profil: [Observation/mii-exa-icu-bilanz-kalorienbedarf-pro-tag](Observation-mii-exa-icu-bilanz-kalorienbedarf-pro-tag.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.json)
 
@@ -44,17 +32,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 13 elements(1 nested mandatory element)
- Must-Support: 21 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -75,17 +52,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 13 elements(1 nested mandatory element)
- Must-Support: 21 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.code.coding (Closed)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.csv), [Excel](../StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.sch) 
@@ -103,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "name" : "MII_PR_ICU_Bilanz_Kalorienbedarf_Pro_Tag",
   "title" : "MII PR ICU Bilanz Kalorienbedarf pro Tag",
   "status" : "draft",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

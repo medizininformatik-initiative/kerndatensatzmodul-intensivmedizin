@@ -1,9 +1,5 @@
 # Muv Linksventri Herzzeitvolumen Durch Indikatorverd - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Linksventri Herzzeitvolumen Durch Indikatorverd**
-
 ## Beispiel Observation: Muv Linksventri Herzzeitvolumen Durch Indikatorverd
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventri-herzzeitvolumen-durch-indikatorverd)
+Profil: [SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduennung](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventri-herzzeitvolumen-durch-indikatorverd)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Linksventrikulaeres Herzzeitvolumen Durch Indikatorverduenn
 
 **code**: Left ventricular Cardiac output by Indicator dilution
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

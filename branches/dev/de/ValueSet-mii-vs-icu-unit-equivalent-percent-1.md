@@ -1,18 +1,6 @@
 # MII VS ICU Unit equivalent percent 1 - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Unit equivalent percent 1**
-
 ## ValueSet: MII VS ICU Unit equivalent percent 1 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1 | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_VS_ICU_Unit_equivalent_percent_1 |
-
- 
-Dieses ValueSet enthält äquivalente Codes für Prozent und 1. 
 
  **References** 
 

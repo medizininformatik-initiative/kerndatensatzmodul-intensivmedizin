@@ -1,8 +1,5 @@
 # Search Parameters - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Search Parameters**
-
 ## Search Parameters
 
 ### Search Parameters

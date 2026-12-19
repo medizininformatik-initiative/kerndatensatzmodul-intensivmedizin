@@ -1,9 +1,5 @@
 # Score Gcs - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Score Gcs**
-
 ## Beispiel Observation: Score Gcs
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Score GCS](StructureDefinition-mii-pr-icu-score-gcs.md)
+Profil: [MII PR ICU Score GCS](StructureDefinition-mii-pr-icu-score-gcs.md)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Score GCS](StructureDefinition-mii-pr-icu-score-gcs.md)
 
 **code**: Glasgow coma score (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2021-12-06 00:52:00+0100
 

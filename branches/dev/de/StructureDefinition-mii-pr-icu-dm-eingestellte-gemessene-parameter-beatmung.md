@@ -1,18 +1,6 @@
 # MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung**
-
 ## Ressourcenprofil: MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung | *Version*:2027.0.0 |
-| Active Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Devicemetric_Eingestellte_Gemessene_Parameter_Beatmung |
-
- 
-A metric of a ventilator that states whether a ventilation parameter was set on the device or measured by it. It links a ventilation Observation to the device that produced it. 
 
 > **Written during migration - review before release.** TODO:REVIEW Der EN-Guide hatte keine Gegenseite zu dieser Seite; die englische Fassung unter input/intro-notes/StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung-intro.md wurde bei der Migration uebersetzt. Diese deutsche Fassung ist das Original.
 
@@ -28,9 +16,9 @@ Die Information, ob der Wert gemessen, oder eingestellt ist, trägt die DeviceMe
 
 **Usages:**
 
-* Refer to this Profile: [MII PR ICU Parameter von Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md)
-* Examples for this Profile: [DeviceMetric/mii-exa-icu-vent-eingestellte-parameter-beatmung](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.md) and [DeviceMetric/mii-exa-icu-vent-gemessene-parameter-beatmung](DeviceMetric-mii-exa-icu-vent-gemessene-parameter-beatmung.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Refer to this Profil: [MII PR ICU Parameter von Beatmung](StructureDefinition-mii-pr-icu-parameter-von-beatmung.md)
+* Examples for this Profil: [DeviceMetric/mii-exa-icu-vent-eingestellte-parameter-beatmung](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.md) and [DeviceMetric/mii-exa-icu-vent-gemessene-parameter-beatmung](DeviceMetric-mii-exa-icu-vent-gemessene-parameter-beatmung.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.json)
 
@@ -58,17 +46,6 @@ Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/deviceme
 
 Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/devicemetric.html) 
 
-** Summary **
-
-Mandatory: 0 element(3 nested mandatory elements)
- Must-Support: 8 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR ICU Device (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-device)](StructureDefinition-mii-pr-icu-device.md)
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -89,17 +66,6 @@ Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/deviceme
 
 Diese Struktur ist abgeleitet von [DeviceMetric](http://hl7.org/fhir/R4/devicemetric.html) 
 
-** Summary **
-
-Mandatory: 0 element(3 nested mandatory elements)
- Must-Support: 8 elements
-
-**Structures**
-
-This structure refers to these other structures:
-
-* [MII PR ICU Device (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-device)](StructureDefinition-mii-pr-icu-device.md)
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.csv), [Excel](../StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.sch) 
@@ -117,7 +83,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-d
   "name" : "MII_PR_ICU_Devicemetric_Eingestellte_Gemessene_Parameter_Beatmung",
   "title" : "MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung",
   "status" : "active",
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

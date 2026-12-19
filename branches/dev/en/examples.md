@@ -1,8 +1,5 @@
 # Examples - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Examples**
-
 ## Examples
 
 This page lists the example instances of the **Intensive Care** module. The template ships the synthetic example [Max Mustermann-Testpatient](Patient-ExamplePatientInstance.md).

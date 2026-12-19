@@ -1,9 +1,5 @@
 # Patient - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Patient**
-
 ## Beispiel Patient: Patient
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)
+Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)
 
 -------
 

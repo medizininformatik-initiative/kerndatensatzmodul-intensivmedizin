@@ -1,11 +1,8 @@
 # Profiles - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
 
-### Interactive profile map
+#### Interactive profile map
 
 ℹ️ The **Monitoring and Vital Signs** base profiles of this module are maintained in the gematik package `de.gematik.isik 6.0.0` — see the amber section [ISiK-hosted profiles](#isik-hosted-profiles) below for the complete, version-pinned list.
 
@@ -46,11 +43,11 @@ There is at least one **generic profile** for each of the "structure elements" o
 
 There are also **specific profiles**, which **fix** the code and unit affiliations. These specific resources are intended, among other things, as a **handout for the implementer** and should help to reduce the hurdle of correct semantic annotation and improve interoperability. The specific profiles are all those that are connected to the above-mentioned generic profiles within a group.
 
-### Device information
+#### Device information
 
 We consider **measuring and pre-set devices** (see [module description](index.md)). This is the minimum level of differentiation we need to map the data modelled in this module. The DeviceMetric carries the information whether the value is measured or set. A device resource describes which device is set or measures a value. The device is referenced from the DeviceMetric. Depending on the amount of information, available, different modelling levels are available here:
 
-## 1. No device information
+### 1. No device information
 
 ![](devices-statisch-b91929487b.png) For a group of values that share a common measurement method and a common measurement device, a common pair of DeviceMetric and Device can be created and referenced from Observation.device. This is particularly necessary if no device information is available.
 
@@ -73,11 +70,11 @@ In summary, we need one resource for each combination of Observation.type and Ob
 | :--- | :--- |
 | Observation.category | measured/set/… |
 
-## 2. Type of device
+### 2. Type of device
 
 You can also create device resources according to the two fields marked "optional*" under 1. This is particularly useful if you can specify additional information for device classes, such as the same manufacturer for all ventilators.
 
-## 3. Device properties
+### 3. Device properties
 
 ![](devices-dynamisch-gerate-modelliert-fc6ffe20c2.png) If further information is known about the measuring and set devices, or even device IDs are communicated, a separate resource can be created for each device that can be identified in this way via a device ID. The diagram above attempts to illustrate the possible relationships. On the one hand, a device (DeviceMetric and Device) can generate values for different patients over time; on the other hand, several devices can provide values for a single patient at the same time.
 

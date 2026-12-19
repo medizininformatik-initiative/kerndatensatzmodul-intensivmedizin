@@ -1,18 +1,6 @@
 # MII VS ICU Code Kontraindikation - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **MII VS ICU Code Kontraindikation**
-
 ## ValueSet: MII VS ICU Code Kontraindikation (Experimental) 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-kontraindikation | *Version*:2027.0.0 |
-| Draft as of 2026-12-15 | *Computable Name*:MII_VS_ICU_Code_Kontraindikation |
-
- 
-Assessment questions identifying whether a contraindication to the specified intervention has been found. 
 
  **References** 
 
@@ -43,7 +31,7 @@ Assessment questions identifying whether a contraindication to the specified int
   "title" : "MII VS ICU Code Kontraindikation",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

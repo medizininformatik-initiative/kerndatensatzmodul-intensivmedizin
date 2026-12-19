@@ -1,9 +1,5 @@
 # Muv Linksventri Schlagvolumenind Durch Indikatorverd - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Muv Linksventri Schlagvolumenind Durch Indikatorverd**
-
 ## Example Observation: Muv Linksventri Schlagvolumenind Durch Indikatorverd
 
 -------
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Linksventrikulaerer Schlagvolumenindex Durch Indikatorverdu
 
 **code**: Left ventricular Stroke volume index by Indicator dilution
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

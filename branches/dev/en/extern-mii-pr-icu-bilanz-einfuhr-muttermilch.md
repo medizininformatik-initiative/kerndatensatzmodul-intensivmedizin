@@ -1,9 +1,5 @@
 # MII PR ICU Bilanz Einfuhr Muttermilch - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Profiles**](profiles.md)
-* **MII PR ICU Bilanz Einfuhr Muttermilch**
-
 ## MII PR ICU Bilanz Einfuhr Muttermilch
 
 Dies ist eine Ausprägung des generischen Profils zu [(Liquid) balances (Observation)](extern-mii-pr-icu-bilanz.md). Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.
@@ -20,5 +16,5 @@ How to read: [Reading StructureDefinitions](https://build.fhir.org/ig/FHIR/ig-gu
 
 ### Definitions
 
-Guidance on how to interpret the contents of this table can be found[here](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries)
+See the [documentation](https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#data-dictionaries) on how to interpret the contents of this table
 

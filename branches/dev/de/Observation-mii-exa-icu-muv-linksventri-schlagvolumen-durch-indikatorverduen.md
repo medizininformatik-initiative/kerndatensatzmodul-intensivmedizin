@@ -1,9 +1,5 @@
 # Muv Linksventri Schlagvolumen Durch Indikatorverduen - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Muv Linksventri Schlagvolumen Durch Indikatorverduen**
-
 ## Beispiel Observation: Muv Linksventri Schlagvolumen Durch Indikatorverduen
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [SD MII ICU Linksventrikulaeres Schlagvolumen Durch Indikatorverduennung](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung)
+Profil: [SD MII ICU Linksventrikulaeres Schlagvolumen Durch Indikatorverduennung](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventri-schlagvolumen-durch-indikatorverduennung)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [SD MII ICU Linksventrikulaeres Schlagvolumen Durch Indikatorverduennun
 
 **code**: Left ventricular Stroke volume by Indicator dilution
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 

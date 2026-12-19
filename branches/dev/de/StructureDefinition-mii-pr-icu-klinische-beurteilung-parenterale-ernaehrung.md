@@ -1,18 +1,6 @@
 # MII PR ICU Klinische Beurteilung Parenterale Ernaehrung - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Klinische Beurteilung Parenterale Ernaehrung**
-
 ## Ressourcenprofil: MII PR ICU Klinische Beurteilung Parenterale Ernaehrung ( Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Klinische_Beurteilung_Parenterale_Ernaehrung |
-
- 
-Assessment of whether parenteral nutrition is actually being administered at a specified time or throughout a specified period. Present means administration is in progress; known absent means it was assessed as not in progress. This is not an order, indication or contraindication, and does not replace the underlying administration record. 
 
 Diese Beurteilung erfasst, ob zum Zeitpunkt `effectiveDateTime` oder während `effectivePeriod` tatsächlich parenterale Ernährung durchgeführt wird. Present (52101004) bedeutet laufende Durchführung, Absent (2667000) bedeutet als nicht laufend beurteilt. Eine Anordnung oder Indikation allein belegt keine Durchführung. Bei nicht erfolgter oder nicht möglicher Beurteilung ist `dataAbsentReason` anzugeben. Die Beurteilung ersetzt keine Therapiedokumentation; supportingInfo kann auf die zugrunde liegende Dokumentation verweisen.
 
@@ -28,8 +16,8 @@ Beim Ergebnis Absent (SNOMED CT 2667000) muss partOf leer sein. Diese Invariante
 
 **Usages:**
 
-* Examples for this Profile: [Observation/mii-exa-icu-klinische-beurteilung-parenterale-ernaehrung](Observation-mii-exa-icu-klinische-beurteilung-parenterale-ernaehrung.md)
-* CapabilityStatements using this Profile: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
+* Examples for this Profil: [Observation/mii-exa-icu-klinische-beurteilung-parenterale-ernaehrung](Observation-mii-exa-icu-klinische-beurteilung-parenterale-ernaehrung.md)
+* CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.json)
 
@@ -59,18 +47,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDe
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDefinition-mii-pr-icu-klinische-beurteilung.md) 
 
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 2 elements
- Prohibited: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -93,18 +69,6 @@ Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDe
 
 Diese Struktur ist abgeleitet von [MII_PR_ICU_Klinische_Beurteilung](StructureDefinition-mii-pr-icu-klinische-beurteilung.md) 
 
-** Summary **
-
-Mandatory: 3 elements
- Must-Support: 2 elements
- Prohibited: 2 elements
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.category
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.csv), [Excel](../StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.sch) 
@@ -123,7 +87,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-k
   "title" : "MII PR ICU Klinische Beurteilung Parenterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

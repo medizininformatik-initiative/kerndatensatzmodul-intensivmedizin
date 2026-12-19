@@ -1,24 +1,12 @@
 # MII PR ICU Bilanz Ernährung Generisch - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII PR ICU Bilanz Ernährung Generisch**
-
 ## Ressourcenprofil: MII PR ICU Bilanz Ernährung Generisch ( Abstrakt Experimentell ) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-ernaehrung-generisch | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_PR_ICU_Bilanz_Ernaehrung_Generisch |
-
- 
-Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts. 
 
 Abstrakte Basis für quantitative Ernährungszufuhr. Konkrete Profile legen Nährstoff/Energie, Codes, Einheit und Mengen- oder Ratensemantik fest. Das Identitätscode-ValueSet ist extensible. Keine Flüssigkeitsbilanzcodes, feste Kategorie oder Milliliter-Vorgabe. Patient, Zeitbezug, Coding-Version und vollständige Mengenangaben sind verpflichtend; entweder Menge oder dataAbsentReason. Zeiträume benötigen Anfang und Ende. Performer behält alle FHIR-Standardreferenztypen.
 
 **Usages:**
 
-* Derived from this Profile: [MII PR ICU Bilanz Einfuhr Eiweiß](StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss.md), [MII PR ICU Bilanz Einfuhr Fett](StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.md), [MII PR ICU Bilanz Einfuhr Kalorien 24h](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.md) and [MII PR ICU Bilanz Einfuhr Kohlenhydrate](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.md)
+* Derived from this Profil: [MII PR ICU Bilanz Einfuhr Eiweiß](StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss.md), [MII PR ICU Bilanz Einfuhr Fett](StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.md), [MII PR ICU Bilanz Einfuhr Kalorien 24h](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.md) and [MII PR ICU Bilanz Einfuhr Kohlenhydrate](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.json)
 
@@ -48,18 +36,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements(6 nested mandatory elements)
- Must-Support: 26 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  **Schlüsselelemente-Ansicht** 
 
 #### Terminology Bindings
@@ -82,18 +58,6 @@ Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observati
 
 Diese Struktur ist abgeleitet von [Observation](http://hl7.org/fhir/R4/observation.html) 
 
-** Summary **
-
-Mandatory: 6 elements(6 nested mandatory elements)
- Must-Support: 26 elements
- Prohibited: 1 element
-
-**Slices**
-
-This structure defines the following [Slices](http://hl7.org/fhir/R4/profiling.html#slices):
-
-* The element 1 is sliced based on the value of Observation.effective[x]
-
  
 
 Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.csv), [Excel](../StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.xlsx), [Schematron](../StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.sch) 
@@ -112,7 +76,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Bilanz Ernährung Generisch",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,9 +1,5 @@
 # Bilanz Einfuhr Oraler Fluessigkeit - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Einfuhr Oraler Fluessigkeit**
-
 ## Beispiel Observation: Bilanz Einfuhr Oraler Fluessigkeit
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Einfuhr Orale Fluessigkeit](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit)
+Profil: [MII PR ICU Bilanz Einfuhr Orale Fluessigkeit](https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit)
 
 **status**: Final
 
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Bilanz Einfuhr Orale Fluessigkeit](https://simplifier.net/r
 
 **code**: Oral fluid input (observable entity)
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

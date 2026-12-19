@@ -1,9 +1,5 @@
 # Ecmo - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Ecmo**
-
 ## Beispiel Procedure: Ecmo
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Extrakorporales Verfahren](StructureDefinition-mii-pr-icu-extrakorporales-verfahren.md)
+Profil: [MII PR ICU Extrakorporales Verfahren](StructureDefinition-mii-pr-icu-extrakorporales-verfahren.md)
 
 **status**: Completed
 

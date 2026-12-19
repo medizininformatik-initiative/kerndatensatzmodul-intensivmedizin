@@ -1,18 +1,6 @@
 # MII VS ICU Code Ernährungszufuhr - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII VS ICU Code Ernährungszufuhr**
-
 ## ValueSet: MII VS ICU Code Ernährungszufuhr (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-code-ernaehrungszufuhr | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-15 | *Maschinenlesbarer Name*:MII_VS_ICU_Code_Ernaehrungszufuhr |
-
- 
-Nutritional intake observables for the generic ICU nutrition-intake base. Extensible to additional nutrients and appropriate intake codes. Not a value set of requirements or prescribed targets. 
 
  **References** 
 
@@ -42,7 +30,7 @@ Nutritional intake observables for the generic ICU nutrition-intake base. Extens
   "title" : "MII VS ICU Code Ernährungszufuhr",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-15T22:46:01+00:00",
+  "date" : "2026-12-19T07:45:53+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -1,18 +1,6 @@
 # mii-sp-icu-procedure-recorder - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-icu-procedure-recorder**
-
 ## SearchParameter: mii-sp-icu-procedure-recorder 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/SearchParameter/mii-sp-icu-procedure-recorder | *Version*:2027.0.0 |
-| Active Stand: 2025-02-11 | *Maschinenlesbarer Name*:MII_SP_ICU_Procedure_Recorder |
-
- 
-Suchparameter für Procedure.recorder 
 
 
 

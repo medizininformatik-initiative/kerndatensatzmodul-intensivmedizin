@@ -1,9 +1,5 @@
 # Kontraindikation Medikamentoese Thromboseprophylaxe - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Kontraindikation Medikamentoese Thromboseprophylaxe**
-
 ## Beispiel Observation: Kontraindikation Medikamentoese Thromboseprophylaxe
 
 -------
@@ -12,13 +8,13 @@
 
 -------
 
-Profile: [MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe](StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md)
+Profil: [MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe](StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md)
 
 **status**: Final
 
 **code**: Contraindication to pharmacological thromboprophylaxis
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2026-11-20 08:00:00+0100
 

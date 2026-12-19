@@ -1,9 +1,5 @@
 # Untersuchung Pupillenlichtreaktion Indirekt - MII IG ICU v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **Untersuchung Pupillenlichtreaktion Indirekt**
-
 ## Example Observation: Untersuchung Pupillenlichtreaktion Indirekt
 
 -------
@@ -20,7 +16,7 @@ Profile: [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](https://simpli
 
 **code**: Pupil reaction to light
 
-**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number)](Patient-mii-exa-icu-patient.md)
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 

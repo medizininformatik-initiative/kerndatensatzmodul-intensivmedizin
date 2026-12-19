@@ -1,9 +1,5 @@
 # Bilanz Einfuhr Kohlenhydrate - MII IG ICU v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **Bilanz Einfuhr Kohlenhydrate**
-
 ## Beispiel Observation: Bilanz Einfuhr Kohlenhydrate
 
 -------
@@ -12,7 +8,7 @@
 
 -------
 
-Profile: [MII PR ICU Bilanz Einfuhr Kohlenhydrate](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.md)
+Profil: [MII PR ICU Bilanz Einfuhr Kohlenhydrate](StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.md)
 
 **status**: Final
 
