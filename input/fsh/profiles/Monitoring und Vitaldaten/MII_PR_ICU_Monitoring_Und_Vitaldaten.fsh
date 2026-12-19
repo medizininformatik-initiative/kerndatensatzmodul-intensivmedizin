@@ -6,7 +6,7 @@ Description: "Independent counterpart of the ISiK 6.0.0 monitoring profile, with
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-monitoring-und-vitaldaten"
-* ^status = #draft
+* ^status = #active
 
 // Based on ISiK 6.0.0, with module-specific measurement-code bindings and
 // an explicit 1..1 coding cardinality in the vital-signs category slice.

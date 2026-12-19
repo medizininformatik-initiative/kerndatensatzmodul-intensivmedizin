@@ -400,6 +400,10 @@ resources:
     name: "Bilanz Kalorienbedarf Pro Tag"
     description: "Beispiel: MII PR ICU Bilanz Kalorienbedarf pro Tag"
     exampleBoolean: true
+  Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag:
+    name: "Bilanz Kalorienziel Pro Tag"
+    description: "Beispiel: MII PR ICU Kalorienziel pro Tag"
+    exampleBoolean: true
   Observation/mii-exa-icu-bilanz-tagesbilanz-fluessigkeit:
     name: "Bilanz Tagesbilanz Fluessigkeit"
     description: "Beispiel: MII PR ICU Bilanz Tagesbilanz Fluessigkeit"
@@ -511,6 +515,10 @@ resources:
   Observation/mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie:
     name: "Muv Energieverbrauch Indirekte Kalorimetrie"
     description: "Beispiel: MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie"
+    exampleBoolean: true
+  Observation/mii-exa-icu-muv-bmi:
+    name: "Muv Bmi"
+    description: "Beispiel: MII PR ICU MUV Body Mass Index"
     exampleBoolean: true
   Observation/mii-exa-icu-muv-geburtsgewicht:
     name: "Muv Geburtsgewicht"
@@ -639,6 +647,10 @@ resources:
   Observation/mii-exa-icu-muv-koerpertemperatur-vaginal:
     name: "Muv Koerpertemperatur Vaginal"
     description: "Beispiel: SD MII ICU Koerpertemperatur vaginal"
+    exampleBoolean: true
+  Observation/mii-exa-icu-muv-kohlendioxid-produktion:
+    name: "Muv Kohlendioxid Produktion"
+    description: "Beispiel: MII PR ICU MUV Kohlendioxid Produktion"
     exampleBoolean: true
   Observation/mii-exa-icu-muv-kopfumfang:
     name: "Muv Kopfumfang"
@@ -870,7 +882,7 @@ resources:
     exampleBoolean: true
   Observation/mii-exa-icu-vent-dynamische-kompliance:
     name: "Vent Dynamische Compliance"
-    description: "Beispiel: MII PR ICU Dynamische Compliance"
+    description: "Beispiel: MII PR ICU Dynamische Compliance (Legacy)"
     exampleBoolean: true
   Observation/mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss:
     name: "Vent Eingestellter Inspiratorischer Gasfluss"
@@ -959,6 +971,14 @@ resources:
   Observation/mii-exa-icu-vent-spontanes-plus-mechanisches-atemzugvolumen:
     name: "Vent Spontanes Plus Mechanisches Atemzugvolumen"
     description: "Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen"
+    exampleBoolean: true
+  Observation/mii-exa-icu-vent-dynamische-lungencompliance:
+    name: "Vent Dynamische Lungencompliance"
+    description: "Beispiel: MII PR ICU Dynamische Lungencompliance"
+    exampleBoolean: true
+  Observation/mii-exa-icu-vent-totale-dynamische-compliance:
+    name: "Vent Totale Dynamische Compliance"
+    description: "Beispiel: MII PR ICU Totale Dynamische Compliance"
     exampleBoolean: true
   Observation/mii-exa-icu-vent-unterstuetzungsdruck-beatmung:
     name: "Vent Unterstuetzungsdruck Beatmung"

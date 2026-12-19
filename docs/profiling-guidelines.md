@@ -49,3 +49,28 @@ not by editing the dependency package.
   already represents the intended meaning.
 - Compile with SUSHI and validate examples; changes to a generic base also need
   review of its specialised children.
+
+## Coding completeness in the ICU score family
+
+For each supplied Coding in clinical CodeableConcept fields of the score base,
+require `system`, `code` and `version`. Do not fix terminology editions or display
+text; `display` remains optional. This applies to categories, identity codes,
+interpretation, absence reasons, method, body site and reference-range concepts,
+including the corresponding component fields.
+
+These rules do not make an optional CodeableConcept mandatory, and do not require
+`coding` when a concept may be represented by `text` alone. Existing required
+bindings, category patterns and specialised profile rules still apply.
+
+For CodeableConcept values within `value[x]` and `component.value[x]`, use the
+conditional `mii-icu-score-coding-complete` invariant. Directly constraining
+only the CodeableConcept branch in this generic base can introduce closed choice
+slices and reject legitimate numeric values in derived profiles on the pinned
+toolchain. Regression tests must preserve numeric values, text-only concepts and
+complete codings while rejecting incomplete supplied codings.
+
+Adding these requirements can reject previously valid partial codings. Document
+such tightening in the changelog and check all derived score profiles.
+
+The same invariant is attached to the other clinical CodeableConcept fields to
+enforce completeness for additional codings in open slices as well as named slices.

@@ -10,7 +10,7 @@ Der Score wird als quantitativer Wert dokumentiert. Im interdisziplinaeren Konse
 * component 0..0
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-faces-pain-scale-revised"
 * ^version = "2027.0.0"
-* ^status = #draft
+* ^status = #active
 
 * obeys mii-icu-painscale-0-10
 
