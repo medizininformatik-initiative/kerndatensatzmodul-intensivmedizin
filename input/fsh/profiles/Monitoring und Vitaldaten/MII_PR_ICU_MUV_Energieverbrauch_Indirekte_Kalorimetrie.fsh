@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_MUV_Energieverbrauch_Indirekte_Kalorimetrie
 Parent: MII_PR_ICU_Monitoring_Und_Vitaldaten
 Id: mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie
 Title: "MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie"
-Description: "Body-weight-normalised energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method."
+Description: "Body-weight-normalized energy expenditure assessed by indirect calorimetry over a reporting period, expressed in kcal/kg/d. LOINC and IEEE codings identify the measurement and method."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie"

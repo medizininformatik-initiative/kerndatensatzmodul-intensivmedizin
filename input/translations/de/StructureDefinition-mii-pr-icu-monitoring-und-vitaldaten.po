@@ -1,5 +1,4 @@
 # en -> de
-# TODO:REVIEW bilingual review
 
 #: StructureDefinition.description
 msgid "Independent counterpart of the ISiK 6.0.0 monitoring profile, with module-specific measurement-code value-set bindings and exactly one coding in the required vital-signs category slice. Terminology bindings are extensible: a suitable concept from the bound value set must be used when available; concepts outside the value set may be used when it does not cover the measurement."

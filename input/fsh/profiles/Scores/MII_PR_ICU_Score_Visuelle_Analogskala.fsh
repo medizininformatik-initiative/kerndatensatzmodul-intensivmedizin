@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_Score_Visuelle_Analogskala
 Parent: MII_PR_ICU_Score
 Id: mii-pr-icu-score-visuelle-analogskala
 Title: "MII PR ICU Score Visuelle Analogskala"
-Description: "Assessment of overall pain intensity using the Visual Analogue Scale (VAS). The measurement is recorded in millimetres (mm) on a 100 mm scale."
+Description: "Assessment of overall pain intensity using the Visual Analog Scale (VAS). The measurement is recorded in millimeters (mm) on a 100 mm scale."
 
 * insert PR_CS_VS_Version
 * insert Publisher

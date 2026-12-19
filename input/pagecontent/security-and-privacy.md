@@ -30,11 +30,11 @@ scenarios (feasibility queries, distributed analyses, data and biosample
 provision). Everything this module specifies operates inside that framework —
 this guide adds no processing purpose of its own.
 
-#### 2. De-identification, minimisation and pseudonymisation (DIMP)
+#### 2. De-identification, minimization and pseudonymization (DIMP)
 
 How data leaving a Data Integration Center is de-identified in practice is
 specified by
-[DIMP (De-Identification — Minimisation — Pseudonymisation)](https://medizininformatik-initiative.github.io/dataportal/data-node/DIMP.html)
+[DIMP (De-Identification — Minimization — Pseudonymization)](https://medizininformatik-initiative.github.io/dataportal/data-node/DIMP.html)
 in the data portal documentation: direct identifiers are removed,
 data elements not needed by the approved project are dropped, and identifying
 values are replaced by project-specific pseudonyms (FHIR Pseudonymizer

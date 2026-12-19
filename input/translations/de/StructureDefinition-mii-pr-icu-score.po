@@ -1,6 +1,5 @@
 # en -> de
-# TODO:REVIEW bilingual review
 
 #: StructureDefinition.description
 msgid "Parent profile for ICU scoring systems. Scores are represented as Observations with the total score in value[x] and their respective items as components. If subitems of observations have independent medical applications or usage, hasMember can be used to implement these. This profile defines common constraints for all ICU scales and scores including sedation, pain, delirium both pediatric and adult as well as Assessments."
-msgstr "Elternprofil für intensivmedizinische Scores. Scores werden als Observations mit dem Gesamtwert in value[x] und den jeweiligen Einzelmerkmalen als Komponenten dargestellt. Haben Einzelmerkmale eigenständige medizinische Anwendungen oder Verwendungszwecke, können sie mittels hasMember abgebildet werden. Dieses Profil definiert gemeinsame Einschränkungen für alle intensivmedizinischen Skalen und Scores, einschließlich Sedierung, Schmerz, Delir bei Kindern und Erwachsenen sowie Assessments."
+msgstr "Basisprofil für intensivmedizinische Scores. Scores werden als Observations mit dem Gesamtwert in value[x] und den jeweiligen Einzelmerkmalen als Komponenten dargestellt. Haben Einzelmerkmale eigenständige medizinische Anwendungen oder Verwendungszwecke, können sie mittels hasMember abgebildet werden. Dieses Profil definiert gemeinsame Einschränkungen für alle intensivmedizinischen Skalen und Scores, einschließlich Sedierung, Schmerz, Delir bei Kindern und Erwachsenen sowie Assessments."

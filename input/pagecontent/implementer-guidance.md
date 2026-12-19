@@ -55,7 +55,7 @@ Acute medicine generates a large amount of data that is covered by other modules
 
 ### References
 
-The modelling of the data set for the intensive care module contains references to the following projects:
+The modeling of the data set for the intensive care module contains references to the following projects:
 
 - Joint project Improving acute care in Germany by establishing a national emergency admission register ([AKTIN](https://art-decor.org/art-decor/decor-project--aktin-))
 
