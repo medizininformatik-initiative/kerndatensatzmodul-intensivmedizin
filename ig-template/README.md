@@ -1,9 +1,9 @@
 # `ig-template/` — vendored IG template (development mirror)
 
 A **vendored mirror** of the MII IG-Publisher template package
-`de.medizininformatikinitiative.template` (version `1.4.0`), copied from
+`de.medizininformatikinitiative.template` (version `1.4.2`), copied from
 <https://github.com/medizininformatik-initiative/ig-template-mii-kds>
-at commit `82f89b7973e4c25502378af91b95db2bf4927cb3`.
+at commit `9d7929fd1cb6a37b48b84029481b0687fba31d10`.
 
 **Do not edit these files here.** The single source of truth is the
 `ig-template-mii-kds` repository; local edits would silently drift and be
