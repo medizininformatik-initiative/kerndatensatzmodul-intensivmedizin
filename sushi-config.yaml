@@ -257,7 +257,7 @@ dependencies:
   de.gematik.isik: 6.0.0
   de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
   # MII cross-module meta package (kerndatensatz-basis 2027.0.0-ballot pins the same).
-  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0-ballot
+  de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # R5→R4 cross-version extensions (kerndatensatz-basis pins the same 0.1.0).
   # basis needs it for R5 extensions — for example Encounter.plannedStartDate;
   # remove it if your module defines no R5 cross-version extensions.
@@ -265,7 +265,7 @@ dependencies:
   # Canonical Resource Management Infrastructure — required by the CRMI
   # profiles claimed under meta.profile above (kerndatensatz-basis pins the
   # same 2.0.0).
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # HL7 Terminology (THO) — pinned DIRECTLY on purpose. The IG Publisher's
   # auto-add guard reads only THIS IG's own dependsOn (PublisherIGLoader,
   # verified at the pinned 2.2.11): without a direct pin every build silently
@@ -274,10 +274,10 @@ dependencies:
   # when this pin drifts from what the pinned meta package ships (meta
   # 2026.0.0 pins none yet), and the Monday dependency check proposes newer
   # releases like for every other pin.
-  hl7.terminology.r4: 7.3.0
+  hl7.terminology.r4: 7.5.0
   # HL7 Extensions Pack — same rationale and same drift watch as
   # hl7.terminology.r4 above.
-  hl7.fhir.uv.extensions.r4: 5.3.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
   # Vom Modul-Team auf master ergaenzt (2026-08-28):
   dvmd.kdl.r4: 2026.0.0
 #
@@ -400,6 +400,10 @@ resources:
     name: "Bilanz Kalorienbedarf Pro Tag"
     description: "Beispiel: MII PR ICU Bilanz Kalorienbedarf pro Tag"
     exampleBoolean: true
+  Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag:
+    name: "Bilanz Kalorienziel Pro Tag"
+    description: "Beispiel: MII PR ICU Kalorienziel pro Tag"
+    exampleBoolean: true
   Observation/mii-exa-icu-bilanz-tagesbilanz-fluessigkeit:
     name: "Bilanz Tagesbilanz Fluessigkeit"
     description: "Beispiel: MII PR ICU Bilanz Tagesbilanz Fluessigkeit"
@@ -511,6 +515,10 @@ resources:
   Observation/mii-exa-icu-muv-energieverbrauch-indirekte-kalorimetrie:
     name: "Muv Energieverbrauch Indirekte Kalorimetrie"
     description: "Beispiel: MII PR ICU MUV Energieverbrauch Indirekte Kalorimetrie"
+    exampleBoolean: true
+  Observation/mii-exa-icu-muv-bmi:
+    name: "Muv Bmi"
+    description: "Beispiel: MII PR ICU MUV Body Mass Index"
     exampleBoolean: true
   Observation/mii-exa-icu-muv-geburtsgewicht:
     name: "Muv Geburtsgewicht"
@@ -639,6 +647,10 @@ resources:
   Observation/mii-exa-icu-muv-koerpertemperatur-vaginal:
     name: "Muv Koerpertemperatur Vaginal"
     description: "Beispiel: SD MII ICU Koerpertemperatur vaginal"
+    exampleBoolean: true
+  Observation/mii-exa-icu-muv-kohlendioxid-produktion:
+    name: "Muv Kohlendioxid Produktion"
+    description: "Beispiel: MII PR ICU MUV Kohlendioxid Produktion"
     exampleBoolean: true
   Observation/mii-exa-icu-muv-kopfumfang:
     name: "Muv Kopfumfang"
@@ -870,7 +882,7 @@ resources:
     exampleBoolean: true
   Observation/mii-exa-icu-vent-dynamische-kompliance:
     name: "Vent Dynamische Compliance"
-    description: "Beispiel: MII PR ICU Dynamische Compliance"
+    description: "Beispiel: MII PR ICU Dynamische Compliance (Legacy)"
     exampleBoolean: true
   Observation/mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss:
     name: "Vent Eingestellter Inspiratorischer Gasfluss"
@@ -959,6 +971,14 @@ resources:
   Observation/mii-exa-icu-vent-spontanes-plus-mechanisches-atemzugvolumen:
     name: "Vent Spontanes Plus Mechanisches Atemzugvolumen"
     description: "Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen"
+    exampleBoolean: true
+  Observation/mii-exa-icu-vent-dynamische-lungencompliance:
+    name: "Vent Dynamische Lungencompliance"
+    description: "Beispiel: MII PR ICU Dynamische Lungencompliance"
+    exampleBoolean: true
+  Observation/mii-exa-icu-vent-totale-dynamische-compliance:
+    name: "Vent Totale Dynamische Compliance"
+    description: "Beispiel: MII PR ICU Totale Dynamische Compliance"
     exampleBoolean: true
   Observation/mii-exa-icu-vent-unterstuetzungsdruck-beatmung:
     name: "Vent Unterstuetzungsdruck Beatmung"
