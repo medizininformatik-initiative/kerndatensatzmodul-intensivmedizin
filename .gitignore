@@ -4,9 +4,8 @@ output/
 # IG Publisher scratch space.
 temp/
 # The template package the IG Publisher extracts into ./template at build
-# time. Why: this repo REFERENCES the template by version in ig.ini; the
-# extracted copy is a build artifact. (A deliberate vendored bring-up copy
-# would live under a different, tracked path.)
+# time. Why: this repo REFERENCES the template in ig.ini (repository URL, later
+# a package version); the extracted copy is a build artifact.
 template/
 # Downloaded FHIR package cache.
 input-cache/
@@ -43,8 +42,3 @@ fhirpkg.lock.json
 # (Skill mii-ig-migration: run.log committed with the branch) — Ausnahme vom *.log oben.
 !migration-log/**/*.log
 !migration-log/*.log
-
-# IG Publisher writes cache indexes into the vendored template folder on every
-# build; they are not part of ig-template-mii-kds and make the drift check fail.
-ig-template/**/.index.db
-ig-template/**/.index.json

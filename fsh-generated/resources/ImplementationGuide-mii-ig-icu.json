@@ -212,7 +212,7 @@
     },
     {
       "packageId": "de.medizininformatikinitiative.kerndatensatz.meta",
-      "version": "2027.0.0-ballot",
+      "version": "2027.0.0",
       "uri": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
       "id": "de_medizininformatikinitiative_kerndatensatz_meta"
     },
@@ -224,19 +224,19 @@
     },
     {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.3.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.3.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     },
@@ -424,6 +424,14 @@
         "description": "Beispiel: MII PR ICU Bilanz Kalorienbedarf pro Tag",
         "exampleBoolean": true,
         "name": "Bilanz Kalorienbedarf Pro Tag"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-bilanz-kalorienziel-pro-tag"
+        },
+        "description": "Beispiel: MII PR ICU Kalorienziel pro Tag",
+        "exampleBoolean": true,
+        "name": "Bilanz Kalorienziel Pro Tag"
       },
       {
         "reference": {
@@ -654,7 +662,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-arterieller-druck"
         },
         "name": "MII PR ICU Arterieller Druck",
-        "description": "Pressure measured in the device in the line that carries blood away from the pump back to the patient (arterial limb) during an extracorporeal procedure.",
+        "description": "Pressure measured in the device in the arterial limb of an extracorporeal circuit: in extracorporeal gas exchange the line returning blood to the patient, in renal replacement therapy the line drawing blood from the patient.",
         "exampleBoolean": false
       },
       {
@@ -845,8 +853,16 @@
         "reference": {
           "reference": "StructureDefinition/mii-pr-icu-vent-dynamische-kompliance"
         },
-        "name": "MII PR ICU Dynamische Compliance",
-        "description": "Dynamic compliance: the change in lung volume per change in airway pressure, measured during ongoing breathing with gas flow.",
+        "name": "MII PR ICU Dynamische Compliance (Legacy)",
+        "description": "Retired legacy profile combining total dynamic compliance, dynamic lung compliance and an IEEE code whose pressure definition is ambiguous. Retained unchanged in its instance constraints for historical data. New observations should use the dedicated total dynamic compliance or dynamic lung compliance profile after confirming the source measurement. Existing instances cannot be migrated automatically on the basis of their mixed codings alone.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance"
+        },
+        "name": "MII PR ICU Dynamische Lungencompliance",
+        "description": "Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis.",
         "exampleBoolean": false
       },
       {
@@ -918,7 +934,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-gasfluss"
         },
         "name": "MII PR ICU Gasfluss",
-        "description": "Flow of fresh gas (sweep gas) through the oxygenator of an extracorporeal gas exchange.",
+        "description": "Flow of sweep gas (oxygen or an air/oxygen blend) through the oxygenator of an extracorporeal gas exchange.",
         "exampleBoolean": false
       },
       {
@@ -959,6 +975,14 @@
         },
         "name": "MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren",
         "description": "Concentration of ionised calcium measured in the circuit of a renal replacement procedure, for example to monitor citrate anticoagulation.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag"
+        },
+        "name": "MII PR ICU Kalorienziel pro Tag",
+        "description": "Documented target for daily calorie intake, expressed in kcal/(24.h). This is the intended energy intake, not an estimated energy requirement, measured energy expenditure or actual nutritional intake.",
         "exampleBoolean": false
       },
       {
@@ -1117,7 +1141,7 @@
           "reference": "StructureDefinition/mii-pr-icu-muv-ideales-koerpergewicht"
         },
         "name": "MII PR ICU MUV Ideales Koerpergewicht",
-        "description": "Ideal body weight: a weight estimated from height and sex, used for example to set tidal volumes and dose drugs. It is not a measured weight.",
+        "description": "Ideal body weight (also called predicted body weight): a weight estimated from height with the sex-specific Devine formula (1974), used for example to set tidal volumes and dose drugs. It is not a measured weight.",
         "exampleBoolean": false
       },
       {
@@ -1401,6 +1425,14 @@
       },
       {
         "reference": {
+          "reference": "StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance"
+        },
+        "name": "MII PR ICU Totale Dynamische Compliance",
+        "description": "Total dynamic compliance of the respiratory system, including lung and chest wall, during ongoing breathing. This profile represents the combined respiratory-system measurement, not isolated pulmonary compliance. The source measurement and calculation method must support this meaning; no particular device algorithm is prescribed.",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung"
         },
         "name": "MII PR ICU Unterstuetzungsdruck Beatmung",
@@ -1412,7 +1444,7 @@
           "reference": "StructureDefinition/mii-pr-icu-ect-venoeser-druck"
         },
         "name": "MII PR ICU Venoeser Druck",
-        "description": "Pressure measured in the device in the line that carries blood from the patient to the pump (venous limb) during an extracorporeal procedure.",
+        "description": "Pressure measured in the device in the venous limb of an extracorporeal circuit: in extracorporeal gas exchange the line draining blood from the patient, in renal replacement therapy the line returning blood to the patient.",
         "exampleBoolean": false
       },
       {
@@ -1604,14 +1636,6 @@
       },
       {
         "reference": {
-          "reference": "ValueSet/mii-vs-icu-delirium-interpretation"
-        },
-        "name": "MII VS ICU Delirium Interpretation",
-        "description": "Delirium status interpretations",
-        "exampleBoolean": false
-      },
-      {
-        "reference": {
           "reference": "ValueSet/mii-vs-icu-devicemetric-extrakorporale-verfahren"
         },
         "name": "MII VS ICU DeviceMetric extrakorporale Verfahren",
@@ -1712,13 +1736,6 @@
         "name": "MII VS Score SNOMED CT",
         "description": "Value set for cores - SNOMED CT codes",
         "exampleBoolean": false
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-icu-muv-bmi"
-        },
-        "exampleBoolean": false,
-        "name": "mii-exa-icu-muv-bmi"
       },
       {
         "reference": {
@@ -1830,6 +1847,14 @@
         "description": "Beispiel: MII PR ICU MUV Atemfrequenz",
         "exampleBoolean": true,
         "name": "Muv Atemfrequenz"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-bmi"
+        },
+        "description": "Beispiel: MII PR ICU MUV Body Mass Index",
+        "exampleBoolean": true,
+        "name": "Muv Bmi"
       },
       {
         "reference": {
@@ -2094,6 +2119,14 @@
         "description": "Beispiel: SD MII ICU Koerpertemperatur vaginal",
         "exampleBoolean": true,
         "name": "Muv Koerpertemperatur Vaginal"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-muv-kohlendioxid-produktion"
+        },
+        "description": "Beispiel: MII PR ICU MUV Kohlendioxid Produktion",
+        "exampleBoolean": true,
+        "name": "Muv Kohlendioxid Produktion"
       },
       {
         "reference": {
@@ -2539,9 +2572,17 @@
         "reference": {
           "reference": "Observation/mii-exa-icu-vent-dynamische-kompliance"
         },
-        "description": "Beispiel: MII PR ICU Dynamische Compliance",
+        "description": "Beispiel: MII PR ICU Dynamische Compliance (Legacy)",
         "exampleBoolean": true,
         "name": "Vent Dynamische Compliance"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-vent-dynamische-lungencompliance"
+        },
+        "description": "Beispiel: MII PR ICU Dynamische Lungencompliance",
+        "exampleBoolean": true,
+        "name": "Vent Dynamische Lungencompliance"
       },
       {
         "reference": {
@@ -2734,6 +2775,14 @@
         "description": "Beispiel: MII PR ICU Spontanes Plus Mechanisches Atemzugvolumen",
         "exampleBoolean": true,
         "name": "Vent Spontanes Plus Mechanisches Atemzugvolumen"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-vent-totale-dynamische-compliance"
+        },
+        "description": "Beispiel: MII PR ICU Totale Dynamische Compliance",
+        "exampleBoolean": true,
+        "name": "Vent Totale Dynamische Compliance"
       },
       {
         "reference": {
