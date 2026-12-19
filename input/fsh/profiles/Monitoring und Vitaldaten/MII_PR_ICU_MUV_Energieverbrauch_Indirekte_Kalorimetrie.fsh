@@ -6,7 +6,7 @@ Description: "Body-weight-normalised energy expenditure assessed by indirect cal
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie"
-* ^status = #draft
+* ^status = #active
 * obeys mii-icu-val-xor-dar
 
 * code.coding 2.. MS

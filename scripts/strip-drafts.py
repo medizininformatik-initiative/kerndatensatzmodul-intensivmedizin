@@ -84,8 +84,9 @@ def main():
             drop_examples.append((f, f"{d['resourceType']}/{d['id']}"))
 
     # 4. Intro-/Notes-Seiten
-    drop_intro = [p for i in sorted(sd_ids) for dd in INTRO_DIRS
-                  for p in glob.glob(f'{dd}/StructureDefinition-{i}-*.md')]
+    # Generic ids can prefix child ids, so overlapping globs may find a page twice.
+    drop_intro = sorted({p for i in sorted(sd_ids) for dd in INTRO_DIRS
+                         for p in glob.glob(f'{dd}/StructureDefinition-{i}-*.md')})
 
     # 5. SupportProfile-Zeilen (CapabilityStatement) zu entfernten Profilen
     keep = [f for f in glob.glob('input/fsh/**/*.fsh', recursive=True) if f not in drop_files]
@@ -102,12 +103,19 @@ def main():
 
     # Prüfung: verweist verbleibendes FSH noch auf Entferntes?
     names = {n for _, n, _ in removed} | {i for _, _, i in removed}
+    removed_code_systems = {f'{base}/CodeSystem/{i}' for k, _, i in removed if k == 'CodeSystem'}
     dangling = []
     for f in keep:
         t = texts[f]
         t = re.sub(r'/\*.*?\*/', '', t, flags=re.S)        # Blockkommentare
         t = re.sub(r'(?m)\s//.*$', '', t)                  # Zeilenkommentare
         t = re.sub(r'(?m)^Alias:.*$', '', t)               # Alias-Definitionen sind unschädlich
+        # Comparing a Coding.system URI in FHIRPath needs no CodeSystem resource.
+        # Keep the actual invariant unchanged, including support for draft children.
+        # Direct codings, bindings and other references must still fail this check.
+        for uri in removed_code_systems:
+            t = re.sub(r'(?m)^\* expression = .*$',
+                       lambda m: m.group(0).replace(f"system='{uri}'", "system='urn:code-system-identity'"), t)
         for n in names:
             if re.search(r'(?<![\w-])' + re.escape(n) + r'(?![\w-])', t):
                 dangling.append(f'{f}: {n}')
