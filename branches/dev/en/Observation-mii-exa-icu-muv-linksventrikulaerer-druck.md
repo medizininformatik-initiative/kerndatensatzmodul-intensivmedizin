@@ -48,12 +48,12 @@ Profile: [SD MII ICU Linksventrikulaerer Druck](https://simplifier.net/resolve?s
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "75367002"
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "276769008",
       "display" : "Left ventricular pressure (observable entity)"
     },
@@ -61,7 +61,7 @@ Profile: [SD MII ICU Linksventrikulaerer Druck](https://simplifier.net/resolve?s
       "system" : "urn:iso:std:iso:11073:10101",
       "version" : "2024-12-05",
       "code" : "150100",
-      "display" : "Pressure of the blood in the left ventricle of the heart"
+      "display" : "MDC_PRESS_BLD_VENT_LEFT"
     }]
   },
   "subject" : {

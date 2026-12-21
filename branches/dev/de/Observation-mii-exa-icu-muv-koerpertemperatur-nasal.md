@@ -79,7 +79,7 @@ Profil: [SD MII ICU Koerpertemperatur nasal](https://simplifier.net/resolve?scop
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "45206002",
       "display" : "Nasal structure (body structure)"
     }]

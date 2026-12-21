@@ -4076,6 +4076,54 @@
         "valueString" : "Observation"
       }],
       "reference" : {
+        "reference" : "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts"
+      },
+      "name" : "Right direct pupillary light reaction",
+      "description" : "Right-pupil member of the pupil assessment example; result unknown",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts"
+      },
+      "name" : "Right indirect pupillary light reaction",
+      "description" : "Right-pupil member of the pupil assessment example; result unknown",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-untersuchung-pupillenform-rechts"
+      },
+      "name" : "Right pupil shape",
+      "description" : "Right-pupil member of the pupil assessment example; result unknown",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
+        "reference" : "Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts"
+      },
+      "name" : "Right pupil size",
+      "description" : "Right-pupil member of the pupil assessment example; result unknown",
+      "exampleBoolean" : true
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Observation"
+      }],
+      "reference" : {
         "reference" : "Observation/mii-exa-icu-score"
       },
       "name" : "Score",

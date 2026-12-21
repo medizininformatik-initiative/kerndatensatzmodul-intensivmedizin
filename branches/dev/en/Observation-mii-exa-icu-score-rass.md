@@ -14,7 +14,7 @@ Profile: [MII PR ICU Score RASS](https://simplifier.net/resolve?scope=de.gematik
 
 **category**: Survey
 
-**code**: Richmond Agitation Sedation Scale score (observable entity)
+**code**: Richmond Agitation Sedation Scale score
 
 **subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
@@ -51,9 +51,9 @@ Profile: [MII PR ICU Score RASS](https://simplifier.net/resolve?scope=de.gematik
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "1345050000",
-      "display" : "Richmond Agitation Sedation Scale score (observable entity)"
+      "display" : "Richmond Agitation Sedation Scale score"
     }]
   },
   "subject" : {

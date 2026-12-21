@@ -45,7 +45,7 @@ Profile: [MII PR ICU Blutfluss Cardiovasculaeres Geraet](StructureDefinition-mii
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "182744004",
       "display" : "Extracorporeal circulation procedure (procedure)"
     }]
@@ -53,7 +53,7 @@ Profile: [MII PR ICU Blutfluss Cardiovasculaeres Geraet](StructureDefinition-mii
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "444479000",
       "display" : "Rate of blood flow through cardiovascular device (observable entity)"
     }]

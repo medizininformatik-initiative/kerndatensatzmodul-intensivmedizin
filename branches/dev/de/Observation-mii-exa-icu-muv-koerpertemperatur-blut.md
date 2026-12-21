@@ -50,7 +50,7 @@ Profil: [SD MII ICU Koerpertemperatur Blut](https://simplifier.net/resolve?scope
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "1222808002",
       "display" : "Core body temperature measured in blood (observable entity)"
     },

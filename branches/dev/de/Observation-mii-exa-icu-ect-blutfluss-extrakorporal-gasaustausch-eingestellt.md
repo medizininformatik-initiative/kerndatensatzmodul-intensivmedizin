@@ -44,7 +44,7 @@ Profil: [MII PR ICU Blutfluss Extrakorporaler Gasaustausch](StructureDefinition-
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "182744004",
       "display" : "Extracorporeal circulation procedure (procedure)"
     }]
@@ -52,7 +52,7 @@ Profil: [MII PR ICU Blutfluss Extrakorporaler Gasaustausch](StructureDefinition-
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "251288004",
       "display" : "Extracorporeal gas exchange flow rate (observable entity)"
     }]

@@ -29,7 +29,7 @@
   "name" : "MII_VS_ICU_Method_Kalorienbedarf",
   "title" : "MII VS ICU Method Kalorienbedarf",
   "status" : "draft",
-  "date" : "2026-12-21T18:20:54+00:00",
+  "date" : "2026-12-21T22:50:27+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -49,6 +49,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "258090004",
         "display" : "Calculated"

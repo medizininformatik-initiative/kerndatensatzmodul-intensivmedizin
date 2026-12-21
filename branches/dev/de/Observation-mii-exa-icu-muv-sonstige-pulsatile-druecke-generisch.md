@@ -48,7 +48,7 @@ Profil: [SD MII ICU Sonstige pulsatile Druecke Generisch](https://simplifier.net
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "75367002",
       "display" : "Blood pressure (observable entity)"
     }]
@@ -67,7 +67,7 @@ Profil: [SD MII ICU Sonstige pulsatile Druecke Generisch](https://simplifier.net
       },
       {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "271649006",
         "display" : "Systolic blood pressure (observable entity)"
       },
@@ -95,7 +95,7 @@ Profil: [SD MII ICU Sonstige pulsatile Druecke Generisch](https://simplifier.net
       },
       {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "6797001",
         "display" : "Mean blood pressure (observable entity)"
       },
@@ -123,7 +123,7 @@ Profil: [SD MII ICU Sonstige pulsatile Druecke Generisch](https://simplifier.net
       },
       {
         "system" : "http://snomed.info/sct",
-        "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+        "version" : "http://snomed.info/sct/11000274103/version/20261115",
         "code" : "271650006",
         "display" : "Diastolic blood pressure (observable entity)"
       },

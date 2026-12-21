@@ -20,6 +20,8 @@ Profile: [MII PR ICU Untersuchung Pupillensymmetrie](https://simplifier.net/reso
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 
+**dataAbsentReason**: Unknown
+
 **bodySite**: Structure of pupil of both eyes (body structure)
 
 
@@ -44,7 +46,7 @@ Profile: [MII PR ICU Untersuchung Pupillensymmetrie](https://simplifier.net/reso
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "301942005",
       "display" : "Finding of proportion of pupil (finding)"
     }]
@@ -56,10 +58,17 @@ Profile: [MII PR ICU Untersuchung Pupillensymmetrie](https://simplifier.net/reso
     "start" : "2019-12-23T09:30:10+01:00",
     "end" : "2019-12-24T09:30:10+01:00"
   },
+  "dataAbsentReason" : {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+      "version" : "2.0.0",
+      "code" : "unknown"
+    }]
+  },
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "67019001",
       "display" : "Structure of pupil of both eyes (body structure)"
     }]

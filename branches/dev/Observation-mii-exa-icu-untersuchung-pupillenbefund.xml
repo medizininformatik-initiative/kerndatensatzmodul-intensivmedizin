@@ -6,7 +6,7 @@
     <profile value="https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund"/>
   </meta>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-untersuchung-pupillenbefund</b></p><a name="mii-exa-icu-untersuchung-pupillenbefund"> </a><a name="hcmii-exa-icu-untersuchung-pupillenbefund"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund">MII PR ICU Untersuchung Pupillenbefund</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 247010007}, {http://loinc.org 80310-6}">Pupil finding (finding)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)</a></p><p><b>effective</b>: 2019-12-23 09:30:10+0100 --&gt; 2019-12-24 09:30:10+0100</p></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-untersuchung-pupillenbefund</b></p><a name="de-mii-exa-icu-untersuchung-pupillenbefund"> </a><a name="de-hcmii-exa-icu-untersuchung-pupillenbefund"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund">MII PR ICU Untersuchung Pupillenbefund</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 247010007}, {http://loinc.org 80310-6}">Pupil finding (finding)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)</a></p><p><b>effective</b>: 2019-12-23 09:30:10+0100 --&gt; 2019-12-24 09:30:10+0100</p></div></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><div xml:lang="en" lang="en"><hr/><p><b>English</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-untersuchung-pupillenbefund</b></p><a name="mii-exa-icu-untersuchung-pupillenbefund"> </a><a name="hcmii-exa-icu-untersuchung-pupillenbefund"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund">MII PR ICU Untersuchung Pupillenbefund</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 247010007}, {http://loinc.org 80310-6}">Pupil finding (finding)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)</a></p><p><b>effective</b>: 2019-12-23 09:30:10+0100 --&gt; 2019-12-24 09:30:10+0100</p><p><b>hasMember</b>: </p><ul><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt.html">Observation Pupil afferent light reaction</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts.html">Observation Pupil afferent light reaction</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt.html">Observation Indirect light pupillary reflex</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts.html">Observation Indirect light pupillary reflex</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillengroesse.html">Observation Size of pupil</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillengroesse-rechts.html">Observation Size of pupil</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenform.html">Observation Pupil shape</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenform-rechts.html">Observation Pupil shape</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillensymmetrie.html">Observation Finding of proportion of pupil (finding)</a></li></ul></div><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-untersuchung-pupillenbefund</b></p><a name="de-mii-exa-icu-untersuchung-pupillenbefund"> </a><a name="de-hcmii-exa-icu-untersuchung-pupillenbefund"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund">MII PR ICU Untersuchung Pupillenbefund</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 247010007}, {http://loinc.org 80310-6}">Pupil finding (finding)</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)</a></p><p><b>effective</b>: 2019-12-23 09:30:10+0100 --&gt; 2019-12-24 09:30:10+0100</p><p><b>hasMember</b>: </p><ul><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt.html">Observation Pupil afferent light reaction</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts.html">Observation Pupil afferent light reaction</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt.html">Observation Indirect light pupillary reflex</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts.html">Observation Indirect light pupillary reflex</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillengroesse.html">Observation Size of pupil</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillengroesse-rechts.html">Observation Size of pupil</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenform.html">Observation Pupil shape</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillenform-rechts.html">Observation Pupil shape</a></li><li><a href="Observation-mii-exa-icu-untersuchung-pupillensymmetrie.html">Observation Finding of proportion of pupil (finding)</a></li></ul></div></div>
   </text>
   <status value="final"/>
   <category>
@@ -19,7 +19,7 @@
   <code>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="247010007"/>
       <display value="Pupil finding (finding)"/>
     </coding>
@@ -37,4 +37,31 @@
     <start value="2019-12-23T09:30:10+01:00"/>
     <end value="2019-12-24T09:30:10+01:00"/>
   </effectivePeriod>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillengroesse"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillenform"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillenform-rechts"/>
+  </hasMember>
+  <hasMember>
+    <reference value="Observation/mii-exa-icu-untersuchung-pupillensymmetrie"/>
+  </hasMember>
 </Observation>

@@ -48,13 +48,13 @@ Profile: [SD MII ICU Pulmonalarterieller Blutdruck](https://simplifier.net/resol
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "75367002",
       "display" : "Blood pressure (observable entity)"
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "250767002"
     },
     {

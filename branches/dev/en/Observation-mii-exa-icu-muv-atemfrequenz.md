@@ -44,7 +44,7 @@ Profile: [MII PR ICU MUV Atemfrequenz](StructureDefinition-mii-pr-icu-muv-atemfr
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "86290005",
       "display" : "Respiratory rate (observable entity)"
     },
@@ -52,7 +52,7 @@ Profile: [MII PR ICU MUV Atemfrequenz](StructureDefinition-mii-pr-icu-muv-atemfr
       "system" : "http://loinc.org",
       "version" : "2.83",
       "code" : "9279-1",
-      "display" : "Respiratory Rate"
+      "display" : "Respiratory rate"
     }]
   },
   "subject" : {

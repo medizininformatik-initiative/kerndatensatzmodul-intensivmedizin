@@ -19,12 +19,12 @@
   <code>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="75367002"/>
     </coding>
     <coding>
       <system value="http://snomed.info/sct"/>
-      <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
+      <version value="http://snomed.info/sct/11000274103/version/20261115"/>
       <code value="276769008"/>
       <display value="Left ventricular pressure (observable entity)"/>
     </coding>
@@ -32,7 +32,7 @@
       <system value="urn:iso:std:iso:11073:10101"/>
       <version value="2024-12-05"/>
       <code value="150100"/>
-      <display value="Pressure of the blood in the left ventricle of the heart"/>
+      <display value="MDC_PRESS_BLD_VENT_LEFT"/>
     </coding>
   </code>
   <subject>

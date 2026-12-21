@@ -50,7 +50,7 @@ Profile: [SD MII ICU Linksventrikulaeres Schlagvolumen](https://simplifier.net/r
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "90096001",
       "display" : "Stroke volume (observable entity)"
     },
@@ -58,7 +58,7 @@ Profile: [SD MII ICU Linksventrikulaeres Schlagvolumen](https://simplifier.net/r
       "system" : "urn:iso:std:iso:11073:10101",
       "version" : "2024-12-05",
       "code" : "150408",
-      "display" : "Ventricular stroke"
+      "display" : "MDC_VOL_BLD_VENT_LEFT_STROKE"
     }]
   },
   "subject" : {

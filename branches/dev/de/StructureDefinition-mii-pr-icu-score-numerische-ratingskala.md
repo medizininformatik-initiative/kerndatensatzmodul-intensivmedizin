@@ -4,7 +4,7 @@
 
 **Usages:**
 
-* Examples for this Profil: [Observation/mii-exa-icu-score-numerische-ratingskala](Observation-mii-exa-icu-score-numerische-ratingskala.md)
+* Examples for this Profil: [Observation/mii-exa-icu-score-numerische-ratingskala](Observation-mii-exa-icu-score-numerische-ratingskala.md) and [Observation/mii-exa-icu-score](Observation-mii-exa-icu-score.md)
 * CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-score-numerische-ratingskala.json)
@@ -70,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_Numerische_Ratingskala",
   "title" : "MII PR ICU Score Numerische Ratingskala",
   "status" : "active",
-  "date" : "2026-12-21T18:20:54+00:00",
+  "date" : "2026-12-21T22:50:27+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

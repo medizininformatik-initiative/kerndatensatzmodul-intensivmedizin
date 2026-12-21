@@ -43,7 +43,7 @@ Profil: [MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte](https://simp
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "364396009",
       "display" : "Fluid balance observable (observable entity)"
     }]
@@ -51,7 +51,7 @@ Profil: [MII PR ICU Bilanz Ausfuhr Haemofiltration Einzelmesswerte](https://simp
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "251850009",
       "display" : "Ultrafiltrate fluid loss (observable entity)"
     },

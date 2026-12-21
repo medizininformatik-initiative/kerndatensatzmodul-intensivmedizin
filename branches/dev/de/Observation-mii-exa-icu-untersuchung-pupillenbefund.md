@@ -20,6 +20,18 @@ Profil: [MII PR ICU Untersuchung Pupillenbefund](https://simplifier.net/resolve?
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 
+**hasMember**: 
+
+* [Observation Pupil afferent light reaction](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt.md)
+* [Observation Pupil afferent light reaction](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts.md)
+* [Observation Indirect light pupillary reflex](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt.md)
+* [Observation Indirect light pupillary reflex](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts.md)
+* [Observation Size of pupil](Observation-mii-exa-icu-untersuchung-pupillengroesse.md)
+* [Observation Size of pupil](Observation-mii-exa-icu-untersuchung-pupillengroesse-rechts.md)
+* [Observation Pupil shape](Observation-mii-exa-icu-untersuchung-pupillenform.md)
+* [Observation Pupil shape](Observation-mii-exa-icu-untersuchung-pupillenform-rechts.md)
+* [Observation Finding of proportion of pupil (finding)](Observation-mii-exa-icu-untersuchung-pupillensymmetrie.md)
+
 
 
 ## Resource Content
@@ -42,7 +54,7 @@ Profil: [MII PR ICU Untersuchung Pupillenbefund](https://simplifier.net/resolve?
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "247010007",
       "display" : "Pupil finding (finding)"
     },
@@ -59,7 +71,34 @@ Profil: [MII PR ICU Untersuchung Pupillenbefund](https://simplifier.net/resolve?
   "effectivePeriod" : {
     "start" : "2019-12-23T09:30:10+01:00",
     "end" : "2019-12-24T09:30:10+01:00"
-  }
+  },
+  "hasMember" : [{
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillengroesse"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillenform"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillenform-rechts"
+  },
+  {
+    "reference" : "Observation/mii-exa-icu-untersuchung-pupillensymmetrie"
+  }]
 }
 
 ```

@@ -3591,6 +3591,50 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts"/>
+      </reference>
+      <name value="Right direct pupillary light reaction"/>
+      <description value="Right-pupil member of the pupil assessment example; result unknown"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts"/>
+      </reference>
+      <name value="Right indirect pupillary light reaction"/>
+      <description value="Right-pupil member of the pupil assessment example; result unknown"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-icu-untersuchung-pupillenform-rechts"/>
+      </reference>
+      <name value="Right pupil shape"/>
+      <description value="Right-pupil member of the pupil assessment example; result unknown"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts"/>
+      </reference>
+      <name value="Right pupil size"/>
+      <description value="Right-pupil member of the pupil assessment example; result unknown"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/mii-exa-icu-score"/>
       </reference>
       <name value="Score"/>

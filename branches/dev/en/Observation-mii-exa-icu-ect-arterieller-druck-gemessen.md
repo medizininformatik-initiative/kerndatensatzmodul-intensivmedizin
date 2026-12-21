@@ -14,7 +14,7 @@ Profile: [MII PR ICU Arterieller Druck](StructureDefinition-mii-pr-icu-ect-arter
 
 **status**: Final
 
-**category**: Extracorporeal circulation procedure (procedure), Vital Signs
+**category**: Extracorporeal circulation procedure (procedure)
 
 **code**: Arterial blood pressure (observable entity)
 
@@ -44,23 +44,15 @@ Profile: [MII PR ICU Arterieller Druck](StructureDefinition-mii-pr-icu-ect-arter
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "182744004",
       "display" : "Extracorporeal circulation procedure (procedure)"
-    }]
-  },
-  {
-    "coding" : [{
-      "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-      "version" : "2.0.0",
-      "code" : "vital-signs",
-      "display" : "Vital Signs"
     }]
   }],
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "386534000",
       "display" : "Arterial blood pressure (observable entity)"
     }]

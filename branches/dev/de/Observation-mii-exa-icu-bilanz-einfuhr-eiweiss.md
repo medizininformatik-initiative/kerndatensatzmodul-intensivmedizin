@@ -51,7 +51,7 @@ Total protein intake over the documented interval, including enteral and parente
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "874875003",
       "display" : "Protein and/or protein derivative intake"
     }]

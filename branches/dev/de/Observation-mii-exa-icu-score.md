@@ -8,15 +8,19 @@
 
 -------
 
-Profil: [MII PR ICU Score](StructureDefinition-mii-pr-icu-score.md)
+Profil: [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-icu-score-numerische-ratingskala.md)
 
 **status**: Final
 
-**category**: Survey, Exam
+**category**: Survey, Assessment scales (assessment scale)
 
-**subject**: Identifier: `http://example.com`/1234
+**code**: Numeric Pain Rating Scale score
+
+**subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2021-12-06 00:52:00+0100
+
+**value**: 3
 
 
 
@@ -27,7 +31,7 @@ Profil: [MII PR ICU Score](StructureDefinition-mii-pr-icu-score.md)
   "resourceType" : "Observation",
   "id" : "mii-exa-icu-score",
   "meta" : {
-    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score"]
+    "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score-numerische-ratingskala"]
   },
   "status" : "final",
   "category" : [{
@@ -40,20 +44,24 @@ Profil: [MII PR ICU Score](StructureDefinition-mii-pr-icu-score.md)
   },
   {
     "coding" : [{
-      "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
-      "version" : "2.0.0",
-      "code" : "exam",
-      "display" : "Exam"
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
+      "code" : "273249006",
+      "display" : "Assessment scales (assessment scale)"
     }]
   }],
-  "subject" : {
-    "type" : "Patient",
-    "identifier" : {
-      "system" : "http://example.com",
-      "value" : "1234"
-    }
+  "code" : {
+    "coding" : [{
+      "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
+      "code" : "1284857008"
+    }]
   },
-  "effectiveDateTime" : "2021-12-06T00:52:00+01:00"
+  "subject" : {
+    "reference" : "Patient/mii-exa-icu-patient"
+  },
+  "effectiveDateTime" : "2021-12-06T00:52:00+01:00",
+  "valueInteger" : 3
 }
 
 ```

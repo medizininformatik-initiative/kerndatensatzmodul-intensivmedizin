@@ -54,7 +54,7 @@ Profile: [SD MII ICU Koerpertemperatur Atemwege](https://simplifier.net/resolve?
       "system" : "urn:iso:std:iso:11073:10101",
       "version" : "2024-12-05",
       "code" : "150356",
-      "display" : "Airway temperature"
+      "display" : "MDC_TEMP_AWAY"
     },
     {
       "system" : "http://loinc.org",
@@ -78,7 +78,7 @@ Profile: [SD MII ICU Koerpertemperatur Atemwege](https://simplifier.net/resolve?
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "89187006",
       "display" : "Airway structure (body structure)"
     }]

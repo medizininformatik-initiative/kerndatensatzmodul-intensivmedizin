@@ -50,7 +50,7 @@ Profile: [SD MII ICU Linksventrikulaeres Schlagvolumenindex](https://simplifier.
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "277381004",
       "display" : "Stroke index (observable entity)"
     }]

@@ -49,6 +49,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "1149092001",
         "display" : "Positive pressure airway ventilation (regime/therapy)"

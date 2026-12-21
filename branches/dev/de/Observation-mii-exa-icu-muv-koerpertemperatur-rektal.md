@@ -52,7 +52,7 @@ Profil: [SD MII ICU Koerpertemperatur rektal](https://simplifier.net/resolve?sco
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "307047009",
       "display" : "Core body temperature measured in rectum (observable entity)"
     },
@@ -91,7 +91,7 @@ Profil: [SD MII ICU Koerpertemperatur rektal](https://simplifier.net/resolve?sco
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "34402009",
       "display" : "Rectum structure (body structure)"
     }]

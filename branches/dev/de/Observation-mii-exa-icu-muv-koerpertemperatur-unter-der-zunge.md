@@ -52,7 +52,7 @@ Profil: [SD MII ICU Koerpertemperatur unter der Zunge](https://simplifier.net/re
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "415945006",
       "display" : "Oral temperature"
     },
@@ -91,7 +91,7 @@ Profil: [SD MII ICU Koerpertemperatur unter der Zunge](https://simplifier.net/re
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "123851003",
       "display" : "Mouth region structure (body structure)"
     }]

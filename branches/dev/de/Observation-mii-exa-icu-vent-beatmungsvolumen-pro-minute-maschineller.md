@@ -44,7 +44,7 @@ Profil: [MII PR ICU Beatmungsvolumen Pro Minute Maschineller Beatmung](Structure
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "40617009",
       "display" : "Artificial ventilation (regime/therapy)"
     }]
@@ -58,7 +58,7 @@ Profil: [MII PR ICU Beatmungsvolumen Pro Minute Maschineller Beatmung](Structure
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "250875001",
       "display" : "Ventilator delivered minute volume (observable entity)"
     },

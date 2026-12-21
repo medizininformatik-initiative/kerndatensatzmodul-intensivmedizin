@@ -52,7 +52,7 @@ Profile: [SD MII ICU Koerpertemperatur Trommelfell](https://simplifier.net/resol
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "415974002",
       "display" : "Core body temperature measured at tympanic membrane"
     },
@@ -89,7 +89,7 @@ Profile: [SD MII ICU Koerpertemperatur Trommelfell](https://simplifier.net/resol
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "42859004",
       "display" : "Tympanic membrane structure (body structure)"
     }]

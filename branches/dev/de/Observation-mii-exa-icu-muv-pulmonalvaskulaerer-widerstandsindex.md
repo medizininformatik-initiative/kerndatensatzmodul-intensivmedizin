@@ -50,7 +50,7 @@ Profil: [SD MII ICU Pulmonalvaskulaerer Widerstandsindex](https://simplifier.net
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "276902009",
       "display" : "Pulmonary vascular resistance index (observable entity)"
     },

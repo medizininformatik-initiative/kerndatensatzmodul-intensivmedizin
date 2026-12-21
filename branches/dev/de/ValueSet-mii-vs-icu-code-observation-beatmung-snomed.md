@@ -50,6 +50,7 @@
   "compose" : {
     "include" : [{
       "system" : "http://snomed.info/sct",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "concept" : [{
         "code" : "250822000",
         "display" : "Inspiration/expiration time ratio (observable entity)"

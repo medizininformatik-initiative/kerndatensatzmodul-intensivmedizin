@@ -46,7 +46,7 @@ Profile: [SD MII ICU Koerpertemperatur Gelenk](https://simplifier.net/resolve?sc
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "250124002",
       "display" : "Temperature of joint"
     },
@@ -72,7 +72,7 @@ Profile: [SD MII ICU Koerpertemperatur Gelenk](https://simplifier.net/resolve?sc
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "39352004",
       "display" : "Joint structure (body structure)"
     }]

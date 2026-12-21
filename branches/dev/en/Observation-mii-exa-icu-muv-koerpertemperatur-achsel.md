@@ -52,7 +52,7 @@ Profile: [SD MII ICU Koerpertemperatur Achsel](https://simplifier.net/resolve?sc
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "415882003",
       "display" : "Estimated core body temperature measured in axillary region (observable entity)"
     },
@@ -91,7 +91,7 @@ Profile: [SD MII ICU Koerpertemperatur Achsel](https://simplifier.net/resolve?sc
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "91470000",
       "display" : "Axillary region structure (body structure)"
     }]

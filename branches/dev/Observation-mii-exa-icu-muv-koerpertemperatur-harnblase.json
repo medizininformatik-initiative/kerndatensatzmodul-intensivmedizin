@@ -25,7 +25,7 @@
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "698832009",
       "display" : "Core body temperature measured at urinary bladder (observable entity)"
     },
@@ -58,7 +58,7 @@
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "89837001",
       "display" : "Urinary bladder structure (body structure)"
     }]

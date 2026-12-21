@@ -42,7 +42,7 @@ Profile: [MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit](https://simplifier.net/r
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "364396009",
       "display" : "Fluid balance observable (observable entity)"
     }]
@@ -50,7 +50,7 @@ Profile: [MII PR ICU Bilanz Ausfuhr Gallenfluessigkeit](https://simplifier.net/r
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "1162667009",
       "display" : "Volume of drainage of bile duct (observable entity)"
     },

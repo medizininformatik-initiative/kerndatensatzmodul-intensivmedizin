@@ -42,7 +42,7 @@ Profil: [MII PR ICU Bilanz Einfuhr Orale Fluessigkeit](https://simplifier.net/re
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "364396009",
       "display" : "Fluid balance observable (observable entity)"
     }]
@@ -50,7 +50,7 @@ Profil: [MII PR ICU Bilanz Einfuhr Orale Fluessigkeit](https://simplifier.net/re
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "251853006",
       "display" : "Oral fluid input (observable entity)"
     },

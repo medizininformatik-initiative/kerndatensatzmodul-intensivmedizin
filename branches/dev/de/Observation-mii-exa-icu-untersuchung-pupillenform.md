@@ -20,6 +20,8 @@ Profil: [MII PR ICU Untersuchung Pupillenform](https://simplifier.net/resolve?sc
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
 
+**dataAbsentReason**: Unknown
+
 **bodySite**: Structure of pupil of left eye
 
 
@@ -44,7 +46,7 @@ Profil: [MII PR ICU Untersuchung Pupillenform](https://simplifier.net/resolve?sc
   "code" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "363954009",
       "display" : "Pupil shape"
     }]
@@ -56,10 +58,17 @@ Profil: [MII PR ICU Untersuchung Pupillenform](https://simplifier.net/resolve?sc
     "start" : "2019-12-23T09:30:10+01:00",
     "end" : "2019-12-24T09:30:10+01:00"
   },
+  "dataAbsentReason" : {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+      "version" : "2.0.0",
+      "code" : "unknown"
+    }]
+  },
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "16089004",
       "display" : "Structure of pupil of left eye"
     }]

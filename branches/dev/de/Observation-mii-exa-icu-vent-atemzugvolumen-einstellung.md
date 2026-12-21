@@ -44,7 +44,7 @@ Profil: [MII PR ICU Atemzugvolumen Einstellung](StructureDefinition-mii-pr-icu-v
   "category" : [{
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "40617009",
       "display" : "Artificial ventilation (regime/therapy)"
     }]
@@ -58,7 +58,7 @@ Profil: [MII PR ICU Atemzugvolumen Einstellung](StructureDefinition-mii-pr-icu-v
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "416811008",
       "display" : "Tidal volume setting (observable entity)"
     },

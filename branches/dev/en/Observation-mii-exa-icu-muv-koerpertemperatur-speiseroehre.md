@@ -52,7 +52,7 @@ Profile: [SD MII ICU Koerpertemperatur Speiseroehre](https://simplifier.net/reso
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "431598003",
       "display" : "Core body temperature measured in esophagus"
     },
@@ -89,7 +89,7 @@ Profile: [SD MII ICU Koerpertemperatur Speiseroehre](https://simplifier.net/reso
   "bodySite" : {
     "coding" : [{
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "32849002",
       "display" : "Esophageal structure (body structure)"
     }]

@@ -5,7 +5,6 @@
 **Usages:**
 
 * Derived from this Profil: [MII PR ICU Score BPS](StructureDefinition-mii-pr-icu-score-bps.md), [MII PR ICU Score CAM-ICU](StructureDefinition-mii-pr-icu-score-cam-icu.md), [MII PR ICU Score CAPD](StructureDefinition-mii-pr-icu-score-capd.md), [MII PR ICU Score COMFORT-B](StructureDefinition-mii-pr-icu-score-comfort-b.md)... Show 9 more, [MII PR ICU Score Faces Pain Scale Revised](StructureDefinition-mii-pr-icu-score-faces-pain-scale-revised.md), [MII PR ICU Score GCS](StructureDefinition-mii-pr-icu-score-gcs.md), [MII PR ICU Score ICDSC](StructureDefinition-mii-pr-icu-score-icdsc.md), [MII PR ICU Score KUSS](StructureDefinition-mii-pr-icu-score-kuss.md), [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-icu-score-numerische-ratingskala.md), [MII PR ICU Score SOFA](StructureDefinition-mii-pr-icu-score-sofa.md), [MII PR ICU Score SOS-PD](StructureDefinition-mii-pr-icu-score-sos-pd.md), [MII PR ICU Score SOS](StructureDefinition-mii-pr-icu-score-sos.md) and [MII PR ICU Score Visuelle Analogskala](StructureDefinition-mii-pr-icu-score-visuelle-analogskala.md)
-* Examples for this Profil: [Observation/mii-exa-icu-score](Observation-mii-exa-icu-score.md)
 * CapabilityStatements using this Profil: [MII CPS Intensivmedizin CapabilityStatement](CapabilityStatement-mii-cps-icu-capabilitystatement.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/de.medizininformatikinitiative.kerndatensatz.icu|current/StructureDefinition/StructureDefinition-mii-pr-icu-score.json)
@@ -71,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score",
   "title" : "MII PR ICU Score",
   "status" : "active",
-  "date" : "2026-12-21T18:20:54+00:00",
+  "date" : "2026-12-21T22:50:27+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

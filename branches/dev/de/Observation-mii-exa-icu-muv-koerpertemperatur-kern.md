@@ -50,7 +50,7 @@ Profil: [SD MII ICU Koerpertemperatur Kern](https://simplifier.net/resolve?scope
     },
     {
       "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
+      "version" : "http://snomed.info/sct/11000274103/version/20261115",
       "code" : "276885007",
       "display" : "Core body temperature (observable entity)"
     },
@@ -58,7 +58,7 @@ Profil: [SD MII ICU Koerpertemperatur Kern](https://simplifier.net/resolve?scope
       "system" : "urn:iso:std:iso:11073:10101",
       "version" : "2024-12-05",
       "code" : "150364",
-      "display" : "Body temperature - Core"
+      "display" : "MDC_TEMP_BODY"
     },
     {
       "system" : "http://loinc.org",
