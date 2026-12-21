@@ -30,7 +30,7 @@
   "title" : "MII VS ICU CAM-ICU Result",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-21T14:23:47+00:00",
+  "date" : "2026-12-21T16:56:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

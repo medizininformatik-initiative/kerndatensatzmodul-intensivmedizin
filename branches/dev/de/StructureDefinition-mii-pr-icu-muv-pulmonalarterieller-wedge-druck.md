@@ -74,7 +74,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Pulmonalarterieller_Wedge_Druck",
   "title" : "MII PR ICU MUV Pulmonalarterieller Wedge-Druck",
   "status" : "draft",
-  "date" : "2026-12-21T14:23:47+00:00",
+  "date" : "2026-12-21T16:56:00+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
