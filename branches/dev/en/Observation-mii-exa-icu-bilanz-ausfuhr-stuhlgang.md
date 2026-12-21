@@ -14,7 +14,7 @@ Profile: [MII PR ICU Bilanz Ausfuhr Stuhlgang](https://simplifier.net/resolve?sc
 
 **category**: Fluid balance observable (observable entity)
 
-**code**: Enteral fluid loss (observable entity)
+**code**: Output.stool [Volume]
 
 **subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
@@ -49,12 +49,6 @@ Profile: [MII PR ICU Bilanz Ausfuhr Stuhlgang](https://simplifier.net/resolve?sc
   }],
   "code" : {
     "coding" : [{
-      "system" : "http://snomed.info/sct",
-      "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-      "code" : "251849009",
-      "display" : "Enteral fluid loss (observable entity)"
-    },
-    {
       "system" : "http://loinc.org",
       "version" : "2.83",
       "code" : "9217-1",

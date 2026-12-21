@@ -22,7 +22,7 @@ Profile: [MII PR ICU Inspiratorische Sauerstofffraktion](StructureDefinition-mii
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-23 10:30:10+0100
 
-**value**: 0.3 % (Details: UCUM code% = '%')
+**value**: 30 % (Details: UCUM code% = '%')
 
 **device**: [DeviceMetric: type = Artificial ventilation (regime/therapy); category = setting](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.md)
 
@@ -55,12 +55,6 @@ Profile: [MII PR ICU Inspiratorische Sauerstofffraktion](StructureDefinition-mii
       "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "250774007",
       "display" : "Inspired oxygen concentration (observable entity)"
-    },
-    {
-      "system" : "http://loinc.org",
-      "version" : "2.83",
-      "code" : "19994-3",
-      "display" : "Oxygen/Total gas setting [Volume Fraction] Ventilator"
     }]
   },
   "subject" : {
@@ -71,7 +65,7 @@ Profile: [MII PR ICU Inspiratorische Sauerstofffraktion](StructureDefinition-mii
     "end" : "2019-12-23T10:30:10+01:00"
   },
   "valueQuantity" : {
-    "value" : 0.3,
+    "value" : 30,
     "unit" : "%",
     "system" : "http://unitsofmeasure.org",
     "code" : "%"

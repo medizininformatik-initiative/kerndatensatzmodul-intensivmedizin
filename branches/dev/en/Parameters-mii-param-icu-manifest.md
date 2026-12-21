@@ -23,11 +23,11 @@
   },
   {
     "name" : "system-version",
-    "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+    "valueCanonical" : "http://unitsofmeasure.org|2.2"
   },
   {
     "name" : "system-version",
-    "valueCanonical" : "http://unitsofmeasure.org|3.0.1"
+    "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
   },
   {
     "name" : "default-canonical-version",

@@ -2,7 +2,7 @@
 
 ## Resource Profile: MII PR ICU Dynamische Compliance (Legacy) 
 
-## Clinical distinction
+### Clinical distinction
 
 The replacement profiles are drafts and are omitted from release builds. Their development status and profile pages are available through the [development IG profile overview](https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/branches/dev/en/profiles.html).
 
@@ -17,7 +17,7 @@ The codes identify concepts; their names do not prove which pressure a device us
 
 Both new profiles describe dynamic measurements, not static compliance. They support one Quantity in `mL/cm[H2O]` or `dataAbsentReason`, never both. Additional measurement codings are excluded, including IEEE `151692` and `152600`. In particular, IEEE `151692` is not treated as an exact equivalent: its refid suggests dynamic lung compliance, while its definition refers to transthoracic pressure and its common term is thoracic compliance. LOINC lists IEEE relationships, but this alone does not resolve that definitional ambiguity.
 
-## Existing data and migration
+### Existing data and migration
 
 The [former mixed-coded profile](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md) is retired. Its canonical and historical instance constraints remain unchanged so existing references are retained. The legacy example illustrates historical data, not a recommended new mapping.
 
@@ -55,7 +55,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-d
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance",
   "title" : "MII PR ICU Dynamische Compliance (Legacy)",
   "status" : "retired",
-  "date" : "2026-12-21T09:13:23+00:00",
+  "date" : "2026-12-21T12:27:12+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

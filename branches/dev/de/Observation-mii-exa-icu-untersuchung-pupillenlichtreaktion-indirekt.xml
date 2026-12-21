@@ -7,7 +7,7 @@
   </meta>
   <language value="de"/>
   <text>
-    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt</b></p><a name="de-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt"> </a><a name="de-hcmii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt">MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 113147002}">Pupil reaction to light</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)</a></p><p><b>effective</b>: 2019-12-23 09:30:10+0100 --&gt; 2019-12-24 09:30:10+0100</p><p><b>bodySite</b>: <span title="Codes:{http://snomed.info/sct 16089004}">Structure of pupil of left eye</span></p></div>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt</b></p><a name="de-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt"> </a><a name="de-hcmii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="https://simplifier.net/resolve?scope=de.gematik.isik@6.0.0&amp;canonical=https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt">MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category exam}">Exam</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 84917001}">Indirect light pupillary reflex</span></p><p><b>subject</b>: <a href="Patient-mii-exa-icu-patient.html">Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)</a></p><p><b>effective</b>: 2019-12-23 09:30:10+0100 --&gt; 2019-12-24 09:30:10+0100</p><p><b>value</b>: <span title="Codes:{http://loinc.org LA25441-9}">Reactive to light</span></p><p><b>bodySite</b>: <span title="Codes:{http://snomed.info/sct 16089004}">Structure of pupil of left eye</span></p></div>
   </text>
   <status value="final"/>
   <category>
@@ -21,8 +21,8 @@
     <coding>
       <system value="http://snomed.info/sct"/>
       <version value="http://snomed.info/sct/900000000000207008/version/20260701"/>
-      <code value="113147002"/>
-      <display value="Pupil reaction to light"/>
+      <code value="84917001"/>
+      <display value="Indirect light pupillary reflex"/>
     </coding>
   </code>
   <subject>
@@ -32,6 +32,14 @@
     <start value="2019-12-23T09:30:10+01:00"/>
     <end value="2019-12-24T09:30:10+01:00"/>
   </effectivePeriod>
+  <valueCodeableConcept>
+    <coding>
+      <system value="http://loinc.org"/>
+      <version value="2.83"/>
+      <code value="LA25441-9"/>
+      <display value="Reactive to light"/>
+    </coding>
+  </valueCodeableConcept>
   <bodySite>
     <coding>
       <system value="http://snomed.info/sct"/>

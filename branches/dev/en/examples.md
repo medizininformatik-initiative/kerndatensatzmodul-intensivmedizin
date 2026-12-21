@@ -2,7 +2,7 @@
 
 ## Examples
 
-This page lists the example instances of the **Intensive Care** module. The template ships the synthetic example [Max Mustermann-Testpatient](Patient-ExamplePatientInstance.md).
+This page lists the example instances of the **Intensive Care** module. The module uses the synthetic [example patient](Patient-mii-exa-icu-patient.md).
 
 **Synthetic data only** — never use real or realistic-looking patient data in examples.
 
@@ -10,7 +10,7 @@ This page lists the example instances of the **Intensive Care** module. The temp
 
 The module ships **169 examples** (at least one per profile family, incl. complete ventilation, balance, ECT, monitoring, examination and score chains). Every example is listed on the [artifacts summary](artifacts.md) under its profile, and each profile page lists its own examples in the **Examples** section.
 
-#### Extracorporeal procedures (20)
+### Extracorporeal procedures (20)
 
 | | |
 | :--- | :--- |
@@ -35,7 +35,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Ect Substituatvolumen](Observation-mii-exa-icu-ect-substituatvolumen.md) | [MII PR ICU Substituatvolumen](StructureDefinition-mii-pr-icu-ect-substituatvolumen.md) |
 | [Ect Venoeser Druck](Observation-mii-exa-icu-ect-venoeser-druck.md) | [MII PR ICU Venoeser Druck](StructureDefinition-mii-pr-icu-ect-venoeser-druck.md) |
 
-#### Ventilation values (39)
+### Ventilation values (39)
 
 | | |
 | :--- | :--- |
@@ -49,7 +49,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Vent Beatmungszeit Auf Hohem Druck](Observation-mii-exa-icu-vent-beatmungszeit-auf-hohem-druck.md) | [MII PR ICU Beatmungszeit Hohem Druck](StructureDefinition-mii-pr-icu-vent-beatmungszeit-hohem-druck.md) |
 | [Vent Beatmungszeit Auf Niedrigem Druck](Observation-mii-exa-icu-vent-beatmungszeit-auf-niedrigem-druck.md) | [MII PR ICU Beatmungszeit Niedrigem Druck](StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.md) |
 | [Vent Druckdifferenz Beatmung](Observation-mii-exa-icu-vent-druckdifferenz-beatmung.md) | [MII PR ICU Druckdifferenz Beatmung](StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.md) |
-| [Vent Dynamische Kompliance](Observation-mii-exa-icu-vent-dynamische-kompliance.md) | [MII PR ICU Dynamische Compliance (Legacy)](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md) |
+| [Vent Dynamische Compliance](Observation-mii-exa-icu-vent-dynamische-kompliance.md) | [MII PR ICU Dynamische Compliance (Legacy)](StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.md) |
 | [Vent Dynamische Lungencompliance](Observation-mii-exa-icu-vent-dynamische-lungencompliance.md) | [MII PR ICU Dynamische Lungencompliance](StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.md) |
 | [Vent Eingestellte Parameter Beatmung](DeviceMetric-mii-exa-icu-vent-eingestellte-parameter-beatmung.md) | [MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Beatmung](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.md) |
 | [Vent Eingestellter Inspiratorischer Gasfluss](Observation-mii-exa-icu-vent-eingestellter-inspiratorischer-gasfluss.md) | [MII PR ICU Eingestellter Inspiratorischer Gasfluss](StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.md) |
@@ -79,7 +79,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Vent Unterstuetzungsdruck Beatmung](Observation-mii-exa-icu-vent-unterstuetzungsdruck-beatmung.md) | [MII PR ICU Unterstuetzungsdruck Beatmung](StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.md) |
 | [Vent Zeitverhaeltnis Ein Ausatmung](Observation-mii-exa-icu-vent-zeitverhaeltnis-ein-ausatmung.md) | [MII PR ICU Zeitverhaeltnis Ein Ausatmung](StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.md) |
 
-#### Balances (24)
+### Balances (24)
 
 | | |
 | :--- | :--- |
@@ -108,7 +108,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Bilanz Kalorienziel Pro Tag](Observation-mii-exa-icu-bilanz-kalorienziel-pro-tag.md) | [MII PR ICU Kalorienziel pro Tag](StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.md) |
 | [Bilanz Tagesbilanz Fluessigkeit](Observation-mii-exa-icu-bilanz-tagesbilanz-fluessigkeit.md) | [MII PR ICU Bilanz Tagesbilanz Fluessigkeit](extern-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.md)(ISiK) |
 
-#### Monitoring and vital signs (60)
+### Monitoring and vital signs (60)
 
 | | |
 | :--- | :--- |
@@ -173,7 +173,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Muv Zentralvenoeser Blutdruck](Observation-mii-exa-icu-muv-zentralvenoeser-blutdruck.md) | [SD MII ICU Zentralvenoeser Blutdruck](extern-sd-mii-icu-zentralvenoeser-blutdruck.md)(ISiK) |
 | [Muv Zerebraler Perfusionsdruck](Observation-mii-exa-icu-muv-zerebraler-perfusionsdruck.md) | [MII PR ICU MUV zerebraler Perfusionsdruck](extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.md)(ISiK) |
 
-#### Examinations (6)
+### Examinations (6)
 
 | | |
 | :--- | :--- |
@@ -184,7 +184,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Untersuchung Pupillenlichtreaktion Indirekt](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt.md) | [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.md)(ISiK) |
 | [Untersuchung Pupillensymmetrie](Observation-mii-exa-icu-untersuchung-pupillensymmetrie.md) | [MII PR ICU Untersuchung Pupillensymmetrie](extern-mii-pr-icu-untersuchung-pupillensymmetrie.md)(ISiK) |
 
-#### Clinical assessments (4)
+### Clinical assessments (4)
 
 | | |
 | :--- | :--- |
@@ -193,7 +193,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Kontraindikation Enterale Ernaehrung](Observation-mii-exa-icu-kontraindikation-enterale-ernaehrung.md) | [MII PR ICU Kontraindikation Enterale Ernaehrung](StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung.md) |
 | [Kontraindikation Medikamentoese Thromboseprophylaxe](Observation-mii-exa-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md) | [MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe](StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.md) |
 
-#### Scores (15)
+### Scores (15)
 
 | | |
 | :--- | :--- |
@@ -213,7 +213,7 @@ The module ships **169 examples** (at least one per profile family, incl. comple
 | [Score Sos Pd](Observation-mii-exa-icu-score-sos-pd.md) | [MII PR ICU Score SOS-PD](StructureDefinition-mii-pr-icu-score-sos-pd.md) |
 | [Score Visuelle Analogskala](Observation-mii-exa-icu-score-visuelle-analogskala.md) | [MII PR ICU Score Visuelle Analogskala](StructureDefinition-mii-pr-icu-score-visuelle-analogskala.md) |
 
-#### Without profile assignment (1)
+### Without profile assignment (1)
 
 | Example | illustrates profile | |—|—| | [Patient](Patient-mii-exa-icu-patient.md) | — | 
 

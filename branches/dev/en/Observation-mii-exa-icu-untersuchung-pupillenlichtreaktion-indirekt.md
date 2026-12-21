@@ -14,11 +14,13 @@ Profile: [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](https://simpli
 
 **category**: Exam
 
-**code**: Pupil reaction to light
+**code**: Indirect light pupillary reflex
 
 **subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Medical record number: 111)](Patient-mii-exa-icu-patient.md)
 
 **effective**: 2019-12-23 09:30:10+0100 --> 2019-12-24 09:30:10+0100
+
+**value**: Reactive to light
 
 **bodySite**: Structure of pupil of left eye
 
@@ -45,8 +47,8 @@ Profile: [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](https://simpli
     "coding" : [{
       "system" : "http://snomed.info/sct",
       "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
-      "code" : "113147002",
-      "display" : "Pupil reaction to light"
+      "code" : "84917001",
+      "display" : "Indirect light pupillary reflex"
     }]
   },
   "subject" : {
@@ -55,6 +57,14 @@ Profile: [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](https://simpli
   "effectivePeriod" : {
     "start" : "2019-12-23T09:30:10+01:00",
     "end" : "2019-12-24T09:30:10+01:00"
+  },
+  "valueCodeableConcept" : {
+    "coding" : [{
+      "system" : "http://loinc.org",
+      "version" : "2.83",
+      "code" : "LA25441-9",
+      "display" : "Reactive to light"
+    }]
   },
   "bodySite" : {
     "coding" : [{

@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "875ce26d-fbae-43da-81e2-45f41e154a76",
+  "id" : "49dc5f29-7e7c-4ad8-acb3-bb10a760e029",
   "meta" : {
-    "lastUpdated" : "2026-12-21T09:13:23.664+00:00"
+    "lastUpdated" : "2026-12-21T12:27:12.787+00:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -20,8 +20,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5c0d4e19-1d52-4024-bb4d-c2c988bac26a",
-        "timestamp" : "2026-12-21T09:29:38+00:00",
+        "identifier" : "urn:uuid:1b7a3429-860b-4f02-a145-76abf7cae05c",
+        "timestamp" : "2026-12-21T12:44:07+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -46,11 +46,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -92,8 +92,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5c0d4e19-1d52-4024-bb4d-c2c988bac26a",
-        "timestamp" : "2026-12-21T09:29:38+00:00",
+        "identifier" : "urn:uuid:1b7a3429-860b-4f02-a145-76abf7cae05c",
+        "timestamp" : "2026-12-21T12:44:07+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -118,11 +118,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -164,8 +164,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:869c32dd-306d-4656-9e03-de4343ac599b",
-        "timestamp" : "2026-12-21T09:29:38+00:00",
+        "identifier" : "urn:uuid:e7095a1c-43eb-4fd9-b317-8592fe7bd420",
+        "timestamp" : "2026-12-21T12:44:08+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -190,11 +190,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -236,8 +236,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c2206c0b-f545-466f-b89f-6beb6414c8fa",
-        "timestamp" : "2026-12-21T09:29:39+00:00",
+        "identifier" : "urn:uuid:236d1120-95c5-4db3-875b-e958bba291af",
+        "timestamp" : "2026-12-21T12:44:08+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -262,11 +262,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -328,8 +328,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c2206c0b-f545-466f-b89f-6beb6414c8fa",
-        "timestamp" : "2026-12-21T09:29:39+00:00",
+        "identifier" : "urn:uuid:236d1120-95c5-4db3-875b-e958bba291af",
+        "timestamp" : "2026-12-21T12:44:08+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -354,11 +354,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -420,8 +420,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b511bb2b-3a62-492c-9696-c24eb143f448",
-        "timestamp" : "2026-12-21T09:29:39+00:00",
+        "identifier" : "urn:uuid:b58eb2ae-a5c7-454b-9685-085f1dc42234",
+        "timestamp" : "2026-12-21T12:44:09+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -446,11 +446,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -512,8 +512,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4cb580a2-8df6-47fe-a6a7-1fd58f8c07dd",
-        "timestamp" : "2026-12-21T09:29:40+00:00",
+        "identifier" : "urn:uuid:d7915f4c-e6e9-4c5b-b16b-4afbf6b07dc5",
+        "timestamp" : "2026-12-21T12:44:09+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -538,11 +538,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -579,8 +579,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4cb580a2-8df6-47fe-a6a7-1fd58f8c07dd",
-        "timestamp" : "2026-12-21T09:29:40+00:00",
+        "identifier" : "urn:uuid:d7915f4c-e6e9-4c5b-b16b-4afbf6b07dc5",
+        "timestamp" : "2026-12-21T12:44:09+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -605,11 +605,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -646,8 +646,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3990db9f-d954-401c-9bf1-6f48ca47ab96",
-        "timestamp" : "2026-12-21T09:29:40+00:00",
+        "identifier" : "urn:uuid:b8fb0e1e-c013-4272-93e2-3c3fb182b68d",
+        "timestamp" : "2026-12-21T12:44:10+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -672,11 +672,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -713,8 +713,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c6611891-da88-4578-a4c8-240d9efa39b1",
-        "timestamp" : "2026-12-21T09:29:40+00:00",
+        "identifier" : "urn:uuid:afce0eb0-0045-4077-b2d2-b5a772273bf9",
+        "timestamp" : "2026-12-21T12:44:10+00:00",
         "total" : 33,
         "offset" : 0,
         "parameter" : [{
@@ -739,11 +739,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -940,8 +940,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c6611891-da88-4578-a4c8-240d9efa39b1",
-        "timestamp" : "2026-12-21T09:29:40+00:00",
+        "identifier" : "urn:uuid:afce0eb0-0045-4077-b2d2-b5a772273bf9",
+        "timestamp" : "2026-12-21T12:44:10+00:00",
         "total" : 33,
         "offset" : 0,
         "parameter" : [{
@@ -966,11 +966,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1167,8 +1167,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2eca2747-ce7f-4862-9ff5-0583e7a7256e",
-        "timestamp" : "2026-12-21T09:29:41+00:00",
+        "identifier" : "urn:uuid:20a5d882-5ffa-4e05-91a5-1b0922bf9933",
+        "timestamp" : "2026-12-21T12:44:11+00:00",
         "total" : 33,
         "offset" : 0,
         "parameter" : [{
@@ -1193,11 +1193,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1394,8 +1394,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:173cb15a-cd00-4f40-a042-aa2db07911b4",
-        "timestamp" : "2026-12-21T09:29:41+00:00",
+        "identifier" : "urn:uuid:0ac1259c-fb4d-4fc7-be64-6a68a166d1d8",
+        "timestamp" : "2026-12-21T12:44:11+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1420,11 +1420,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1466,8 +1466,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:173cb15a-cd00-4f40-a042-aa2db07911b4",
-        "timestamp" : "2026-12-21T09:29:41+00:00",
+        "identifier" : "urn:uuid:0ac1259c-fb4d-4fc7-be64-6a68a166d1d8",
+        "timestamp" : "2026-12-21T12:44:11+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1492,11 +1492,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1538,8 +1538,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:41efa29c-430a-4c0c-b8a4-9999392b058f",
-        "timestamp" : "2026-12-21T09:29:42+00:00",
+        "identifier" : "urn:uuid:f1844bbb-1787-4d5a-80f1-71da7c8b35a6",
+        "timestamp" : "2026-12-21T12:44:12+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1564,11 +1564,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1610,8 +1610,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f31927a3-953c-46a2-b2bc-6a5167a8ce93",
-        "timestamp" : "2026-12-21T09:29:42+00:00",
+        "identifier" : "urn:uuid:989152f4-3875-4f24-a0fb-288432617494",
+        "timestamp" : "2026-12-21T12:44:12+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1636,11 +1636,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1682,8 +1682,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f31927a3-953c-46a2-b2bc-6a5167a8ce93",
-        "timestamp" : "2026-12-21T09:29:42+00:00",
+        "identifier" : "urn:uuid:989152f4-3875-4f24-a0fb-288432617494",
+        "timestamp" : "2026-12-21T12:44:12+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1708,11 +1708,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1754,8 +1754,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4061382a-516f-419b-8ba5-9c4cd89e6edb",
-        "timestamp" : "2026-12-21T09:29:43+00:00",
+        "identifier" : "urn:uuid:c7f42029-2417-46f7-bffe-f31fc115406c",
+        "timestamp" : "2026-12-21T12:44:13+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1780,11 +1780,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1826,8 +1826,8 @@
       "status" : "draft",
       "experimental" : true,
       "expansion" : {
-        "identifier" : "urn:uuid:ed0ef9de-bac8-4f97-a0a9-f514ca26dd50",
-        "timestamp" : "2026-12-21T09:29:43+00:00",
+        "identifier" : "urn:uuid:04a4e778-1d3d-4226-9325-cff1f70a0683",
+        "timestamp" : "2026-12-21T12:44:13+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -1860,11 +1860,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -1921,8 +1921,8 @@
       "status" : "draft",
       "experimental" : true,
       "expansion" : {
-        "identifier" : "urn:uuid:ed0ef9de-bac8-4f97-a0a9-f514ca26dd50",
-        "timestamp" : "2026-12-21T09:29:43+00:00",
+        "identifier" : "urn:uuid:04a4e778-1d3d-4226-9325-cff1f70a0683",
+        "timestamp" : "2026-12-21T12:44:13+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -1955,11 +1955,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -2016,8 +2016,8 @@
       "status" : "draft",
       "experimental" : true,
       "expansion" : {
-        "identifier" : "urn:uuid:730442a4-88ae-4161-b1f5-287885930acd",
-        "timestamp" : "2026-12-21T09:29:44+00:00",
+        "identifier" : "urn:uuid:34e524ad-9877-4bef-97c1-a3dde0b2f138",
+        "timestamp" : "2026-12-21T12:44:14+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -2050,11 +2050,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -2111,8 +2111,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08c7aa94-190d-4aec-bcd2-13cac06a0b42",
-        "timestamp" : "2026-12-21T09:29:44+00:00",
+        "identifier" : "urn:uuid:55b635e7-eda3-4190-a1d2-4d8115fb0cf2",
+        "timestamp" : "2026-12-21T12:44:14+00:00",
         "total" : 50,
         "offset" : 0,
         "parameter" : [{
@@ -2137,11 +2137,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -2423,8 +2423,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08c7aa94-190d-4aec-bcd2-13cac06a0b42",
-        "timestamp" : "2026-12-21T09:29:44+00:00",
+        "identifier" : "urn:uuid:55b635e7-eda3-4190-a1d2-4d8115fb0cf2",
+        "timestamp" : "2026-12-21T12:44:14+00:00",
         "total" : 50,
         "offset" : 0,
         "parameter" : [{
@@ -2449,11 +2449,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -2735,8 +2735,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:39a12b84-6ac2-4c1c-8ad9-f0bfc49e5136",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:2936c69e-7153-4033-96a4-af14e19d710b",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 50,
         "offset" : 0,
         "parameter" : [{
@@ -2761,11 +2761,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -3046,7 +3046,7 @@
       "title" : "MII VS ICU Code Klinische Beurteilung",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-21T09:13:23+00:00",
+      "date" : "2026-12-21T12:27:12+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3055,8 +3055,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:89126cf9-82a8-45fa-a816-feb5a8dbdab1",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:68eb094f-a9a8-4360-9f43-b53e611e6bd4",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -3124,7 +3124,7 @@
       "title" : "MII VS ICU Code Klinische Beurteilung",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-21T09:13:23+00:00",
+      "date" : "2026-12-21T12:27:12+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3133,8 +3133,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:89126cf9-82a8-45fa-a816-feb5a8dbdab1",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:68eb094f-a9a8-4360-9f43-b53e611e6bd4",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -3202,7 +3202,7 @@
       "title" : "MII VS ICU Code Klinische Beurteilung",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-21T09:13:23+00:00",
+      "date" : "2026-12-21T12:27:12+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3211,8 +3211,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:9fdc8cd7-be70-446e-895a-02a4a577f949",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:3ce63971-e3bc-4506-b092-0397b64a1810",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -3276,7 +3276,7 @@
       "title" : "MII VS ICU Code Kontraindikation",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-21T09:13:23+00:00",
+      "date" : "2026-12-21T12:27:12+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3285,8 +3285,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:2d7ff5a1-49eb-44d5-8c0b-8ce4198e013d",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:d5454316-5945-4936-b630-067ef3e44494",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -3345,7 +3345,7 @@
       "title" : "MII VS ICU Code Kontraindikation",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-21T09:13:23+00:00",
+      "date" : "2026-12-21T12:27:12+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3354,8 +3354,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:2d7ff5a1-49eb-44d5-8c0b-8ce4198e013d",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:d5454316-5945-4936-b630-067ef3e44494",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -3414,7 +3414,7 @@
       "title" : "MII VS ICU Code Kontraindikation",
       "status" : "draft",
       "experimental" : true,
-      "date" : "2026-12-21T09:13:23+00:00",
+      "date" : "2026-12-21T12:27:12+00:00",
       "jurisdiction" : [{
         "coding" : [{
           "system" : "urn:iso:std:iso:3166",
@@ -3423,8 +3423,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:bb16c7cc-bd63-418f-82f8-6678c63f9b37",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:acd236f3-b5fa-4f5a-b17f-b0d2f0651872",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -3481,8 +3481,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f9a63604-7371-4579-954c-fccb1ede67da",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:ee01a5b1-f8a9-4c11-a5e4-2aba824d1642",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 54,
         "offset" : 0,
         "parameter" : [{
@@ -3511,11 +3511,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -3817,8 +3817,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f9a63604-7371-4579-954c-fccb1ede67da",
-        "timestamp" : "2026-12-21T09:29:45+00:00",
+        "identifier" : "urn:uuid:ee01a5b1-f8a9-4c11-a5e4-2aba824d1642",
+        "timestamp" : "2026-12-21T12:44:15+00:00",
         "total" : 54,
         "offset" : 0,
         "parameter" : [{
@@ -3847,11 +3847,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -4153,8 +4153,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:bd80fe89-bfdb-4a93-9755-6bd0012ce220",
-        "timestamp" : "2026-12-21T09:29:46+00:00",
+        "identifier" : "urn:uuid:15c36315-29f1-4bed-bca0-b88aeaeed3ff",
+        "timestamp" : "2026-12-21T12:44:16+00:00",
         "total" : 54,
         "offset" : 0,
         "parameter" : [{
@@ -4183,11 +4183,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -4489,8 +4489,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4f9ff4f4-2198-4f2f-8e79-3f8d7f6dd618",
-        "timestamp" : "2026-12-21T09:29:46+00:00",
+        "identifier" : "urn:uuid:e1d6fb7e-45c0-4d26-98a9-b3194cf89710",
+        "timestamp" : "2026-12-21T12:44:16+00:00",
         "total" : 56,
         "offset" : 0,
         "parameter" : [{
@@ -4515,11 +4515,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -4831,8 +4831,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:4f9ff4f4-2198-4f2f-8e79-3f8d7f6dd618",
-        "timestamp" : "2026-12-21T09:29:46+00:00",
+        "identifier" : "urn:uuid:e1d6fb7e-45c0-4d26-98a9-b3194cf89710",
+        "timestamp" : "2026-12-21T12:44:16+00:00",
         "total" : 56,
         "offset" : 0,
         "parameter" : [{
@@ -4857,11 +4857,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -5173,8 +5173,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d5954f4b-7be9-4e5c-b952-98f4a9d41612",
-        "timestamp" : "2026-12-21T09:29:47+00:00",
+        "identifier" : "urn:uuid:a3709d87-9721-4d3f-86bf-8be60164d21e",
+        "timestamp" : "2026-12-21T12:44:17+00:00",
         "total" : 56,
         "offset" : 0,
         "parameter" : [{
@@ -5199,11 +5199,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -5515,8 +5515,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9bc35cc5-9e62-4589-9b20-ad611f08bafa",
-        "timestamp" : "2026-12-21T09:29:47+00:00",
+        "identifier" : "urn:uuid:622888f8-24e1-4ed2-afc7-f8b5bb0640d7",
+        "timestamp" : "2026-12-21T12:44:17+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -5541,11 +5541,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -5792,8 +5792,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9bc35cc5-9e62-4589-9b20-ad611f08bafa",
-        "timestamp" : "2026-12-21T09:29:47+00:00",
+        "identifier" : "urn:uuid:622888f8-24e1-4ed2-afc7-f8b5bb0640d7",
+        "timestamp" : "2026-12-21T12:44:17+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -5818,11 +5818,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -6069,8 +6069,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9e7ee32c-06af-4fb6-baca-51e5dffa0b8f",
-        "timestamp" : "2026-12-21T09:29:48+00:00",
+        "identifier" : "urn:uuid:d5b6a2ea-5bfa-4db1-a521-611e1b92f520",
+        "timestamp" : "2026-12-21T12:44:18+00:00",
         "total" : 43,
         "offset" : 0,
         "parameter" : [{
@@ -6095,11 +6095,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -6346,8 +6346,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3bdd7854-5435-4618-b591-6a514f01cafb",
-        "timestamp" : "2026-12-21T09:29:48+00:00",
+        "identifier" : "urn:uuid:dd9dcf19-dc44-46ff-9e95-2a61271d1ecb",
+        "timestamp" : "2026-12-21T12:44:18+00:00",
         "total" : 21,
         "offset" : 0,
         "parameter" : [{
@@ -6376,11 +6376,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -6517,8 +6517,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3bdd7854-5435-4618-b591-6a514f01cafb",
-        "timestamp" : "2026-12-21T09:29:48+00:00",
+        "identifier" : "urn:uuid:dd9dcf19-dc44-46ff-9e95-2a61271d1ecb",
+        "timestamp" : "2026-12-21T12:44:18+00:00",
         "total" : 21,
         "offset" : 0,
         "parameter" : [{
@@ -6547,11 +6547,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -6688,8 +6688,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:bea52ab4-4aec-4d93-9a26-ec92fbcc2b79",
-        "timestamp" : "2026-12-21T09:29:49+00:00",
+        "identifier" : "urn:uuid:16ab2fee-bac2-474c-83ca-2be9ffe8672c",
+        "timestamp" : "2026-12-21T12:44:18+00:00",
         "total" : 21,
         "offset" : 0,
         "parameter" : [{
@@ -6718,11 +6718,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -6859,8 +6859,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e471a21f-bb63-4db3-af85-bea027c060dc",
-        "timestamp" : "2026-12-21T09:29:49+00:00",
+        "identifier" : "urn:uuid:5f9261b0-33ed-4955-a2a8-43534fe70d40",
+        "timestamp" : "2026-12-21T12:44:19+00:00",
         "total" : 30,
         "offset" : 0,
         "parameter" : [{
@@ -6885,11 +6885,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -7071,8 +7071,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:e471a21f-bb63-4db3-af85-bea027c060dc",
-        "timestamp" : "2026-12-21T09:29:49+00:00",
+        "identifier" : "urn:uuid:5f9261b0-33ed-4955-a2a8-43534fe70d40",
+        "timestamp" : "2026-12-21T12:44:19+00:00",
         "total" : 30,
         "offset" : 0,
         "parameter" : [{
@@ -7097,11 +7097,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -7283,8 +7283,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:08a87112-d47c-4f15-bd3b-983356ffdb66",
-        "timestamp" : "2026-12-21T09:29:50+00:00",
+        "identifier" : "urn:uuid:25167087-7e23-477a-b7ef-2ed49374c30d",
+        "timestamp" : "2026-12-21T12:44:19+00:00",
         "total" : 30,
         "offset" : 0,
         "parameter" : [{
@@ -7309,11 +7309,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -7495,8 +7495,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:58a51c58-4122-482b-b22f-6ff18930121b",
-        "timestamp" : "2026-12-21T09:29:50+00:00",
+        "identifier" : "urn:uuid:67c3a700-8ecc-4741-bfde-c70cc96f59be",
+        "timestamp" : "2026-12-21T12:44:20+00:00",
         "total" : 19,
         "offset" : 0,
         "parameter" : [{
@@ -7521,11 +7521,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -7652,8 +7652,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:58a51c58-4122-482b-b22f-6ff18930121b",
-        "timestamp" : "2026-12-21T09:29:50+00:00",
+        "identifier" : "urn:uuid:67c3a700-8ecc-4741-bfde-c70cc96f59be",
+        "timestamp" : "2026-12-21T12:44:20+00:00",
         "total" : 19,
         "offset" : 0,
         "parameter" : [{
@@ -7678,11 +7678,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -7809,8 +7809,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:91424800-c6ab-43f1-95b5-242ddb3c80c6",
-        "timestamp" : "2026-12-21T09:29:51+00:00",
+        "identifier" : "urn:uuid:0fcdcff8-3378-436f-bc62-9dd4a13d0054",
+        "timestamp" : "2026-12-21T12:44:20+00:00",
         "total" : 19,
         "offset" : 0,
         "parameter" : [{
@@ -7835,11 +7835,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -7966,8 +7966,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:04461f52-7765-4a7b-833c-4ddf99a54ba8",
-        "timestamp" : "2026-12-21T09:29:51+00:00",
+        "identifier" : "urn:uuid:c1cc6904-c4f9-463a-814f-8af9b2f93b23",
+        "timestamp" : "2026-12-21T12:44:21+00:00",
         "total" : 48307,
         "offset" : 0,
         "parameter" : [{
@@ -7996,11 +7996,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -13032,8 +13032,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:04461f52-7765-4a7b-833c-4ddf99a54ba8",
-        "timestamp" : "2026-12-21T09:29:51+00:00",
+        "identifier" : "urn:uuid:c1cc6904-c4f9-463a-814f-8af9b2f93b23",
+        "timestamp" : "2026-12-21T12:44:21+00:00",
         "total" : 48307,
         "offset" : 0,
         "parameter" : [{
@@ -13062,11 +13062,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -18098,8 +18098,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8e2f7583-e860-4e63-9703-870e4470573a",
-        "timestamp" : "2026-12-21T09:29:52+00:00",
+        "identifier" : "urn:uuid:b8f5f1cf-3977-4a55-ba56-fba6d3ca2691",
+        "timestamp" : "2026-12-21T12:44:21+00:00",
         "total" : 48307,
         "offset" : 0,
         "parameter" : [{
@@ -18128,11 +18128,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23164,8 +23164,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:da70b9fa-89ed-4e1d-a077-55acc316da6c",
-        "timestamp" : "2026-12-21T09:29:52+00:00",
+        "identifier" : "urn:uuid:d07ec7d0-d9a6-4f0d-810d-d1f30fee74be",
+        "timestamp" : "2026-12-21T12:44:22+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -23190,11 +23190,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23236,8 +23236,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:da70b9fa-89ed-4e1d-a077-55acc316da6c",
-        "timestamp" : "2026-12-21T09:29:52+00:00",
+        "identifier" : "urn:uuid:d07ec7d0-d9a6-4f0d-810d-d1f30fee74be",
+        "timestamp" : "2026-12-21T12:44:22+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -23262,11 +23262,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23308,8 +23308,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:0245f96b-9726-4181-83b6-05e91b093efc",
-        "timestamp" : "2026-12-21T09:29:53+00:00",
+        "identifier" : "urn:uuid:ccabeffa-7276-4f75-83c1-41bc0170408a",
+        "timestamp" : "2026-12-21T12:44:22+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -23334,11 +23334,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23380,8 +23380,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:377b3d83-7b4a-4388-96f8-6610225be5ca",
-        "timestamp" : "2026-12-21T09:29:53+00:00",
+        "identifier" : "urn:uuid:6c0c9025-6f7b-47ee-b777-362707bed69e",
+        "timestamp" : "2026-12-21T12:44:23+00:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -23406,11 +23406,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23497,8 +23497,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:377b3d83-7b4a-4388-96f8-6610225be5ca",
-        "timestamp" : "2026-12-21T09:29:53+00:00",
+        "identifier" : "urn:uuid:6c0c9025-6f7b-47ee-b777-362707bed69e",
+        "timestamp" : "2026-12-21T12:44:23+00:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -23523,11 +23523,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23614,8 +23614,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b70ad9ce-0cc8-48cc-96e0-16c1416a37ae",
-        "timestamp" : "2026-12-21T09:29:54+00:00",
+        "identifier" : "urn:uuid:c7c2c14e-41be-4d67-b523-67ab22956b45",
+        "timestamp" : "2026-12-21T12:44:23+00:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -23640,11 +23640,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -23731,8 +23731,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8fcdaf13-15c4-4a43-815b-785f175c712f",
-        "timestamp" : "2026-12-21T09:29:54+00:00",
+        "identifier" : "urn:uuid:d01bc9d6-326c-4685-84d4-0d588912ecb6",
+        "timestamp" : "2026-12-21T12:44:24+00:00",
         "total" : 82,
         "offset" : 0,
         "parameter" : [{
@@ -23757,11 +23757,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -24203,8 +24203,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8fcdaf13-15c4-4a43-815b-785f175c712f",
-        "timestamp" : "2026-12-21T09:29:54+00:00",
+        "identifier" : "urn:uuid:d01bc9d6-326c-4685-84d4-0d588912ecb6",
+        "timestamp" : "2026-12-21T12:44:24+00:00",
         "total" : 82,
         "offset" : 0,
         "parameter" : [{
@@ -24229,11 +24229,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -24675,8 +24675,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b3af284d-571b-44d4-aa24-e19ada57765a",
-        "timestamp" : "2026-12-21T09:29:55+00:00",
+        "identifier" : "urn:uuid:c4372cd9-8630-4a29-bbaf-8cb23b08290c",
+        "timestamp" : "2026-12-21T12:44:24+00:00",
         "total" : 82,
         "offset" : 0,
         "parameter" : [{
@@ -24701,11 +24701,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25147,8 +25147,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5140a8e5-10de-4980-abe8-a9b5bf665b37",
-        "timestamp" : "2026-12-21T09:29:55+00:00",
+        "identifier" : "urn:uuid:9e652f0e-fb64-42c1-bbb6-c4aafc3db29b",
+        "timestamp" : "2026-12-21T12:44:25+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -25173,11 +25173,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25229,8 +25229,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:5140a8e5-10de-4980-abe8-a9b5bf665b37",
-        "timestamp" : "2026-12-21T09:29:55+00:00",
+        "identifier" : "urn:uuid:9e652f0e-fb64-42c1-bbb6-c4aafc3db29b",
+        "timestamp" : "2026-12-21T12:44:25+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -25255,11 +25255,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25311,8 +25311,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:0fbce99c-30da-48c8-9fe8-d935aec72aa7",
-        "timestamp" : "2026-12-21T09:29:56+00:00",
+        "identifier" : "urn:uuid:0659fc7f-6961-472e-9d71-47d954b92657",
+        "timestamp" : "2026-12-21T12:44:25+00:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -25337,11 +25337,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25393,8 +25393,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a27f9f53-620c-4b44-bac7-84a15f599a79",
-        "timestamp" : "2026-12-21T09:29:56+00:00",
+        "identifier" : "urn:uuid:1703f08b-073f-4350-8b72-602a34f69ede",
+        "timestamp" : "2026-12-21T12:44:26+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -25419,11 +25419,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25485,8 +25485,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a27f9f53-620c-4b44-bac7-84a15f599a79",
-        "timestamp" : "2026-12-21T09:29:56+00:00",
+        "identifier" : "urn:uuid:1703f08b-073f-4350-8b72-602a34f69ede",
+        "timestamp" : "2026-12-21T12:44:26+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -25511,11 +25511,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25577,8 +25577,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8b5c2ae6-b9c0-4fce-a684-0c74cab53952",
-        "timestamp" : "2026-12-21T09:29:57+00:00",
+        "identifier" : "urn:uuid:111127e2-6f00-445e-9476-3f90088e2ce0",
+        "timestamp" : "2026-12-21T12:44:26+00:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -25603,11 +25603,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25669,8 +25669,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:02dfbe07-7d0b-460a-b0ed-e5e34ec42809",
-        "timestamp" : "2026-12-21T09:29:57+00:00",
+        "identifier" : "urn:uuid:cc92d0ba-1232-4527-831d-502a6d6c8e08",
+        "timestamp" : "2026-12-21T12:44:27+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -25695,11 +25695,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25756,8 +25756,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:02dfbe07-7d0b-460a-b0ed-e5e34ec42809",
-        "timestamp" : "2026-12-21T09:29:57+00:00",
+        "identifier" : "urn:uuid:cc92d0ba-1232-4527-831d-502a6d6c8e08",
+        "timestamp" : "2026-12-21T12:44:27+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -25782,11 +25782,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25843,8 +25843,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:38f1dd3e-8fb1-41e3-90b1-fa6e46504b2a",
-        "timestamp" : "2026-12-21T09:29:57+00:00",
+        "identifier" : "urn:uuid:6440f896-8711-4c5e-b4bb-09a64f1cc622",
+        "timestamp" : "2026-12-21T12:44:27+00:00",
         "total" : 5,
         "offset" : 0,
         "parameter" : [{
@@ -25869,11 +25869,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25930,8 +25930,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:7c244ce4-4bc7-440e-a065-ff440a8bdbd0",
-        "timestamp" : "2026-12-21T09:29:58+00:00",
+        "identifier" : "urn:uuid:59d33799-ee1c-4020-8435-eaa762d2d4dc",
+        "timestamp" : "2026-12-21T12:44:28+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -25956,11 +25956,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -25997,8 +25997,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:7c244ce4-4bc7-440e-a065-ff440a8bdbd0",
-        "timestamp" : "2026-12-21T09:29:58+00:00",
+        "identifier" : "urn:uuid:59d33799-ee1c-4020-8435-eaa762d2d4dc",
+        "timestamp" : "2026-12-21T12:44:28+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -26023,11 +26023,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26064,8 +26064,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:a8b87c9f-23c2-4715-b38b-9b88fdb6f887",
-        "timestamp" : "2026-12-21T09:29:58+00:00",
+        "identifier" : "urn:uuid:2bd6e471-07d1-4266-ba0e-4b64d43a995b",
+        "timestamp" : "2026-12-21T12:44:28+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -26090,11 +26090,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26130,8 +26130,8 @@
       "title" : "MII VS ICU Method Kalorienbedarf",
       "status" : "draft",
       "expansion" : {
-        "identifier" : "urn:uuid:d90e4904-594e-4cb0-972f-1a00bfb0e7c1",
-        "timestamp" : "2026-12-21T09:29:59+00:00",
+        "identifier" : "urn:uuid:74fbce57-6e83-49ef-8c13-efd95be54fe0",
+        "timestamp" : "2026-12-21T12:44:28+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26156,11 +26156,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26201,8 +26201,8 @@
       "title" : "MII VS ICU Method Kalorienbedarf",
       "status" : "draft",
       "expansion" : {
-        "identifier" : "urn:uuid:d90e4904-594e-4cb0-972f-1a00bfb0e7c1",
-        "timestamp" : "2026-12-21T09:29:59+00:00",
+        "identifier" : "urn:uuid:74fbce57-6e83-49ef-8c13-efd95be54fe0",
+        "timestamp" : "2026-12-21T12:44:28+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26227,11 +26227,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26272,8 +26272,8 @@
       "title" : "MII VS ICU Method Kalorienbedarf",
       "status" : "draft",
       "expansion" : {
-        "identifier" : "urn:uuid:157bce50-39e8-4499-bc8c-d4e928c1e867",
-        "timestamp" : "2026-12-21T09:29:59+00:00",
+        "identifier" : "urn:uuid:2b48a1e0-205f-42cd-b85f-8c634582e9b9",
+        "timestamp" : "2026-12-21T12:44:29+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26298,11 +26298,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26344,8 +26344,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:1a7da8cb-a533-4ade-bf6f-fe1a0b8ff000",
-        "timestamp" : "2026-12-21T09:30:00+00:00",
+        "identifier" : "urn:uuid:c230af7b-cc96-4a4e-b2c0-c06eb303de51",
+        "timestamp" : "2026-12-21T12:44:29+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26370,11 +26370,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26416,8 +26416,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:1a7da8cb-a533-4ade-bf6f-fe1a0b8ff000",
-        "timestamp" : "2026-12-21T09:30:00+00:00",
+        "identifier" : "urn:uuid:c230af7b-cc96-4a4e-b2c0-c06eb303de51",
+        "timestamp" : "2026-12-21T12:44:29+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26442,11 +26442,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26488,8 +26488,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:d6c2f570-5f45-4003-bbc3-d43ef05412d4",
-        "timestamp" : "2026-12-21T09:30:00+00:00",
+        "identifier" : "urn:uuid:2a030055-dbad-4409-86a1-d6db9c9ea600",
+        "timestamp" : "2026-12-21T12:44:30+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26514,11 +26514,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26560,8 +26560,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:578f8516-e4f9-49ab-8bc5-55b450ee3b37",
-        "timestamp" : "2026-12-21T09:30:01+00:00",
+        "identifier" : "urn:uuid:3e61f95b-477d-44cb-95af-0d019c0bea0e",
+        "timestamp" : "2026-12-21T12:44:30+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26586,11 +26586,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26632,8 +26632,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:578f8516-e4f9-49ab-8bc5-55b450ee3b37",
-        "timestamp" : "2026-12-21T09:30:01+00:00",
+        "identifier" : "urn:uuid:3e61f95b-477d-44cb-95af-0d019c0bea0e",
+        "timestamp" : "2026-12-21T12:44:30+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26658,11 +26658,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26704,8 +26704,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b6b791b5-da77-4685-a264-ad62f8de2da7",
-        "timestamp" : "2026-12-21T09:30:01+00:00",
+        "identifier" : "urn:uuid:81fdaeb2-c0ed-4f21-bdef-c12563741511",
+        "timestamp" : "2026-12-21T12:44:31+00:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -26730,11 +26730,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26776,8 +26776,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:44d2b608-bf9f-47e1-ae5a-92b0382147c2",
-        "timestamp" : "2026-12-21T09:30:02+00:00",
+        "identifier" : "urn:uuid:83fdbd5b-47bf-4bf0-a13f-be24738169be",
+        "timestamp" : "2026-12-21T12:44:31+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -26802,11 +26802,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26843,8 +26843,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:44d2b608-bf9f-47e1-ae5a-92b0382147c2",
-        "timestamp" : "2026-12-21T09:30:02+00:00",
+        "identifier" : "urn:uuid:83fdbd5b-47bf-4bf0-a13f-be24738169be",
+        "timestamp" : "2026-12-21T12:44:31+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -26869,11 +26869,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26910,8 +26910,8 @@
       "status" : "active",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:17164fd9-4d2e-4b0d-af26-3efe4fc6315f",
-        "timestamp" : "2026-12-21T09:30:02+00:00",
+        "identifier" : "urn:uuid:0c62b5b0-241c-4b2e-8502-7ec8f3f9f335",
+        "timestamp" : "2026-12-21T12:44:32+00:00",
         "total" : 1,
         "offset" : 0,
         "parameter" : [{
@@ -26936,11 +26936,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -26977,8 +26977,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:694bd570-0b4a-4089-925d-433edb03e898",
-        "timestamp" : "2026-12-21T09:30:03+00:00",
+        "identifier" : "urn:uuid:1931dad4-275e-4d38-a0bd-fb9fb6f1e576",
+        "timestamp" : "2026-12-21T12:44:32+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -27003,11 +27003,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -27054,8 +27054,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:694bd570-0b4a-4089-925d-433edb03e898",
-        "timestamp" : "2026-12-21T09:30:03+00:00",
+        "identifier" : "urn:uuid:1931dad4-275e-4d38-a0bd-fb9fb6f1e576",
+        "timestamp" : "2026-12-21T12:44:32+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -27080,11 +27080,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -27131,8 +27131,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:0aff5fb4-a1b3-4fa2-a1e0-6edb27366e02",
-        "timestamp" : "2026-12-21T09:30:03+00:00",
+        "identifier" : "urn:uuid:d714c7d9-b94d-48d7-ae07-31217644d191",
+        "timestamp" : "2026-12-21T12:44:33+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -27157,11 +27157,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -27208,8 +27208,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:1330fc8e-110f-46d3-97df-b8d57069b582",
-        "timestamp" : "2026-12-21T09:30:03+00:00",
+        "identifier" : "urn:uuid:2557f04f-9caf-49af-99a8-f4b7106b573c",
+        "timestamp" : "2026-12-21T12:44:33+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -27234,11 +27234,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -27285,8 +27285,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:1330fc8e-110f-46d3-97df-b8d57069b582",
-        "timestamp" : "2026-12-21T09:30:03+00:00",
+        "identifier" : "urn:uuid:2557f04f-9caf-49af-99a8-f4b7106b573c",
+        "timestamp" : "2026-12-21T12:44:33+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -27311,11 +27311,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -27362,8 +27362,8 @@
       "status" : "draft",
       "experimental" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:c1104dfc-5342-4666-87f0-756de7865c33",
-        "timestamp" : "2026-12-21T09:30:04+00:00",
+        "identifier" : "urn:uuid:c4103acf-ab8d-4298-a4c1-55782e54f339",
+        "timestamp" : "2026-12-21T12:44:34+00:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -27388,11 +27388,11 @@
         },
         {
           "name" : "system-version",
-          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
+          "valueUri" : "http://unitsofmeasure.org|2.2"
         },
         {
           "name" : "system-version",
-          "valueUri" : "http://unitsofmeasure.org|3.0.1"
+          "valueUri" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai|2027.0.0"
         },
         {
           "name" : "excludeNested",
@@ -27420,6 +27420,1101 @@
           "system" : "http://snomed.info/sct",
           "code" : "1187491009",
           "display" : "Sequential Organ Failure Assessment score"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-|25\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0%</td><td>%</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;%&quot;, &quot;display&quot;: &quot;%&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;%&quot;/&gt;&lt;display value=&quot;%&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-1\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a01</td><td>1</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;1&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;1&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_percent_1",
+      "title" : "MII VS ICU Unit equivalent percent 1",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:4d7503ac-97f5-4038-ac0d-202d318e4589",
+        "timestamp" : "2026-12-21T12:44:39.297Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "%",
+          "display" : "%"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "1",
+          "display" : "1"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-|25\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0%</td><td>%</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;%&quot;, &quot;display&quot;: &quot;%&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;%&quot;/&gt;&lt;display value=&quot;%&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-1\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a01</td><td>1</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;1&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;1&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_percent_1",
+      "title" : "MII VS ICU Unit equivalent percent 1",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:4d7503ac-97f5-4038-ac0d-202d318e4589",
+        "timestamp" : "2026-12-21T12:44:39.297Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "%",
+          "display" : "%"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "1",
+          "display" : "1"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-|25\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0%</td><td>%</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;%&quot;, &quot;display&quot;: &quot;%&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;%&quot;/&gt;&lt;display value=&quot;%&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-1\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a01</td><td>1</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;1&quot;, &quot;display&quot;: &quot;1&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;1&quot;/&gt;&lt;display value=&quot;1&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_percent_1",
+      "title" : "MII VS ICU Unit equivalent percent 1",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:5f24f835-0a92-4b8d-a4c6-e2d04cf46377",
+        "timestamp" : "2026-12-21T12:44:39.536Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "%",
+          "display" : "%"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "1",
+          "display" : "1"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0/min</td><td>/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;/min&quot;, &quot;display&quot;: &quot;/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;/min&quot;/&gt;&lt;display value=&quot;/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-1/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a01/min</td><td>1/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;1/min&quot;, &quot;display&quot;: &quot;1/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;1/min&quot;/&gt;&lt;display value=&quot;1/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_beats_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM beats per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:8c29cbd7-af9d-4c51-ab69-237a961b08fe",
+        "timestamp" : "2026-12-21T12:44:44.761Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "/min",
+          "display" : "/min"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "1/min",
+          "display" : "1/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0/min</td><td>/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;/min&quot;, &quot;display&quot;: &quot;/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;/min&quot;/&gt;&lt;display value=&quot;/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-1/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a01/min</td><td>1/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;1/min&quot;, &quot;display&quot;: &quot;1/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;1/min&quot;/&gt;&lt;display value=&quot;1/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_beats_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM beats per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:8c29cbd7-af9d-4c51-ab69-237a961b08fe",
+        "timestamp" : "2026-12-21T12:44:44.761Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "/min",
+          "display" : "/min"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "1/min",
+          "display" : "1/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0/min</td><td>/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;/min&quot;, &quot;display&quot;: &quot;/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;/min&quot;/&gt;&lt;display value=&quot;/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-1/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a01/min</td><td>1/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;1/min&quot;, &quot;display&quot;: &quot;1/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;1/min&quot;/&gt;&lt;display value=&quot;1/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_beats_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM beats per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:5c3229e2-74e3-4318-9c54-178d635945aa",
+        "timestamp" : "2026-12-21T12:44:45.004Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "/min",
+          "display" : "/min"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "1/min",
+          "display" : "1/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 1 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0/min</td><td>/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;/min&quot;, &quot;display&quot;: &quot;/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;/min&quot;/&gt;&lt;display value=&quot;/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_breaths_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM breaths per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:8b1a97b6-3964-4e30-b073-e347582f8622",
+        "timestamp" : "2026-12-21T12:44:46.802Z",
+        "total" : 1,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "/min",
+          "display" : "/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 1 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0/min</td><td>/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;/min&quot;, &quot;display&quot;: &quot;/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;/min&quot;/&gt;&lt;display value=&quot;/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_breaths_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM breaths per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:8b1a97b6-3964-4e30-b073-e347582f8622",
+        "timestamp" : "2026-12-21T12:44:46.802Z",
+        "total" : 1,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "/min",
+          "display" : "/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 1 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0/min</td><td>/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;/min&quot;, &quot;display&quot;: &quot;/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;/min&quot;/&gt;&lt;display value=&quot;/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_breaths_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM breaths per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:ea8371ad-cdeb-4393-b215-efbd6f43caaa",
+        "timestamp" : "2026-12-21T12:44:53.018Z",
+        "total" : 1,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "/min",
+          "display" : "/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 4 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-dyn.s/(cm5.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0dyn.s/(cm5.m2)</td><td>dyn.s/(cm5.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;dyn.s/(cm5.m2)&quot;, &quot;display&quot;: &quot;dyn.s/(cm5.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;dyn.s/(cm5.m2)&quot;/&gt;&lt;display value=&quot;dyn.s/(cm5.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-(dyn.s)/(cm5.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0(dyn.s)/(cm5.m2)</td><td>(dyn.s)/(cm5.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;(dyn.s)/(cm5.m2)&quot;, &quot;display&quot;: &quot;(dyn.s)/(cm5.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;(dyn.s)/(cm5.m2)&quot;/&gt;&lt;display value=&quot;(dyn.s)/(cm5.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-dyn.s/cm5/m2\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0dyn.s/cm5/m2</td><td>dyn.s/cm5/m2</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;dyn.s/cm5/m2&quot;, &quot;display&quot;: &quot;dyn.s/cm5/m2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;dyn.s/cm5/m2&quot;/&gt;&lt;display value=&quot;dyn.s/cm5/m2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-(dyn.s)/cm5/m2\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0(dyn.s)/cm5/m2</td><td>(dyn.s)/cm5/m2</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;(dyn.s)/cm5/m2&quot;, &quot;display&quot;: &quot;(dyn.s)/cm5/m2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;(dyn.s)/cm5/m2&quot;/&gt;&lt;display value=&quot;(dyn.s)/cm5/m2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_dyn_s_cm5_m2",
+      "title" : "MII VS ICU Unit equivalent UCUM dyn.s/cm5/m2",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:b6a5177d-0fee-4017-b95b-fcdf502c49e3",
+        "timestamp" : "2026-12-21T12:44:54.382Z",
+        "total" : 4,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "dyn.s/(cm5.m2)",
+          "display" : "dyn.s/(cm5.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "(dyn.s)/(cm5.m2)",
+          "display" : "(dyn.s)/(cm5.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "dyn.s/cm5/m2",
+          "display" : "dyn.s/cm5/m2"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "(dyn.s)/cm5/m2",
+          "display" : "(dyn.s)/cm5/m2"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 4 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-dyn.s/(cm5.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0dyn.s/(cm5.m2)</td><td>dyn.s/(cm5.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;dyn.s/(cm5.m2)&quot;, &quot;display&quot;: &quot;dyn.s/(cm5.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;dyn.s/(cm5.m2)&quot;/&gt;&lt;display value=&quot;dyn.s/(cm5.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-(dyn.s)/(cm5.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0(dyn.s)/(cm5.m2)</td><td>(dyn.s)/(cm5.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;(dyn.s)/(cm5.m2)&quot;, &quot;display&quot;: &quot;(dyn.s)/(cm5.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;(dyn.s)/(cm5.m2)&quot;/&gt;&lt;display value=&quot;(dyn.s)/(cm5.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-dyn.s/cm5/m2\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0dyn.s/cm5/m2</td><td>dyn.s/cm5/m2</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;dyn.s/cm5/m2&quot;, &quot;display&quot;: &quot;dyn.s/cm5/m2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;dyn.s/cm5/m2&quot;/&gt;&lt;display value=&quot;dyn.s/cm5/m2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-(dyn.s)/cm5/m2\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0(dyn.s)/cm5/m2</td><td>(dyn.s)/cm5/m2</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;(dyn.s)/cm5/m2&quot;, &quot;display&quot;: &quot;(dyn.s)/cm5/m2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;(dyn.s)/cm5/m2&quot;/&gt;&lt;display value=&quot;(dyn.s)/cm5/m2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_dyn_s_cm5_m2",
+      "title" : "MII VS ICU Unit equivalent UCUM dyn.s/cm5/m2",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:b6a5177d-0fee-4017-b95b-fcdf502c49e3",
+        "timestamp" : "2026-12-21T12:44:54.382Z",
+        "total" : 4,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "dyn.s/(cm5.m2)",
+          "display" : "dyn.s/(cm5.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "(dyn.s)/(cm5.m2)",
+          "display" : "(dyn.s)/(cm5.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "dyn.s/cm5/m2",
+          "display" : "dyn.s/cm5/m2"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "(dyn.s)/cm5/m2",
+          "display" : "(dyn.s)/cm5/m2"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 4 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-dyn.s/(cm5.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0dyn.s/(cm5.m2)</td><td>dyn.s/(cm5.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;dyn.s/(cm5.m2)&quot;, &quot;display&quot;: &quot;dyn.s/(cm5.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;dyn.s/(cm5.m2)&quot;/&gt;&lt;display value=&quot;dyn.s/(cm5.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-(dyn.s)/(cm5.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0(dyn.s)/(cm5.m2)</td><td>(dyn.s)/(cm5.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;(dyn.s)/(cm5.m2)&quot;, &quot;display&quot;: &quot;(dyn.s)/(cm5.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;(dyn.s)/(cm5.m2)&quot;/&gt;&lt;display value=&quot;(dyn.s)/(cm5.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-dyn.s/cm5/m2\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0dyn.s/cm5/m2</td><td>dyn.s/cm5/m2</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;dyn.s/cm5/m2&quot;, &quot;display&quot;: &quot;dyn.s/cm5/m2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;dyn.s/cm5/m2&quot;/&gt;&lt;display value=&quot;dyn.s/cm5/m2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-(dyn.s)/cm5/m2\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0(dyn.s)/cm5/m2</td><td>(dyn.s)/cm5/m2</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;(dyn.s)/cm5/m2&quot;, &quot;display&quot;: &quot;(dyn.s)/cm5/m2&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;(dyn.s)/cm5/m2&quot;/&gt;&lt;display value=&quot;(dyn.s)/cm5/m2&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_dyn_s_cm5_m2",
+      "title" : "MII VS ICU Unit equivalent UCUM dyn.s/cm5/m2",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:902d484c-91b4-461c-851d-b4625cb84bd4",
+        "timestamp" : "2026-12-21T12:44:59.410Z",
+        "total" : 4,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "dyn.s/(cm5.m2)",
+          "display" : "dyn.s/(cm5.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "(dyn.s)/(cm5.m2)",
+          "display" : "(dyn.s)/(cm5.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "dyn.s/cm5/m2",
+          "display" : "dyn.s/cm5/m2"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "(dyn.s)/cm5/m2",
+          "display" : "(dyn.s)/cm5/m2"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-L/(min.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0L/(min.m2)</td><td>L/(min.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;L/(min.m2)&quot;, &quot;display&quot;: &quot;L/(min.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;L/(min.m2)&quot;/&gt;&lt;display value=&quot;L/(min.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-l/(min.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0l/(min.m2)</td><td>l/(min.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;l/(min.m2)&quot;, &quot;display&quot;: &quot;l/(min.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;l/(min.m2)&quot;/&gt;&lt;display value=&quot;l/(min.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute_and_squaremeter",
+      "title" : "MII VS ICU Unit equivalent UCUM L per minute and squaremeter",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:de4f6431-a3af-4194-b9d9-39a55939972d",
+        "timestamp" : "2026-12-21T12:44:59.625Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "L/(min.m2)",
+          "display" : "L/(min.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "l/(min.m2)",
+          "display" : "l/(min.m2)"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-L/(min.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0L/(min.m2)</td><td>L/(min.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;L/(min.m2)&quot;, &quot;display&quot;: &quot;L/(min.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;L/(min.m2)&quot;/&gt;&lt;display value=&quot;L/(min.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-l/(min.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0l/(min.m2)</td><td>l/(min.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;l/(min.m2)&quot;, &quot;display&quot;: &quot;l/(min.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;l/(min.m2)&quot;/&gt;&lt;display value=&quot;l/(min.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute_and_squaremeter",
+      "title" : "MII VS ICU Unit equivalent UCUM L per minute and squaremeter",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:de4f6431-a3af-4194-b9d9-39a55939972d",
+        "timestamp" : "2026-12-21T12:44:59.625Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "L/(min.m2)",
+          "display" : "L/(min.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "l/(min.m2)",
+          "display" : "l/(min.m2)"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-L/(min.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0L/(min.m2)</td><td>L/(min.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;L/(min.m2)&quot;, &quot;display&quot;: &quot;L/(min.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;L/(min.m2)&quot;/&gt;&lt;display value=&quot;L/(min.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-l/(min.m2)\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0l/(min.m2)</td><td>l/(min.m2)</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;l/(min.m2)&quot;, &quot;display&quot;: &quot;l/(min.m2)&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;l/(min.m2)&quot;/&gt;&lt;display value=&quot;l/(min.m2)&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute_and_squaremeter",
+      "title" : "MII VS ICU Unit equivalent UCUM L per minute and squaremeter",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:477ba2f0-c6f3-4703-b553-1bf09bca1879",
+        "timestamp" : "2026-12-21T12:45:01.468Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "L/(min.m2)",
+          "display" : "L/(min.m2)"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "l/(min.m2)",
+          "display" : "l/(min.m2)"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-L/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0L/min</td><td>L/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;L/min&quot;, &quot;display&quot;: &quot;L/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;L/min&quot;/&gt;&lt;display value=&quot;L/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-l/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0l/min</td><td>l/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;l/min&quot;, &quot;display&quot;: &quot;l/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;l/min&quot;/&gt;&lt;display value=&quot;l/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM L per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:c61beb8d-7766-42bc-a40e-8f5d873fb51d",
+        "timestamp" : "2026-12-21T12:45:06.095Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "L/min",
+          "display" : "L/min"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "l/min",
+          "display" : "l/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (en)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-L/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0L/min</td><td>L/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;L/min&quot;, &quot;display&quot;: &quot;L/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;L/min&quot;/&gt;&lt;display value=&quot;L/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-l/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0l/min</td><td>l/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;l/min&quot;, &quot;display&quot;: &quot;l/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;l/min&quot;/&gt;&lt;display value=&quot;l/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM L per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:c61beb8d-7766-42bc-a40e-8f5d873fb51d",
+        "timestamp" : "2026-12-21T12:45:06.095Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "en"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "L/min",
+          "display" : "L/min"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "l/min",
+          "display" : "l/min"
+        }]
+      }
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+    "resource" : {
+      "resourceType" : "ValueSet",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" data-fhir=\"generated\"><p class=\"res-header-id\"/><p style=\"border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px\">Expansion from 127.0.0.1 based on codesystem UCUM version 2.2<span class=\"copy-text-inline\"><button data-clipboard-text=\"http://unitsofmeasure.org|2.2\" title=\"Click to Copy URL\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></p><p>This value set contains 2 concepts</p><table class=\"codes\" data-fhir=\"generated\"><tr><td><b>System</b></td><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display (de)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-L/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0L/min</td><td>L/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;L/min&quot;, &quot;display&quot;: &quot;L/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;L/min&quot;/&gt;&lt;display value=&quot;L/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr><tr><td><a name=\"x-http://unitsofmeasure.org-l/min\"> </a><code>http://unitsofmeasure.org</code></td><td style=\"white-space:nowrap\">\u00a0\u00a0l/min</td><td>l/min</td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"{&quot;system&quot;: &quot;http://unitsofmeasure.org&quot;, &quot;version&quot;: &quot;2.2&quot;, &quot;code&quot;: &quot;l/min&quot;, &quot;display&quot;: &quot;l/min&quot;}\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td><td><span class=\"copy-text-inline\"><button data-clipboard-text=\"&lt;coding&gt;&lt;system value=&quot;http://unitsofmeasure.org&quot;/&gt;&lt;version value=&quot;2.2&quot;/&gt;&lt;code value=&quot;l/min&quot;/&gt;&lt;display value=&quot;l/min&quot;/&gt;&lt;/coding&gt;\" title=\"Click to Copy as Coding\" class=\"btn-copy\" aria-label=\"copy\"> </button></span></td></tr></table></div>"
+      },
+      "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute",
+      "version" : "2027.0.0",
+      "name" : "MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute",
+      "title" : "MII VS ICU Unit equivalent UCUM L per minute",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2025-02-11",
+      "jurisdiction" : [{
+        "coding" : [{
+          "system" : "urn:iso:std:iso:3166",
+          "code" : "DE",
+          "display" : "Germany"
+        }]
+      }],
+      "expansion" : {
+        "identifier" : "urn:uuid:c865a48f-f198-4c87-90e6-41f877b3a67d",
+        "timestamp" : "2026-12-21T12:45:06.367Z",
+        "total" : 2,
+        "offset" : 0,
+        "parameter" : [{
+          "name" : "displayLanguage",
+          "valueCode" : "de"
+        },
+        {
+          "name" : "excludeNested",
+          "valueBoolean" : false
+        },
+        {
+          "name" : "offset",
+          "valueInteger" : 0
+        },
+        {
+          "name" : "count",
+          "valueInteger" : 1000
+        },
+        {
+          "name" : "used-codesystem",
+          "valueUri" : "http://unitsofmeasure.org|2.2"
+        }],
+        "contains" : [{
+          "system" : "http://unitsofmeasure.org",
+          "code" : "L/min",
+          "display" : "L/min"
+        },
+        {
+          "system" : "http://unitsofmeasure.org",
+          "code" : "l/min",
+          "display" : "l/min"
         }]
       }
     }

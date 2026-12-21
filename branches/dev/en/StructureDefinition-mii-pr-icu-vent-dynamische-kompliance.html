@@ -434,7 +434,7 @@ MII PR ICU Dynamische Compliance (Legacy)
 
 <div style="display:inline-block" markdown="1">
 
-<h2 id="clinical-distinction">Clinical distinction</h2>
+<h3 id="clinical-distinction">Clinical distinction</h3>
 
 <p>The replacement profiles are drafts and are omitted from release builds. Their development status and profile pages are available through the <a href="https://medizininformatik-initiative.github.io/kerndatensatzmodul-intensivmedizin/branches/dev/en/profiles.html">development IG profile overview</a>.</p>
 
@@ -466,7 +466,7 @@ MII PR ICU Dynamische Compliance (Legacy)
 
 <p>Both new profiles describe dynamic measurements, not static compliance. They support one Quantity in <code class="language-plaintext highlighter-rouge">mL/cm[H2O]</code> or <code class="language-plaintext highlighter-rouge">dataAbsentReason</code>, never both. Additional measurement codings are excluded, including IEEE <code class="language-plaintext highlighter-rouge">151692</code> and <code class="language-plaintext highlighter-rouge">152600</code>. In particular, IEEE <code class="language-plaintext highlighter-rouge">151692</code> is not treated as an exact equivalent: its refid suggests dynamic lung compliance, while its definition refers to transthoracic pressure and its common term is thoracic compliance. LOINC lists IEEE relationships, but this alone does not resolve that definitional ambiguity.</p>
 
-<h2 id="existing-data-and-migration">Existing data and migration</h2>
+<h3 id="existing-data-and-migration">Existing data and migration</h3>
 
 <p>The <a href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.html">former mixed-coded profile</a> is retired. Its canonical and historical instance constraints remain unchanged so existing references are retained. The legacy example illustrates historical data, not a recommended new mapping.</p>
 
@@ -750,7 +750,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">Actual result<br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a>
 <div><pre class="json"><code>{
   "system" : "http://unitsofmeasure.org",
-  "code" : "mL/cm[H2O]"
+  "code" : <span title="mL/cm[H2O]">"mL/cm[H2O]"</span>
 }</code></pre></div></td></tr>
 <tr fhir="generated-heirarchy" id="k-ama" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.value[x].</span><a no-external="true" href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance-definitions.html#Observation.value[x].value" title="The value of the measured amount. The value includes an implicit precision in the presentation of the value." data-no-external="true">value</a><a name="k-Observation.value_x_.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
@@ -1251,7 +1251,7 @@ Codes specifying why the result (          <code>Observation.value[x]</code>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Actual result</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a>
 <div><pre class="json"><code>{
   "system" : "http://unitsofmeasure.org",
-  "code" : "mL/cm[H2O]"
+  "code" : <span title="mL/cm[H2O]">"mL/cm[H2O]"</span>
 }</code></pre></div></td></tr>
 <tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table>
 
@@ -1619,7 +1619,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">Actual result<br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a>
 <div><pre class="json"><code>{
   "system" : "http://unitsofmeasure.org",
-  "code" : "mL/cm[H2O]"
+  "code" : <span title="mL/cm[H2O]">"mL/cm[H2O]"</span>
 }</code></pre></div></td></tr>
 <tr fhir="generated-heirarchy" id="s-a20.a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.value[x].</span><a no-external="true" href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance-definitions.html#Observation.value[x].id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." data-no-external="true">id</a><a name="s-Observation.value_x_.id"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="No extension or id">NE</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> No extension or id. </span></td>
@@ -2939,7 +2939,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">Actual result<br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a>
 <div><pre class="json"><code>{
   "system" : "http://unitsofmeasure.org",
-  "code" : "mL/cm[H2O]"
+  "code" : <span title="mL/cm[H2O]">"mL/cm[H2O]"</span>
 }</code></pre></div></td></tr>
 <tr fhir="generated-heirarchy" id="ka-ama" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.value[x].</span><a no-external="true" href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance-definitions.html#Observation.value[x].value" title="The value of the measured amount. The value includes an implicit precision in the presentation of the value." data-no-external="true">value</a><a name="ka-Observation.value_x_.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: white; background-color: #B60000" title="This element must be supported">S</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element must be supported. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
@@ -3439,7 +3439,7 @@ Codes specifying why the result (          <code>Observation.value[x]</code>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceDeEmphasized">Actual result</span><br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a>
 <div><pre class="json"><code>{
   "system" : "http://unitsofmeasure.org",
-  "code" : "mL/cm[H2O]"
+  "code" : <span title="mL/cm[H2O]">"mL/cm[H2O]"</span>
 }</code></pre></div></td></tr>
 <tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr></table>
 
@@ -3804,7 +3804,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">Actual result<br/><a href="http://hl7.org/fhir/R4/elementdefinition-definitions.html#ElementDefinition.pattern_x_" class="xhtPieceBold">Required Pattern: </a>
 <div><pre class="json"><code>{
   "system" : "http://unitsofmeasure.org",
-  "code" : "mL/cm[H2O]"
+  "code" : <span title="mL/cm[H2O]">"mL/cm[H2O]"</span>
 }</code></pre></div></td></tr>
 <tr fhir="generated-heirarchy" id="sa-a20.a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck110.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Observation.value[x].</span><a no-external="true" href="StructureDefinition-mii-pr-icu-vent-dynamische-kompliance-definitions.html#Observation.value[x].id" title="Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." data-no-external="true">id</a><a name="sa-Observation.value_x_.id"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="No extension or id">NE</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> No extension or id. </span></td>
@@ -4936,7 +4936,7 @@ Summary
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-21 09:13:00 +0000">
+  <span title="2026-12-21 12:27:00 +0000">
     2026-12-21
   </span>
 

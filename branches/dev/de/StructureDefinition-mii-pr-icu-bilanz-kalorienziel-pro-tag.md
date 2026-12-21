@@ -79,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Kalorienziel pro Tag",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-21T09:13:23+00:00",
+  "date" : "2026-12-21T12:27:12+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
