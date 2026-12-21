@@ -11,16 +11,7 @@ Description: "Calorie intake over 24 hours, as part of the fluid and nutrition b
 
 * identifier MS
 
-* category MS
-* category.coding MS
-* category.coding ^slicing.discriminator.type = #pattern
-* category.coding ^slicing.discriminator.path = "$this"
-* category.coding ^slicing.rules = #open
-* category.coding contains hl7-category 0..1 MS
-* category.coding[hl7-category] ^patternCoding.system = $observation-category
-* category.coding[hl7-category].system 1.. MS
-* category.coding[hl7-category].code 1.. MS
-* category.coding[hl7-category].code = #exam
+// category: required therapy slice inherited from MII_PR_ICU_Bilanz_Ernaehrung_Generisch
 
 * code MS
 * code.coding 2.. MS
@@ -65,7 +56,6 @@ Description: "Calorie intake over 24 hours, as part of the fluid and nutrition b
 * bodySite.coding.version 1..1 MS
 * category.coding.display 0..1 MS
 * category.coding.version 1..1 MS
-* category.coding[hl7-category].version 1..1 MS
 * code.coding.display 0..1 MS
 * code.coding.version 1..1 MS
 * dataAbsentReason.coding.display 0..1 MS
