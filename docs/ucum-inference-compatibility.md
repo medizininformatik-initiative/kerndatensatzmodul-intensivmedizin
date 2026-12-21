@@ -93,3 +93,10 @@ resource selection, generated-resource commit policy and error/report handling.
 The .NET bridge only replaces the same pinned Firely action's yq/latest installer
 with a verified fixed yq release. It does not override the shared generated-file
 commit policy. Remove each bridge once the corresponding shared fix is available.
+
+Additional `tx-resource` parameters, resources under unknown parameter names and
+nested `part` parameters stay with SU-TermServ without inspecting or rewriting
+their content. Even an additional UCUM CodeSystem is handled conservatively this
+way. Only the directly inspected inline `valueSet` can qualify for public routing.
+Regression tests cover both classification and actual HTTP forwarding, including
+unchanged request bytes and the original local-server destination.

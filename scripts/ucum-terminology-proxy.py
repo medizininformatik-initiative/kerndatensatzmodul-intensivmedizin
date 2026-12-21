@@ -22,6 +22,14 @@ def is_ucum_request(body):
         params = resource.get("parameter", [])
         if resource.get("resourceType") != "Parameters" or not isinstance(params, list):
             return False
+        # Only the inline valueSet below is inspected. Additional terminology
+        # resources (including tx-resource) and nested parameters are opaque;
+        # keep the complete request with SU-TermServ rather than guessing.
+        for parameter in params:
+            if (not isinstance(parameter, dict) or "part" in parameter
+                    or parameter.get("name") == "tx-resource"
+                    or ("resource" in parameter and parameter.get("name") != "valueSet")):
+                return False
         def named(name):
             return [p for p in params if isinstance(p, dict) and p.get("name") == name]
         systems = []

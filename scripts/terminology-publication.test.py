@@ -56,6 +56,20 @@ class RoutingTests(unittest.TestCase):
         for raw in (b"not json", b"[]", b"null"):
             self.assertFalse(proxy.is_ucum_request(raw))
 
+    def test_additional_or_nested_resources_stay_with_mii(self):
+        additional = [
+            {"name": "tx-resource", "resource": {"resourceType": "CodeSystem", "url": "http://snomed.info/sct"}},
+            {"name": "tx-resource", "resource": {"resourceType": "CodeSystem", "url": proxy.UCUM}},
+            {"name": "tx-resource", "valueUri": "urn:unknown"},
+            {"name": "other-resource", "resource": request()["parameter"][2]["resource"]},
+            {"name": "other", "part": [{"name": "valueSet", "resource": request()["parameter"][2]["resource"]}]},
+        ]
+        for parameter in additional:
+            with self.subTest(parameter=parameter):
+                value = request(); value["parameter"].append(parameter)
+                self.assertFalse(proxy.is_ucum_request(json.dumps(value).encode()))
+        self.assertTrue(proxy.is_ucum_request(json.dumps(request()).encode()))
+
     def test_manifest_pins_the_terminology_edition_not_the_placeholder_resource_version(self):
         manifest = json.loads((Path(__file__).parent.parent / "input/resources/Parameters-expansion-manifest.json").read_text())
         pins = [p["valueCanonical"] for p in manifest["parameter"] if p.get("name") == "system-version"]
@@ -76,8 +90,15 @@ class RoutingTests(unittest.TestCase):
         threads = [threading.Thread(target=s.serve_forever, daemon=True) for s in (upstream, adapter)]
         for thread in threads: thread.start()
         try:
-            for path in ("/fhir/ValueSet/$validate-code", "/fhir/ValueSet/$expand", "/fhir/fail"):
-                raw = json.dumps(request()).encode()
+            mixed = request()
+            mixed["parameter"].append({"name": "tx-resource", "resource": {
+                "resourceType": "CodeSystem", "url": "http://snomed.info/sct"}})
+            cases = [("/fhir/ValueSet/$validate-code", request(), True),
+                     ("/fhir/ValueSet/$expand", request(), True),
+                     ("/fhir/fail", request(), False),
+                     ("/fhir/ValueSet/$validate-code", mixed, False)]
+            for path, resource, public in cases:
+                raw = json.dumps(resource).encode()
                 connection = HTTPConnection("127.0.0.1", adapter.server_port, timeout=5)
                 connection.request("POST", path, raw, {"Content-Type": "application/fhir+json", "Authorization": "test-local-only"})
                 response = connection.getresponse()
@@ -85,9 +106,9 @@ class RoutingTests(unittest.TestCase):
                     self.assertEqual(response.status, 422 if path.endswith("/fail") else 200)
                     self.assertEqual(response.read(), b'{"result":false}')
                 connection.close()
-                self.assertEqual(received[-1][0], path.replace("/fhir/", "/r4/") if path.endswith(("$validate-code", "$expand")) else path)
+                self.assertEqual(received[-1][0], path.replace("/fhir/", "/r4/") if public else path)
                 self.assertEqual(received[-1][1], raw)
-                self.assertEqual(received[-1][2], None if path.endswith(("$validate-code", "$expand")) else "test-local-only")
+                self.assertEqual(received[-1][2], None if public else "test-local-only")
         finally:
             for instance in (adapter, upstream): instance.shutdown(); instance.server_close()
             for thread in threads: thread.join()
