@@ -325,6 +325,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>Erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates. Dieser Abschnitt listet alle Änderungen seit 2026.0.x, einschließlich derer aus den Ballot-Releases 2027.0.0-ballot; jeder Eintrag verlinkt die zugehörigen Pull Requests.</p>
 
 <ul>
+  <li>Zeitraumbezug bei generischer Flüssigkeitsbilanz und Gesamt-Flüssigkeitsausfuhr präzisiert: effectivePeriod bildet den Bezugszeitraum ab; effectiveDateTime ist nur bei unbekanntem Zeitraum zulässig. issued wird vom Bezugszeitraum abgegrenzt; eine 24-Stunden-Bilanz wird nicht vorausgesetzt. Die deutschen und englischen ISiK-Profilseiten werden neu erzeugt. (<a href="https://imi-uka.atlassian.net/browse/NRA-578">NRA-578</a>, <a href="https://imi-uka.atlassian.net/browse/NRA-611">NRA-611</a>; PR <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/213">#213</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">docs</code> Acht vorhandene Score-Beschreibungen auf Englisch vereinheitlicht, 31 deutsche Beschreibungsübersetzungen ergänzt und die englischen Texte durchgehend auf amerikanische Schreibweise umgestellt. Fachlicher Umfang und Instanzregeln bleiben unverändert (<a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/201">#201</a>; PR <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/217">#217</a>).</li>
   <li><code class="language-plaintext highlighter-rouge">feat</code> Neues experimentelles Entwurfsprofil für das tägliche Kalorienzufuhrziel aus NRA-21 mit DGAI calorie-goal-in-24-h und kcal/(24.h). Es trennt die angestrebte Zufuhr von geschätztem Bedarf, Energieverbrauch und tatsächlicher Zufuhr. Zielwert oder dataAbsentReason sind verpflichtend. Ein Beispiel, zweisprachige Dokumentation und Regressionstests werden ergänzt. (<a href="https://imi-uka.atlassian.net/browse/NRA-21">NRA-21</a>; PR <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/212">#212</a>).</li>
   <li><strong><code class="language-plaintext highlighter-rouge">BREAKING</code></strong> Vollständige Codierungen in der Score-Familie (NRA-485 / NRA-1241): Jede vorhandene klinische Codierung benötigt system, code und version, auch bei interpretation, Fehlgründen und Komponenten. Beide Kategorie-Slices weisen system und code ausdrücklich als Pflichtfelder aus. Optionale Konzepte bleiben optional; reine Textangaben bleiben zulässig, sofern andere Regeln sie erlauben. Bedingte Invarianten erhalten numerische value[x]-Alternativen. Displays bleiben optional; Displaytexte und Terminologieversionen werden nicht festgeschrieben. Bisher zulässige unvollständige Codierungen können nun bei der Validierung scheitern (PR <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/222">#222</a>).</li>
@@ -505,8 +506,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Erstellt 
-  <span title="2026-12-19 20:38:00 +0000">
-    2026-12-19
+  <span title="2026-12-21 09:13:00 +0000">
+    2026-12-21
   </span>
 
           <br/>

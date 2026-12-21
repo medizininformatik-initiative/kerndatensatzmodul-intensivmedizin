@@ -6,6 +6,8 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Stellt alle gemessenen Ein- und Ausfuhren von Flüssigkeiten dar.
 
+Der Zeitraum, auf den sich die Flüssigkeitsbilanz beziehungsweise die erfassten Ein- oder Ausfuhren beziehen, muss in `effectivePeriod` dokumentiert werden. Beginn und Ende sollen den tatsächlich erfassten Zeitraum angeben; eine Bilanz bezieht sich nicht automatisch auf 24 Stunden. Nur wenn dieser Zeitraum unbekannt ist, darf stattdessen der Feststellungszeitpunkt in `effectiveDateTime` angegeben werden. `issued` bezeichnet den Zeitpunkt der Bereitstellung des Ergebnisses und ersetzt nicht den Bezugszeitraum.
+
 Dieses Profil wurde aus dem Modul KDS ICU entnommen und dient der Abbildung der Bilanzierung von Patienten. Es ermöglicht die Erfassung von Einfuhr und Ausfuhr von Flüssigkeiten, Nahrungsmitteln und anderen relevanten Substanzen, um eine umfassende Dokumentation der Bilanzierung zu gewährleisten.
 
 ### Profile

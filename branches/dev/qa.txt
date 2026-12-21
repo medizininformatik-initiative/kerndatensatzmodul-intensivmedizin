@@ -3,7 +3,7 @@ MII_IG_ICU : Validation Results
 
 err = 177, warn = 1082, info = 20455, broken links = 7
 IG Publisher Version: 3.0.11
-Generated Sat Dec 19 21:02:41 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-icu)
+Generated Mon Dec 21 09:34:11 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-icu)
  Build Errors : 26 / 311 / 0
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/beispiele/mii-exa-icu-bilanz-abnahme-haemofiltration-einzelmesswerte : 1 / 4 / 4
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/beispiele/mii-exa-icu-bilanz-ausfuhr-drainage-generisch : 1 / 4 / 6
@@ -22954,9 +22954,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-percent-1: ValueSet.compose.inc
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-percent-1: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-percent-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-percent-1'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: e5e1dd36-7a60-40cc-833f-19ae4c84cd5d
+Information: X-Request-Id: 1c830c0d-57ba-49b6-93e8-b2763ce28f77
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-percent-1'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: de6a1af8-00c1-499e-ac3c-14e25f9edc35
+Information: X-Request-Id: 62744433-a4dc-4981-80b1-7ccd68c4f6b5
 ERROR: /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-percent-1: URL Mismatch https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-percent-1 vs https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-unit-equivalent-ucum-percent-1
 
 
@@ -22967,9 +22967,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute: ValueSet
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-beats-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 5221a567-776c-4847-b4b5-0bc7f293ae56
+Information: X-Request-Id: 45b3d546-431a-4358-95b0-a4fdb1439689
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-beats-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: dcaaf76f-6c53-457c-b44d-1550c1b4f214
+Information: X-Request-Id: 6bd45f5c-9c3e-41a0-a896-65d5177c8df3
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute.json ==
@@ -22978,9 +22978,9 @@ WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute: ValueSet.j
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute: ValueSet.compose.include[0].concept[0]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-breaths-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 3a7ef7be-6143-4a50-a079-f2c3124ecec8
+Information: X-Request-Id: eed8d27f-53ff-44ff-a158-76a7ec6f67c1
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-breaths-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 5c0abc6c-7bc3-450e-aa3c-bf1c429158ee
+Information: X-Request-Id: 74b129ce-79ef-4b86-99f1-c9ae7d11ba0b
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2.json ==
@@ -22992,9 +22992,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2: ValueSet.com
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 385ca341-20ab-403b-8977-e707ccb19c3e
+Information: X-Request-Id: 58f58ccc-da6f-4a24-8b04-eb254c8d9bea
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 14224eb2-dfb6-46a2-8bc7-45ef617c1149
+Information: X-Request-Id: 606e0029-0009-462c-92f2-b595ff447dee
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute.json ==
@@ -23004,9 +23004,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute: ValueSet.com
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute: ValueSet.compose.include[0].concept[1]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: dec9e1a5-0598-4911-90a1-0fb8cd663609
+Information: X-Request-Id: 1e851d25-7eef-40f9-b181-7706bb9c4980
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: dbb20cc2-9d26-4107-a59d-0ccd5dd0833e
+Information: X-Request-Id: 45e726de-5b11-45c2-ab8a-79f39af09a81
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter.json ==
@@ -23018,9 +23018,9 @@ INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremet
 INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter: ValueSet.compose.include[0].concept[3]: Reference to experimental CodeSystem http://unitsofmeasure.org|
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: 541bc985-c720-4ba5-9223-513d74335066
+Information: X-Request-Id: 37367bab-f00a-4be6-84c0-57bf9900dff6
 WARNING: ValueSet.where(id = 'mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter'): Error from http://127.0.0.1:8090/fhir: Error: A definition for CodeSystem 'http://unitsofmeasure.org' version '3.0.1' could not be found, so the value set cannot be expanded. Valid versions: 
-Information: X-Request-Id: debbf209-fdd0-4399-8477-2f30dcba511c
+Information: X-Request-Id: 3923a35a-600e-4519-810a-f7520b97f244
 
 
 == input/resources/Parameters-expansion-manifest.json ==

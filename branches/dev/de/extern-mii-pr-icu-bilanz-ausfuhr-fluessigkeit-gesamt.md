@@ -6,6 +6,8 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 Dies ist eine Ausprägung des generischen Profils zu [Bilanz (Observation)](extern-mii-pr-icu-bilanz.md). Siehe dort für nähere Informationen hinsichtlich Erklärungen der Items, oder Bezug der Einträge in der FHIR-Ressource zum Logical Model.
 
+Der Zeitraum, auf den sich die gesamte Flüssigkeitsausfuhr bezieht, muss in `effectivePeriod` dokumentiert werden. Beginn und Ende sollen den tatsächlich erfassten Zeitraum angeben; die Ausfuhr bezieht sich nicht automatisch auf 24 Stunden. Nur wenn dieser Zeitraum unbekannt ist, darf stattdessen der Feststellungszeitpunkt in `effectiveDateTime` angegeben werden. `issued` bezeichnet den Zeitpunkt der Bereitstellung des Ergebnisses und ersetzt nicht den Bezugszeitraum.
+
 Dieses Profil wurde aus dem Modul KDS ICU entnommen und dient der Abbildung der gesamten Flüssigkeitsausfuhr als Teil der Bilanzierung von Patienten. Es ermöglicht die Erfassung der Gesamtmenge aller Flüssigkeiten, die ein Patient über einen bestimmten Zeitraum ausgeschieden hat, einschließlich Urin, Drainagen, Blutverlust und anderen Flüssigkeitsverlusten. Dieses Profil bietet somit eine umfassende Lösung für die Dokumentation der Flüssigkeitsbilanz.
 
 ### Profile

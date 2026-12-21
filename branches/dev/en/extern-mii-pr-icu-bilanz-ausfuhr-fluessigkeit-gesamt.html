@@ -338,6 +338,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <!-- Migrated from the Simplifier guide page https://simplifier.net/guide/MIIIGIntensivecare-EN/MIIIGModulICU/Technical-implementation/FHIR-profiles/Balances/Liquid-balances-Observation/Balance-export-liquid-total-Observation-Observation.page.md?version=current (harvested 2026-08-27, spec 5.1d); the generated profile rendering was NOT copied - the IG Publisher regenerates it on the artifact page below. -->
 <p>"Balance export liquid total (Observation) (Observation)" is a characteristic of the generic profile for <a href="extern-mii-pr-icu-bilanz.html">(Liquid) balances (Observation)</a>. See there for more detailed information regarding explanations of the items or reference of the entries in the FHIR resource to the Logical Model.</p>
 
+<p>Record the period covered by the total fluid output in <code class="language-plaintext highlighter-rouge">effectivePeriod</code>. Start and end should identify the actual reporting interval; total output does not automatically cover 24 hours. Only if that period is unknown may <code class="language-plaintext highlighter-rouge">effectiveDateTime</code> record when the total was determined. <code class="language-plaintext highlighter-rouge">issued</code> records when the result was made available and does not replace the reporting period.</p>
+
 <div class="stu-note external-profile-note" data-fhir="generated">
 <p><b>External profile – not part of this Implementation Guide</b></p>
 <p><b>MII PR ICU Bilanz Ausfuhr Fluessigkeit Gesamt</b> (version 6.0.0) comes from the package <code>de.gematik.isik#6.0.0</code> and is published by gematik GmbH. This IG uses the profile unchanged. It is not contained in this IG's package but referenced as a dependency.</p>
@@ -1834,8 +1836,8 @@ Darüber hinaus werden die Regeln als URI vorgehalten. Dies führt dazu, dass si
           IG © 2023+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.medizininformatik-initiative.de/">Medizininformatik Initiative</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Generated 
-  <span title="2026-12-19 20:38:00 +0000">
-    2026-12-19
+  <span title="2026-12-21 09:13:00 +0000">
+    2026-12-21
   </span>
 
           <br/>
