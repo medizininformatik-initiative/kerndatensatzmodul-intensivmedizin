@@ -9,4 +9,5 @@ Description: "Dieses ValueSet enthält äquivalente Codes für Atemzüge pro Min
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $ucum#/min
+// Pin the UCUM edition, not the imported CodeSystem metadata version.
+* include #/min from system http://unitsofmeasure.org|2.2

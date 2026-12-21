@@ -235,8 +235,9 @@ jobs:
               sleep 2
             done
             if [[ "${ready}" != "true" ]]; then docker logs termserv-proxy; exit 1; fi
-            echo "tx_url=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
-            echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
+            bash scripts/start-ucum-terminology-proxy.sh
+            echo "tx_url=http://127.0.0.1:8091/fhir" >> "${GITHUB_OUTPUT}"
+            echo "Terminology: SU-TermServ for clinical codes; HL7 for UCUM-only validation" >> "${GITHUB_STEP_SUMMARY}"
           else
             echo "::notice::SU-TermServ client-certificate secrets are not configured; falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand — review the QA report (QA note, not a failure)."
             echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
@@ -313,6 +314,13 @@ jobs:
             echo
             echo "QA counts are reported for review; the authoritative FHIR error gate is the reusable validation workflow."
           } >> "${GITHUB_STEP_SUMMARY}"
+
+      - name: Stop terminology routing
+        if: always()
+        shell: bash
+        run: |
+          if [[ -f "${RUNNER_TEMP}/ucum-terminology.pid" ]]; then kill "$(cat "${RUNNER_TEMP}/ucum-terminology.pid")" || true; fi
+          docker rm --force termserv-proxy >/dev/null 2>&1 || true
 
       - name: Upload the build (package + QA report)
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

@@ -1,0 +1,7 @@
+{
+  "header": "# Temporary ICU compatibility bridge; restore the shared workflow after central UCUM routing support.\n# Source: mii-kds-module-template@0b9d3e449fff140d23f2c1facc2540e799d4f507.\n# Validation criteria, versions, resources, reports and error handling are unchanged.\n",
+  "start": "      - name: Start UCUM terminology routing\n        shell: bash\n        run: bash \"${GITHUB_WORKSPACE}/scripts/start-ucum-terminology-proxy.sh\"\n\n",
+  "stop": "\n      - name: Stop terminology routing\n        if: always()\n        shell: bash\n        run: |\n          if [[ -f \"${RUNNER_TEMP}/ucum-terminology.pid\" ]]; then kill \"$(cat \"${RUNNER_TEMP}/ucum-terminology.pid\")\" || true; fi\n          docker rm --force nginx-proxy >/dev/null 2>&1 || true\n",
+  "needle": "      - name: Remove package cache to enable the Java  validator to create snapshots",
+  "sha256": "8faa8047f120c31989b684ffc018dfd6431046081d9383b0f5a5ffe145a50a71"
+}

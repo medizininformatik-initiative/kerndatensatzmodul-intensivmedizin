@@ -70,6 +70,9 @@ jobs:
       - name: Test the scripts
         run: node --test scripts/*.test.mjs
 
+      - name: Test terminology compatibility and publication history
+        run: python3 scripts/terminology-publication.test.py
+
       # The scaffold contract asserts the un-replaced {{PLACEHOLDER}} values,
       # so it holds on the template repository only — a created module has
       # replaced them. Org-agnostic guard: the repos have not moved yet.

@@ -349,6 +349,9 @@ jobs:
           fi
 
           if [[ "${bootstrap}" == "false" ]]; then
+            # Migrate only the known obsolete CI pointer in the staged site.
+            python3 automation/scripts/normalize-ci-history.py \
+              site/package-list.json source/publication-request.json
             jq -e \
               --arg canonical "${canonical}" \
               --arg package_id "${package_id}" \
@@ -473,6 +476,7 @@ jobs:
             automation/scripts/install-history-template.test.mjs \
             automation/scripts/merge-publication-webroot.test.mjs \
             automation/scripts/verify-preview-preservation.test.mjs
+          python3 automation/scripts/terminology-publication.test.py
 
       - name: Snapshot existing preview deployments
         shell: bash
@@ -588,9 +592,10 @@ jobs:
             # dieselbe Datei.
             mkdir -p ~/.fhir
             # The inner -go-publish build reads this file for template trust.
-            printf '%s\n' '{"servers":[{"url":"http://127.0.0.1:8090/fhir","authenticationType":"none","type":"fhir","allowHttp":true,"allowPrivateNetwork":true}],"trustedTemplates":["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > ~/.fhir/fhir-settings.json
-            echo "tx_url=http://127.0.0.1:8090/fhir" >> "${GITHUB_OUTPUT}"
-            echo "Terminology: SU-TermServ via client-certificate proxy" >> "${GITHUB_STEP_SUMMARY}"
+            printf '%s\n' '{"servers":[{"url":"http://127.0.0.1:8091/fhir","authenticationType":"none","type":"fhir","allowHttp":true,"allowPrivateNetwork":true}],"trustedTemplates":["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > ~/.fhir/fhir-settings.json
+            bash automation/scripts/start-ucum-terminology-proxy.sh
+            echo "tx_url=http://127.0.0.1:8091/fhir" >> "${GITHUB_OUTPUT}"
+            echo "Terminology: SU-TermServ for clinical codes; HL7 for UCUM-only validation" >> "${GITHUB_STEP_SUMMARY}"
           else
             echo "::notice::SU-TermServ client-certificate secrets are not configured; falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand — review the QA report (QA note, not a failure)."
             echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
@@ -662,14 +667,13 @@ jobs:
             sushi .
             python3 scripts/gen-examples-page.py --write
             python3 scripts/gen-profile-map.py --write
-            # -fhir-settings: see .github/fhir-settings.json — allowlists the
-            # local SU-TermServ proxy against publisher 2.3.1+ SSRF hardening
-            # (basis idiom). Path is workspace-absolute because this build runs
-            # inside the source/ checkout.
+            # Use the automation checkout settings: older release tags may still
+            # point at the direct proxy instead of the current UCUM router.
+            # The central template URL remains the only trusted template.
             java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" \
               -ig ig.ini \
               -tx "${TX_URL}" \
-              -fhir-settings "${GITHUB_WORKSPACE}/source/.github/fhir-settings.json"
+              -fhir-settings "${GITHUB_WORKSPACE}/automation/.github/fhir-settings.json"
           )
 
           jq empty source/output/qa.json
@@ -1064,6 +1068,7 @@ jobs:
         if: always()
         shell: bash
         run: |
+          if [[ -f "${RUNNER_TEMP}/ucum-terminology.pid" ]]; then kill "$(cat "${RUNNER_TEMP}/ucum-terminology.pid")" || true; fi
           docker rm --force publication-nginx >/dev/null 2>&1 || true
 
       - name: Package exact publication candidate

@@ -1,7 +1,7 @@
 {
   "servers": [
     {
-      "url": "http://127.0.0.1:8090/fhir",
+      "url": "http://127.0.0.1:8091/fhir",
       "type": "fhir",
       "authenticationType": "none",
       "allowHttp": true,

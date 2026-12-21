@@ -42,3 +42,7 @@ fhirpkg.lock.json
 # (Skill mii-ig-migration: run.log committed with the branch) — Ausnahme vom *.log oben.
 !migration-log/**/*.log
 !migration-log/*.log
+
+.ci-tools/
+
+__pycache__/

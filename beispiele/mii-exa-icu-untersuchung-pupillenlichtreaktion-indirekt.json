@@ -22,8 +22,8 @@
     "coding": [
       {
         "system": "http://snomed.info/sct",
-        "code": "113147002",
-        "display": "Pupil reaction to light",
+        "code": "84917001",
+        "display": "Indirect light pupillary reflex",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       }
     ]
@@ -42,6 +42,16 @@
         "code": "16089004",
         "display": "Structure of pupil of left eye",
         "version": "http://snomed.info/sct/900000000000207008/version/20260701"
+      }
+    ]
+  },
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "LA25441-9",
+        "display": "Reactive to light",
+        "version": "2.83"
       }
     ]
   }

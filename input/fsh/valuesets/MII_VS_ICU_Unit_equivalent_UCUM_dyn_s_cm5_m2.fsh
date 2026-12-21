@@ -9,7 +9,8 @@ Description: "Dieses ValueSet enthält äquivalente Codes für dyn.s/cm5/m2."
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $ucum#dyn.s/(cm5.m2)	
-* include $ucum#(dyn.s)/(cm5.m2)
-* include $ucum#dyn.s/cm5/m2
-* include $ucum#(dyn.s)/cm5/m2
+// Pin the UCUM edition, not the imported CodeSystem metadata version.
+* include #dyn.s/(cm5.m2)	 from system http://unitsofmeasure.org|2.2
+* include #(dyn.s)/(cm5.m2) from system http://unitsofmeasure.org|2.2
+* include #dyn.s/cm5/m2 from system http://unitsofmeasure.org|2.2
+* include #(dyn.s)/cm5/m2 from system http://unitsofmeasure.org|2.2

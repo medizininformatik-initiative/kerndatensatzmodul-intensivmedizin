@@ -53,6 +53,8 @@
 #            > SIMPLIFIER_USERNAME / SIMPLIFIER_PASSWORD have no local equivalent
 #            > and stay inherited.
 # Human-gated: none here; supplying the validation secrets is the human step.
+# Temporary ICU bridges retain the v1.0.0 contract and its validation gates.
+# .NET changes only the yq installer; Java adds the UCUM-only terminology route.
 name: FHIR validation
 
 on:
@@ -150,7 +152,7 @@ jobs:
     # ON by default, and only on created modules — the placeholder
     # template repo cannot produce clean SUSHI output for validation.
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.dotnet-validation-guard.outputs.has_creds == 'true' }}
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_dotnet_validation.yml@0b9d3e449fff140d23f2c1facc2540e799d4f507 # v1.0.0
+    uses: ./.github/workflows/ci-dotnet-validation.yml # v1.0.0 compatibility bridge; see docs/ucum-inference-compatibility.md
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
@@ -187,7 +189,7 @@ jobs:
     name: HL7 Java validator (SU-TermServ)
     needs: java-validation-guard
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.java-validation-guard.outputs.has_cert == 'true' }}
-    uses: medizininformatik-initiative/mii-kds-module-template/.github/workflows/ci_java_validation.yml@0b9d3e449fff140d23f2c1facc2540e799d4f507 # v1.0.0
+    uses: ./.github/workflows/ci-java-validation.yml # v1.0.0 compatibility bridge; see docs/ucum-inference-compatibility.md
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
