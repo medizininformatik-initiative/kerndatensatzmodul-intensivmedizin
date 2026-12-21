@@ -4,7 +4,7 @@ All changes are listed here.
 
 ## Changes in 2027.0.0
 
-- `feat` Add a draft ECMO sweep-gas oxygen fraction setting profile with LOINC 101864-7, percent values from 0 to 100, a JSON example and regression coverage. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36)).
+- `feat` Add a draft ECMO sweep-gas oxygen fraction setting profile with LOINC 101864-7, percent values from 0 to 100, a JSON example and regression coverage. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36); PR [#226](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/226)).
 
 First formal publication of this module through the HL7 IG Publisher, based on the MII KDS module template. This section lists all changes since 2026.0.x, including those of the 2027.0.0-ballot releases; each entry links the pull requests behind it.
 
