@@ -50,7 +50,6 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "compose" : {
     "include" : [{
       "system" : "http://unitsofmeasure.org",
-      "version" : "2.2",
       "concept" : [{
         "code" : "L/(min.m2)"
       },

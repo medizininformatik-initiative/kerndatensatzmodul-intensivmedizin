@@ -33,7 +33,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-kontra
   "title" : "MII PR ICU Kontraindikation Medikamentoese Thromboseprophylaxe",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-21T17:40:45+00:00",
+  "date" : "2026-12-21T18:20:54+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

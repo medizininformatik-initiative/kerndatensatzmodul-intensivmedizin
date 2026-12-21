@@ -1,7 +1,7 @@
 MII_IG_ICU : Validation Results
 =========================================
 
-err = 77, warn = 986, info = 20273, broken links = 0
+err = 77, warn = 986, info = 20275, broken links = 0
 $--
 Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz.icu#$-- (canonical = https://www.medizininformatik-initiative.de/fhir/ext/modul-icu)
  Build Errors : 3 / 311 / 0
@@ -321,13 +321,13 @@ Generated $--. FHIR version $-- for de.medizininformatikinitiative.kerndatensatz
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-score-category : 0 / 2 / 1
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-score-loinc : 0 / 2 / 1
  /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-score-snomed : 0 / 2 / 1
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-percent-1 : 0 / 2 / 2
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-beats-per-minute : 0 / 2 / 2
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute : 0 / 2 / 1
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2 : 0 / 2 / 2
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute : 0 / 2 / 2
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter : 0 / 2 / 2
- /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/input/resources/Parameters-expansion-manifest : 0 / 1 / 1
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-percent-1 : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-beats-per-minute : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2 : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter : 0 / 2 / 3
+ /home/runner/work/kerndatensatzmodul-intensivmedizin/kerndatensatzmodul-intensivmedizin/input/resources/Parameters-expansion-manifest : 0 / 1 / 2
 </table>
 
 == n/a ==
@@ -22600,41 +22600,43 @@ WARNING: Resource: The resource ValueSet/mii-vs-icu-score-snomed should have an 
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-percent-1.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://unitsofmeasure.org to 3.0.1
 WARNING: ValueSet/mii-vs-icu-unit-equivalent-percent-1: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-percent-1: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-percent-1 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-beats-per-minute.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://unitsofmeasure.org to 3.0.1
 WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-beats-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://unitsofmeasure.org to 3.0.1
 WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-breaths-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://unitsofmeasure.org to 3.0.1
 WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://unitsofmeasure.org to 3.0.1
 WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter.json ==
+INFORMATION: ValueSet.compose.include[0]: Pinned the version of http://unitsofmeasure.org to 3.0.1
 WARNING: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter: ValueSet.jurisdiction[0].coding[0].system: A definition for CodeSystem 'urn:iso:std:iso:3166:-2' could not be found, so the code cannot be validated
-INFORMATION: ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://unitsofmeasure.org' is not known, and no terminology service supports it
 WARNING: Resource: The resource ValueSet/mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/Parameters-expansion-manifest.json ==
+INFORMATION: Parameters/mii-param-icu-manifest: Parameters.parameter[2]: This element does not match any known slice defined in the profile http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters|3.0.0-ballot (this may not be a problem, but you should check that it's not intended to match a slice)
 WARNING: Parameters/mii-param-icu-manifest: Parameters.meta.profile[0]: There are multiple different potential matches for the url 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0-ballot', found versions: 2.0.0 (from hl7.fhir.uv.crmi#2.0.0), 3.0.0-ballot (from hl7.fhir.uv.crmi#3.0.0-ballot). Suggested fix: change the canonical reference from 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters' to 'http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-manifestparameters|3.0.0-ballot'
 
 

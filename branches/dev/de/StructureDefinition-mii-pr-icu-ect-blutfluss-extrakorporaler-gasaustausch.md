@@ -72,7 +72,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-e
   "name" : "MII_PR_ICU_ECT_Blutfluss_Extrakorporaler_Gasaustausch",
   "title" : "MII PR ICU Blutfluss Extrakorporaler Gasaustausch",
   "status" : "active",
-  "date" : "2026-12-21T17:40:45+00:00",
+  "date" : "2026-12-21T18:20:54+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

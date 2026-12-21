@@ -50,7 +50,6 @@
   "compose" : {
     "include" : [{
       "system" : "http://unitsofmeasure.org",
-      "version" : "2.2",
       "concept" : [{
         "code" : "/min"
       }]

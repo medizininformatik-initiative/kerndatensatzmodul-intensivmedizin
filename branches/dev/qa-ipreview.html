@@ -3207,7 +3207,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
         <td>
 Include these codes as defined in           <a href="http://unitsofmeasure.org">
 <code>http://unitsofmeasure.org</code>          </a>
-          <span title="Version is explicitly stated to be 2.2"> version &#x1F4CD;2.2</span>
+          <span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span>
           <table class="none">
             <tr>
               <td style="white-space:nowrap">
@@ -3238,7 +3238,7 @@ Include these codes as defined in           <a href="http://unitsofmeasure.org">
         <td>
 Include these codes as defined in           <a href="http://unitsofmeasure.org">
 <code>http://unitsofmeasure.org</code>          </a>
-          <span title="Version is explicitly stated to be 2.2"> version &#x1F4CD;2.2</span>
+          <span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span>
           <table class="none">
             <tr>
               <td style="white-space:nowrap">
@@ -3269,7 +3269,7 @@ Include these codes as defined in           <a href="http://unitsofmeasure.org">
         <td>
 Include these codes as defined in           <a href="http://unitsofmeasure.org">
 <code>http://unitsofmeasure.org</code>          </a>
-          <span title="Version is explicitly stated to be 2.2"> version &#x1F4CD;2.2</span>
+          <span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span>
           <table class="none">
             <tr>
               <td style="white-space:nowrap">
@@ -3296,7 +3296,7 @@ Include these codes as defined in           <a href="http://unitsofmeasure.org">
         <td>
 Include these codes as defined in           <a href="http://unitsofmeasure.org">
 <code>http://unitsofmeasure.org</code>          </a>
-          <span title="Version is explicitly stated to be 2.2"> version &#x1F4CD;2.2</span>
+          <span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span>
           <table class="none">
             <tr>
               <td style="white-space:nowrap">
@@ -3335,7 +3335,7 @@ Include these codes as defined in           <a href="http://unitsofmeasure.org">
         <td>
 Include these codes as defined in           <a href="http://unitsofmeasure.org">
 <code>http://unitsofmeasure.org</code>          </a>
-          <span title="Version is explicitly stated to be 2.2"> version &#x1F4CD;2.2</span>
+          <span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span>
           <table class="none">
             <tr>
               <td style="white-space:nowrap">
@@ -3366,7 +3366,7 @@ Include these codes as defined in           <a href="http://unitsofmeasure.org">
         <td>
 Include these codes as defined in           <a href="http://unitsofmeasure.org">
 <code>http://unitsofmeasure.org</code>          </a>
-          <span title="Version is explicitly stated to be 2.2"> version &#x1F4CD;2.2</span>
+          <span title="Version is not explicitly stated. No matching Code System found"> version Not Stated (use latest from terminology server)</span>
           <table class="none">
             <tr>
               <td style="white-space:nowrap">
@@ -3514,7 +3514,7 @@ Konformität<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 basiert auf           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Erstellt 
-            <span title="2026-12-21 17:40:00 +0000">
+            <span title="2026-12-21 18:20:00 +0000">
     2026-12-21
   </span>
 
@@ -7010,6 +7010,20 @@ Quellen:           <a href="https://tx.fhir.org/r4/CodeSystem/$lookup?system=htt
           <a href="de/changes.html">web</a>
         </td>
         <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">github.com</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">fix</code>
+ UCUM 2.2 im Expansions-Manifest per           <code class="language-plaintext highlighter-rouge">force-system-version</code>
+ auswählen und die Edition aus den sechs moduleigenen Einheiten-ValueSets entfernen, damit veröffentlichte ValueSets unversioniert bleiben. Die Codes bleiben unverändert. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">#228</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/227">github.com</a>
         </td>
         <td>
@@ -7045,7 +7059,22 @@ Quellen:           <a href="https://tx.fhir.org/r4/CodeSystem/$lookup?system=htt
         </td>
         <td>
           <code class="language-plaintext highlighter-rouge">fix</code>
- UCUM-Edition 2.2 im Manifest und in sechs moduleigenen Einheiten-ValueSets statt der Platzhalter-Metadatenversion festlegen; reine UCUM-Prüfungen unverändert zum HL7-Server weiterleiten und SU-TermServ für klinische/gemischte Terminologien beibehalten. Beispiele und Profilvorgaben bleiben erhalten. Nur den veralteten CI-Build-Verweis in der vorbereiteten Publikationshistorie von master auf main umstellen; veröffentlichte Einträge bleiben erhalten. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223">#223</a>
+ UCUM-Edition 2.2 im Expansions-Manifest statt der Platzhalter-Metadatenversion festlegen; reine UCUM-Prüfungen unverändert zum HL7-Server weiterleiten und SU-TermServ für klinische/gemischte Terminologien beibehalten. Beispiele und Profilvorgaben bleiben erhalten. Nur den veralteten CI-Build-Verweis in der vorbereiteten Publikationshistorie von master auf main umstellen; veröffentlichte Einträge bleiben erhalten. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223">#223</a>
+,           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">#228</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="de/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">github.com</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">fix</code>
+ UCUM-Edition 2.2 im Expansions-Manifest statt der Platzhalter-Metadatenversion festlegen; reine UCUM-Prüfungen unverändert zum HL7-Server weiterleiten und SU-TermServ für klinische/gemischte Terminologien beibehalten. Beispiele und Profilvorgaben bleiben erhalten. Nur den veralteten CI-Build-Verweis in der vorbereiteten Publikationshistorie von master auf main umstellen; veröffentlichte Einträge bleiben erhalten. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223">#223</a>
+,           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">#228</a>
 ).
         </td>
       </tr>
@@ -11307,7 +11336,7 @@ Conformance<b class="caret"> </b>          </a>
           Package de.medizininformatikinitiative.kerndatensatz.icu#2027.0.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
 .
           Generated 
-            <span title="2026-12-21 17:40:00 +0000">
+            <span title="2026-12-21 18:20:00 +0000">
     2026-12-21
   </span>
 
@@ -11791,6 +11820,20 @@ Sources:           <a href="https://tx.fhir.org/r4/CodeSystem/$lookup?system=htt
           <a href="en/changes.html">web</a>
         </td>
         <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">github.com</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">fix</code>
+ Select UCUM 2.2 with           <code class="language-plaintext highlighter-rouge">force-system-version</code>
+ in the expansion manifest and remove the edition from the six module-owned unit ValueSets, so released ValueSets stay unversioned. Codes are unchanged. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">#228</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/227">github.com</a>
         </td>
         <td>
@@ -11826,7 +11869,22 @@ Sources:           <a href="https://tx.fhir.org/r4/CodeSystem/$lookup?system=htt
         </td>
         <td>
           <code class="language-plaintext highlighter-rouge">fix</code>
- Pin UCUM edition 2.2 consistently in the manifest and six module-owned unit ValueSets instead of the dependency metadata placeholder version; route UCUM-only validation and expansion unchanged to the HL7 server while retaining SU-TermServ for clinical/mixed terminologies. Preserve examples and profile constraints. Migrate only the obsolete CI-build pointer from master to main in the staged publication history, preserving released entries. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223">#223</a>
+ Pin UCUM edition 2.2 in the expansion manifest instead of the dependency metadata placeholder version; route UCUM-only validation and expansion unchanged to the HL7 server while retaining SU-TermServ for clinical/mixed terminologies. Preserve examples and profile constraints. Migrate only the obsolete CI-build pointer from master to main in the staged publication history, preserving released entries. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223">#223</a>
+,           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">#228</a>
+).
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="en/changes.html">web</a>
+        </td>
+        <td>
+          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">github.com</a>
+        </td>
+        <td>
+          <code class="language-plaintext highlighter-rouge">fix</code>
+ Pin UCUM edition 2.2 in the expansion manifest instead of the dependency metadata placeholder version; route UCUM-only validation and expansion unchanged to the HL7 server while retaining SU-TermServ for clinical/mixed terminologies. Preserve examples and profile constraints. Migrate only the obsolete CI-build pointer from master to main in the staged publication history, preserving released entries. (          <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223">#223</a>
+,           <a href="https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/228">#228</a>
 ).
         </td>
       </tr>
