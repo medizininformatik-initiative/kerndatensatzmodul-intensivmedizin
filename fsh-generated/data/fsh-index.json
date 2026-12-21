@@ -5,15 +5,7 @@
     "fshType": "Instance",
     "fshFile": "capability-statement.fsh",
     "startLine": 33,
-    "endLine": 301
-  },
-  {
-    "outputFile": "CodeSystem-mii-cs-icu-dgai.json",
-    "fshName": "MII_CS_ICU_DGAI",
-    "fshType": "CodeSystem",
-    "fshFile": "codesystems\\MII_CS_ICU_DGAI.fsh",
-    "startLine": 1,
-    "endLine": 38
+    "endLine": 52
   },
   {
     "outputFile": "SearchParameter-mii-sp-icu-device-property-type.json",
@@ -117,63 +109,127 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\MII_PR_ICU_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 40
+    "endLine": 25
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-einfuhr-eiweiss.json",
-    "fshName": "MII_PR_ICU_Bilanz_Einfuhr_Eiweiss",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-blutverlust.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Blutverlust",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Einfuhr_Eiweiss.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Blutverlust.fsh",
     "startLine": 1,
-    "endLine": 18
+    "endLine": 33
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-einfuhr-fett.json",
-    "fshName": "MII_PR_ICU_Bilanz_Einfuhr_Fett",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-drainage-generisch.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Drainage_Generisch",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Einfuhr_Fett.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Drainage_Generisch.fsh",
     "startLine": 1,
-    "endLine": 18
+    "endLine": 32
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-einfuhr-kalorien-24h.json",
-    "fshName": "MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-fluessigkeit-gesamt.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Fluessigkeit_Gesamt",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Fluessigkeit_Gesamt.fsh",
     "startLine": 1,
-    "endLine": 76
+    "endLine": 33
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.json",
-    "fshName": "MII_PR_ICU_Bilanz_Einfuhr_Kohlenhydrate",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-gallenfluessigkeit.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Gallenfluessigkeit",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Einfuhr_Kohlenhydrate.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Gallenfluessigkeit.fsh",
     "startLine": 1,
-    "endLine": 18
+    "endLine": 33
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ernaehrung-generisch.json",
-    "fshName": "MII_PR_ICU_Bilanz_Ernaehrung_Generisch",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-haemofiltration-einzelmesswerte.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Haemofiltration_Einzelmesswerte",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ernaehrung_Generisch.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Haemofiltration_Einzelmesswerte.fsh",
     "startLine": 1,
-    "endLine": 46
+    "endLine": 33
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-kalorienbedarf-pro-tag.json",
-    "fshName": "MII_PR_ICU_Bilanz_Kalorienbedarf_Pro_Tag",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-magensonde.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Magensonde",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Kalorienbedarf_Pro_Tag.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Magensonde.fsh",
     "startLine": 1,
-    "endLine": 43
+    "endLine": 33
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-kalorienziel-pro-tag.json",
-    "fshName": "MII_PR_ICU_Bilanz_Kalorienziel_Pro_Tag",
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-op-drainage.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_OP_Drainage",
     "fshType": "Profile",
-    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Kalorienziel_Pro_Tag.fsh",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_OP_Drainage.fsh",
     "startLine": 1,
-    "endLine": 59
+    "endLine": 29
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-pankreasdrainage.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Pankreasdrainage",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Pankreasdrainage.fsh",
+    "startLine": 1,
+    "endLine": 29
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-stuhlgang.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Stuhlgang",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Stuhlgang.fsh",
+    "startLine": 1,
+    "endLine": 29
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-urin.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Urin",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Urin.fsh",
+    "startLine": 1,
+    "endLine": 33
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-ausfuhr-wunddrainage.json",
+    "fshName": "MII_PR_ICU_Bilanz_Ausfuhr_Wunddrainage",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Ausfuhr_Wunddrainage.fsh",
+    "startLine": 1,
+    "endLine": 33
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit.json",
+    "fshName": "MII_PR_ICU_Bilanz_Einfuhr_Enterale_Fluessigkeit",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Einfuhr_Enterale_Fluessigkeit.fsh",
+    "startLine": 1,
+    "endLine": 33
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt.json",
+    "fshName": "MII_PR_ICU_Bilanz_Einfuhr_Fluessigkeit_Gesamt",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Einfuhr_Fluessigkeit_Gesamt.fsh",
+    "startLine": 1,
+    "endLine": 33
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz-tagesbilanz-fluessigkeit.json",
+    "fshName": "MII_PR_ICU_Bilanz_Tagesbilanz_Fluessigkeit",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz_Tagesbilanz_Fluessigkeit.fsh",
+    "startLine": 1,
+    "endLine": 33
+  },
+  {
+    "outputFile": "StructureDefinition-mii-pr-icu-bilanz.json",
+    "fshName": "MII_PR_ICU_Bilanz",
+    "fshType": "Profile",
+    "fshFile": "profiles\\Bilanzen\\MII_PR_ICU_Bilanz.fsh",
+    "startLine": 1,
+    "endLine": 71
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-device.json",
@@ -181,7 +237,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\MII_PR_ICU_Device.fsh",
     "startLine": 1,
-    "endLine": 28
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.json",
@@ -189,7 +245,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_Devicemetric_Eingestellte_Gemessene_Parameter_Extrakorporale_Verfahren.fsh",
     "startLine": 1,
-    "endLine": 23
+    "endLine": 19
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.json",
@@ -197,7 +253,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\MII_PR_ICU_Devicemetric_Eingestellte_Gemessene_Parameter_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 23
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-arterieller-druck.json",
@@ -205,7 +261,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Arterieller_Druck.fsh",
     "startLine": 1,
-    "endLine": 20
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet.json",
@@ -213,23 +269,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Blutfluss_Cardiovasculaeres_Geraet.fsh",
     "startLine": 1,
-    "endLine": 22
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-ect-blutfluss-extrakorporaler-gasaustausch.json",
-    "fshName": "MII_PR_ICU_ECT_Blutfluss_Extrakorporaler_Gasaustausch",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Blutfluss_Extrakorporaler_Gasaustausch.fsh",
-    "startLine": 1,
-    "endLine": 22
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-ect-blutflussindex-extrakorporaler-gasaustausch.json",
-    "fshName": "MII_PR_ICU_ECT_Blutflussindex_Extrakorporaler_Gasaustausch",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Blutflussindex_Extrakorporaler_Gasaustausch.fsh",
-    "startLine": 1,
-    "endLine": 24
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-dauer-extrakorporaler-gasaustausch.json",
@@ -237,7 +277,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Dauer_Extrakorporaler_Gasaustausch.fsh",
     "startLine": 1,
-    "endLine": 24
+    "endLine": 22
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-dauer-haemodialysesitzung.json",
@@ -245,7 +285,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Dauer_Haemodialysesitzung.fsh",
     "startLine": 1,
-    "endLine": 24
+    "endLine": 22
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-gasfluss.json",
@@ -253,7 +293,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Gasfluss.fsh",
     "startLine": 1,
-    "endLine": 22
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-haemodialyse-blutfluss.json",
@@ -261,15 +301,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Haemodialyse_Blutfluss.fsh",
     "startLine": 1,
-    "endLine": 24
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren.json",
-    "fshName": "MII_PR_ICU_ECT_Ionisiertes_Kalzium_Nierenersatzverfahren",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Ionisiertes_Kalzium_Nierenersatzverfahren.fsh",
-    "startLine": 1,
-    "endLine": 25
+    "endLine": 22
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-substituatfluss.json",
@@ -277,7 +309,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Substituatfluss.fsh",
     "startLine": 1,
-    "endLine": 24
+    "endLine": 22
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-substituatvolumen.json",
@@ -285,7 +317,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Substituatvolumen.fsh",
     "startLine": 1,
-    "endLine": 24
+    "endLine": 22
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-ect-venoeser-druck.json",
@@ -293,7 +325,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_ECT_Venoeser_Druck.fsh",
     "startLine": 1,
-    "endLine": 19
+    "endLine": 17
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-extrakorporales-verfahren.json",
@@ -301,63 +333,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_Extrakorporales_Verfahren.fsh",
     "startLine": 1,
-    "endLine": 47
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-klinische-beurteilung-parenterale-ernaehrung.json",
-    "fshName": "MII_PR_ICU_Klinische_Beurteilung_Parenterale_Ernaehrung",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Klinische Beurteilungen\\MII_PR_ICU_Klinische_Beurteilung_Parenterale_Ernaehrung.fsh",
-    "startLine": 1,
-    "endLine": 35
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-klinische-beurteilung.json",
-    "fshName": "MII_PR_ICU_Klinische_Beurteilung",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Klinische Beurteilungen\\MII_PR_ICU_Klinische_Beurteilung.fsh",
-    "startLine": 1,
-    "endLine": 56
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-kontraindikation-bauchlage.json",
-    "fshName": "MII_PR_ICU_Kontraindikation_Bauchlage",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Kontraindikationen\\MII_PR_ICU_Kontraindikation_Bauchlage.fsh",
-    "startLine": 1,
-    "endLine": 13
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-kontraindikation-enterale-ernaehrung.json",
-    "fshName": "MII_PR_ICU_Kontraindikation_Enterale_Ernaehrung",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Kontraindikationen\\MII_PR_ICU_Kontraindikation_Enterale_Ernaehrung.fsh",
-    "startLine": 1,
-    "endLine": 13
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-kontraindikation-medikamentoese-thromboseprophylaxe.json",
-    "fshName": "MII_PR_ICU_Kontraindikation_Medikamentoese_Thromboseprophylaxe",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Kontraindikationen\\MII_PR_ICU_Kontraindikation_Medikamentoese_Thromboseprophylaxe.fsh",
-    "startLine": 1,
-    "endLine": 13
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-kontraindikationsbeurteilung.json",
-    "fshName": "MII_PR_ICU_Kontraindikationsbeurteilung",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Kontraindikationen\\MII_PR_ICU_Kontraindikationsbeurteilung.fsh",
-    "startLine": 1,
-    "endLine": 17
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-monitoring-und-vitaldaten.json",
-    "fshName": "MII_PR_ICU_Monitoring_Und_Vitaldaten",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_Monitoring_Und_Vitaldaten.fsh",
-    "startLine": 1,
-    "endLine": 99
+    "endLine": 32
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-muv-arterieller-blutdruck.json",
@@ -365,7 +341,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Arterieller_Blutdruck.fsh",
     "startLine": 1,
-    "endLine": 176
+    "endLine": 130
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-muv-atemfrequenz.json",
@@ -373,71 +349,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Atemfrequenz.fsh",
     "startLine": 1,
-    "endLine": 53
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-bmi.json",
-    "fshName": "MII_PR_ICU_MUV_BMI",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_BMI.fsh",
-    "startLine": 1,
-    "endLine": 42
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-energieverbrauch-indirekte-kalorimetrie.json",
-    "fshName": "MII_PR_ICU_MUV_Energieverbrauch_Indirekte_Kalorimetrie",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Energieverbrauch_Indirekte_Kalorimetrie.fsh",
-    "startLine": 1,
-    "endLine": 53
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-geburtsgewicht.json",
-    "fshName": "MII_PR_ICU_MUV_Geburtsgewicht",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Geburtsgewicht.fsh",
-    "startLine": 1,
-    "endLine": 50
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-herzfrequenz.json",
-    "fshName": "MII_PR_ICU_MUV_Herzfrequenz",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Herzfrequenz.fsh",
-    "startLine": 1,
-    "endLine": 48
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-herzzeitvolumen.json",
-    "fshName": "MII_PR_ICU_MUV_Herzzeitvolumen",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Herzzeitvolumen.fsh",
-    "startLine": 1,
-    "endLine": 82
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-ideales-koerpergewicht.json",
-    "fshName": "MII_PR_ICU_MUV_Ideales_Koerpergewicht",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Ideales_Koerpergewicht.fsh",
-    "startLine": 1,
-    "endLine": 82
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-intrakranieller-druck.json",
-    "fshName": "MII_PR_ICU_MUV_Intrakranieller_Druck",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Intrakranieller_Druck.fsh",
-    "startLine": 1,
-    "endLine": 83
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-koerpergewicht-perzentil.json",
-    "fshName": "MII_PR_ICU_MUV_Koerpergewicht_Perzentil",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Koerpergewicht_Perzentil.fsh",
-    "startLine": 1,
-    "endLine": 76
+    "endLine": 39
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-muv-koerpergewicht.json",
@@ -445,15 +357,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Koerpergewicht.fsh",
     "startLine": 1,
-    "endLine": 73
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-koerpergroesse-perzentil.json",
-    "fshName": "MII_PR_ICU_MUV_Koerpergroesse_Perzentil",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Koerpergroesse_Perzentil.fsh",
-    "startLine": 1,
-    "endLine": 67
+    "endLine": 57
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-muv-koerpergroesse.json",
@@ -461,15 +365,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Koerpergroesse.fsh",
     "startLine": 1,
-    "endLine": 66
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-koerperlaenge-bei-geburt.json",
-    "fshName": "MII_PR_ICU_MUV_Koerperlaenge_Bei_Geburt",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Koerperlaenge_Bei_Geburt.fsh",
-    "startLine": 1,
-    "endLine": 48
+    "endLine": 61
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-muv-koerperlaenge.json",
@@ -477,15 +373,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Koerperlaenge.fsh",
     "startLine": 1,
-    "endLine": 65
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-kohlendioxid-produktion.json",
-    "fshName": "MII_PR_ICU_MUV_Kohlendioxid_Produktion",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Kohlendioxid_Produktion.fsh",
-    "startLine": 1,
-    "endLine": 80
+    "endLine": 57
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-muv-kopfumfang.json",
@@ -493,23 +381,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Kopfumfang.fsh",
     "startLine": 1,
-    "endLine": 59
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-pulmonalarterieller-wedge-druck.json",
-    "fshName": "MII_PR_ICU_MUV_Pulmonalarterieller_Wedge_Druck",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Pulmonalarterieller_Wedge_Druck.fsh",
-    "startLine": 1,
-    "endLine": 83
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-muv-pulmonalvaskulaerer-widerstandsindex.json",
-    "fshName": "MII_PR_ICU_MUV_Pulmonalvaskulaerer_Widerstandsindex",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Monitoring und Vitaldaten\\MII_PR_ICU_MUV_Pulmonalvaskulaerer_Widerstandsindex.fsh",
-    "startLine": 1,
-    "endLine": 82
+    "endLine": 49
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-parameter-von-beatmung.json",
@@ -517,7 +389,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\MII_PR_ICU_Parameter_Von_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 98
+    "endLine": 75
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.json",
@@ -525,39 +397,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Parameter von extrakorporalen Verfahren\\MII_PR_ICU_Parameter_Von_Extrakorporalen_Verfahren.fsh",
     "startLine": 1,
-    "endLine": 99
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-bps.json",
-    "fshName": "MII_PR_ICU_Score_BPS",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_BPS.fsh",
-    "startLine": 1,
-    "endLine": 25
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-cam-icu.json",
-    "fshName": "MII_PR_ICU_Score_CAM_ICU",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_CAM_ICU.fsh",
-    "startLine": 1,
-    "endLine": 32
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-capd.json",
-    "fshName": "MII_PR_ICU_Score_CAPD",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_CAPD.fsh",
-    "startLine": 1,
-    "endLine": 31
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-comfort-b.json",
-    "fshName": "MII_PR_ICU_Score_COMFORT_B",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_COMFORT_B.fsh",
-    "startLine": 1,
-    "endLine": 27
+    "endLine": 82
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-score-faces-pain-scale-revised.json",
@@ -565,7 +405,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_Faces_Pain_Scale_Revised.fsh",
     "startLine": 1,
-    "endLine": 21
+    "endLine": 27
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-score-gcs.json",
@@ -573,23 +413,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_GCS.fsh",
     "startLine": 1,
-    "endLine": 100
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-icdsc.json",
-    "fshName": "MII_PR_ICU_Score_ICDSC",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_ICDSC.fsh",
-    "startLine": 1,
-    "endLine": 25
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-kuss.json",
-    "fshName": "MII_PR_ICU_Score_KUSS",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_KUSS.fsh",
-    "startLine": 1,
-    "endLine": 27
+    "endLine": 94
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-score-numerische-ratingskala.json",
@@ -597,31 +421,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_Numerische_Ratingskala.fsh",
     "startLine": 1,
-    "endLine": 19
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-sofa.json",
-    "fshName": "MII_PR_ICU_Score_SOFA",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_SOFA.fsh",
-    "startLine": 1,
-    "endLine": 111
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-sos-pd.json",
-    "fshName": "MII_PR_ICU_Score_SOS_PD",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_SOS_PD.fsh",
-    "startLine": 1,
-    "endLine": 29
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-score-sos.json",
-    "fshName": "MII_PR_ICU_Score_SOS",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_SOS.fsh",
-    "startLine": 1,
-    "endLine": 29
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-score-visuelle-analogskala.json",
@@ -629,7 +429,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Scores\\MII_PR_ICU_Score_Visuelle_Analogskala.fsh",
     "startLine": 1,
-    "endLine": 33
+    "endLine": 35
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-score.json",
@@ -637,15 +437,15 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Scores\\MII_PR_ICU_Score.fsh",
     "startLine": 1,
-    "endLine": 180
+    "endLine": 86
   },
   {
-    "outputFile": "StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.json",
-    "fshName": "MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Inspiratorischem_Gasfluss",
+    "outputFile": "StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-expiratorischem-gasfluss.json",
+    "fshName": "MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Expiratorischem_Gasfluss",
     "fshType": "Profile",
-    "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Inspiratorischem_Gasfluss.fsh",
+    "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Atemwegsdruck_Bei_Null_Expiratorischem_Gasfluss.fsh",
     "startLine": 1,
-    "endLine": 27
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss.json",
@@ -653,7 +453,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Atemwegsdruck_Bei_Mittlerem_Expiratorischem_Gasfluss.fsh",
     "startLine": 1,
-    "endLine": 23
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-atemzugvolumen-einstellung.json",
@@ -661,7 +461,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Atemzugvolumen_Einstellung.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-atemzugvolumen-waehrend-beatmung.json",
@@ -669,7 +469,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Atemzugvolumen_Waehrend_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-beatmungsvolumen-min-maschineller-beatmung.json",
@@ -677,7 +477,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Beatmungsvolumen_Pro_Minute_Maschineller_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-beatmungszeit-hohem-druck.json",
@@ -685,7 +485,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Beatmungszeit_Hohem_Druck.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-beatmungszeit-niedrigem-druck.json",
@@ -693,7 +493,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Beatmungszeit_Niedrigem_Druck.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-druckdifferenz-beatmung.json",
@@ -701,7 +501,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Druckdifferenz_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-dynamische-kompliance.json",
@@ -709,15 +509,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Dynamische_Kompliance.fsh",
     "startLine": 1,
-    "endLine": 25
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-vent-dynamische-lungencompliance.json",
-    "fshName": "MII_PR_ICU_VENT_Dynamische_Lungencompliance",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Dynamische_Lungencompliance.fsh",
-    "startLine": 1,
-    "endLine": 30
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-eingestellter-inspiratorischer-gasfluss.json",
@@ -725,7 +517,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Eingestellter_Inspiratorischer_Gasfluss.fsh",
     "startLine": 1,
-    "endLine": 23
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-einstellung-ausatmungszeit-beatmung.json",
@@ -733,7 +525,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Einstellung_Ausatmungszeit_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-einstellung-einatmungszeit-beatmung.json",
@@ -741,15 +533,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Einstellung_Einatmungszeit_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 26
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-vent-einstellung-inspirationsdruck.json",
-    "fshName": "MII_PR_ICU_VENT_Einstellung_Inspirationsdruck",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Einstellung_Inspirationsdruck.fsh",
-    "startLine": 1,
-    "endLine": 28
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-endexpiratorischer-kohlendioxidpartialdruck.json",
@@ -757,7 +541,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Endexpiratorischer_Kohlendioxidpartialdruck.fsh",
     "startLine": 1,
-    "endLine": 31
+    "endLine": 26
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-exspiratorischer-gasfluss.json",
@@ -765,7 +549,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Exspiratorischer_Gasfluss.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck.json",
@@ -773,7 +557,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Exspiratorischer_Sauerstoffpartialdruck.fsh",
     "startLine": 1,
-    "endLine": 30
+    "endLine": 25
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-horowitz-in-arteriellem-blut.json",
@@ -781,7 +565,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Horowitz_In_Arteriellem_Blut.fsh",
     "startLine": 1,
-    "endLine": 29
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-inspiratorische-sauerstofffraktion.json",
@@ -789,7 +573,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Inspiratorische_Sauerstofffraktion.fsh",
     "startLine": 1,
-    "endLine": 28
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-inspiratorischer-gasfluss.json",
@@ -797,7 +581,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Inspiratorischer_Gasfluss.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 20
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-maximaler-beatmungsdruck.json",
@@ -805,15 +589,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Maximaler_Beatmungsdruck.fsh",
     "startLine": 1,
-    "endLine": 25
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-vent-maximaler-inspiratorischer-beatmungsdruck.json",
-    "fshName": "MII_PR_ICU_VENT_Maximaler_Inspiratorischer_Beatmungsdruck",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Maximaler_Inspiratorischer_Beatmungsdruck.fsh",
-    "startLine": 1,
-    "endLine": 24
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-mechanische-atemfrequenz-beatmet.json",
@@ -821,7 +597,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Mechanische_Atemfrequenz_Beatmet.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-mittlerer-beatmungsdruck.json",
@@ -829,7 +605,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Mittlerer_Beatmungsdruck.fsh",
     "startLine": 6,
-    "endLine": 24
+    "endLine": 26
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-mittlerer-inspiratorischer-beatmungsdruck.json",
@@ -837,7 +613,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Mittlerer_Inspiratorischer_Beatmungsdruck.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-plateau-beatmungsdruck.json",
@@ -845,7 +621,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Plateau_Beatmungsdruck.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-positiv-endexpiratorischer-druck.json",
@@ -853,7 +629,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Positiv_Endexpiratorischer_Druck.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-spontane-atemfrequenz-beatmet.json",
@@ -861,7 +637,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Spontane_Atemfrequenz_Beatmet.fsh",
     "startLine": 1,
-    "endLine": 25
+    "endLine": 21
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-spontane-mechanische-atemfrequenz-beatmet.json",
@@ -869,7 +645,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Spontane_Mechanische_Atemfrequenz_Beatmet.fsh",
     "startLine": 1,
-    "endLine": 27
+    "endLine": 24
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-spontanes-atemzugvolumen.json",
@@ -877,7 +653,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Spontanes_Atemzugvolumen.fsh",
     "startLine": 1,
-    "endLine": 24
+    "endLine": 19
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-spontanes-plus-mechanisches-atemzugvolumen.json",
@@ -885,15 +661,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Spontanes_Plus_Mechanisches_Atemzugvolumen.fsh",
     "startLine": 1,
-    "endLine": 23
-  },
-  {
-    "outputFile": "StructureDefinition-mii-pr-icu-vent-totale-dynamische-compliance.json",
-    "fshName": "MII_PR_ICU_VENT_Totale_Dynamische_Compliance",
-    "fshType": "Profile",
-    "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Totale_Dynamische_Compliance.fsh",
-    "startLine": 1,
-    "endLine": 30
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-unterstuetzungsdruck-beatmung.json",
@@ -901,7 +669,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Unterstuetzungsdruck_Beatmung.fsh",
     "startLine": 1,
-    "endLine": 23
+    "endLine": 18
   },
   {
     "outputFile": "StructureDefinition-mii-pr-icu-vent-zeitverhaeltnis-ein-ausatmung.json",
@@ -909,7 +677,7 @@
     "fshType": "Profile",
     "fshFile": "profiles\\Beatmungswerte\\Parameter von Beatmung\\MII_PR_ICU_VENT_Zeitverhaeltnis_Ein_Ausatmung.fsh",
     "startLine": 1,
-    "endLine": 26
+    "endLine": 23
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-body-site-observation-beatmung.json",
@@ -952,20 +720,20 @@
     "endLine": 11
   },
   {
+    "outputFile": "ValueSet-mii-vs-icu-category-observation-bilanzen-hl7.json",
+    "fshName": "MII_VS_ICU_Category_Observation_Bilanzen_HL7",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Category_Observation_Bilanzen_HL7.fsh",
+    "startLine": 1,
+    "endLine": 14
+  },
+  {
     "outputFile": "ValueSet-mii-vs-icu-category-procedure-beatmung-snomed.json",
     "fshName": "MII_VS_ICU_Category_Procedure_Beatmung_SNOMED",
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Category_Procedure_Beatmung_SNOMED.fsh",
     "startLine": 1,
     "endLine": 12
-  },
-  {
-    "outputFile": "ValueSet-mii-vs-icu-code-ernaehrungszufuhr.json",
-    "fshName": "MII_VS_ICU_Code_Ernaehrungszufuhr",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets\\MII_VS_ICU_Code_Ernaehrungszufuhr.fsh",
-    "startLine": 1,
-    "endLine": 14
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-code-extrakorporale-verfahren.json",
@@ -976,28 +744,12 @@
     "endLine": 61
   },
   {
-    "outputFile": "ValueSet-mii-vs-icu-code-klinische-beurteilung.json",
-    "fshName": "MII_VS_ICU_Code_Klinische_Beurteilung",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets\\MII_VS_ICU_Code_Klinische_Beurteilung.fsh",
-    "startLine": 1,
-    "endLine": 11
-  },
-  {
-    "outputFile": "ValueSet-mii-vs-icu-code-kontraindikation.json",
-    "fshName": "MII_VS_ICU_Code_Kontraindikation",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets\\MII_VS_ICU_Code_Kontraindikation.fsh",
-    "startLine": 1,
-    "endLine": 12
-  },
-  {
     "outputFile": "ValueSet-mii-vs-icu-code-monitoring-und-vitaldaten-iso11073.json",
     "fshName": "MII_VS_ICU_Code_Monitoring_und_Vitaldaten_ISO11073",
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Code_Monitoring_und_Vitaldaten_ISO11073.fsh",
     "startLine": 1,
-    "endLine": 65
+    "endLine": 58
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-code-monitoring-und-vitaldaten-loinc.json",
@@ -1005,7 +757,7 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Code_Monitoring_und_Vitaldaten_LOINC.fsh",
     "startLine": 1,
-    "endLine": 67
+    "endLine": 65
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-code-monitoring-und-vitaldaten-snomed.json",
@@ -1013,7 +765,7 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Code_Monitoring_und_Vitaldaten_SNOMED.fsh",
     "startLine": 1,
-    "endLine": 54
+    "endLine": 52
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-code-observation-beatmung-iso11073.json",
@@ -1040,12 +792,36 @@
     "endLine": 30
   },
   {
+    "outputFile": "ValueSet-mii-vs-icu-code-observation-bilanzen-iso11073.json",
+    "fshName": "MII_VS_ICU_Code_Observation_Bilanzen_ISO11073",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_Bilanzen_ISO11073.fsh",
+    "startLine": 1,
+    "endLine": 12
+  },
+  {
+    "outputFile": "ValueSet-mii-vs-icu-code-observation-bilanzen-loinc.json",
+    "fshName": "MII_VS_ICU_Code_Observation_Bilanzen_LOINC",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_Bilanzen_LOINC.fsh",
+    "startLine": 1,
+    "endLine": 24
+  },
+  {
+    "outputFile": "ValueSet-mii-vs-icu-code-observation-bilanzen-snomed.json",
+    "fshName": "MII_VS_ICU_Code_Observation_Bilanzen_SNOMED",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_Bilanzen_SNOMED.fsh",
+    "startLine": 1,
+    "endLine": 31
+  },
+  {
     "outputFile": "ValueSet-mii-vs-icu-code-observation-extrakorporale-verfahren-iso11073.json",
     "fshName": "MII_VS_ICU_Code_Observation_extrakorporale_Verfahren_ISO11073",
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_extrakorporale_Verfahren_ISO11073.fsh",
     "startLine": 1,
-    "endLine": 13
+    "endLine": 10
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-code-observation-extrakorporale-verfahren-loinc.json",
@@ -1062,6 +838,22 @@
     "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_extrakorporale_Verfahren_SNOMED.fsh",
     "startLine": 1,
     "endLine": 22
+  },
+  {
+    "outputFile": "ValueSet-mii-vs-icu-code-observation-pupillengroesse.json",
+    "fshName": "MII_VS_ICU_Code_Observation_Pupillengroesse",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_Pupillengroesse.fsh",
+    "startLine": 1,
+    "endLine": 13
+  },
+  {
+    "outputFile": "ValueSet-mii-vs-icu-code-observation-pupillensymmetrie.json",
+    "fshName": "MII_VS_ICU_Code_Observation_Pupillensymmetrie",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Code_Observation_Pupillensymmetrie.fsh",
+    "startLine": 1,
+    "endLine": 12
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-code-procedure-beatmung-snomed.json",
@@ -1104,14 +896,6 @@
     "endLine": 11
   },
   {
-    "outputFile": "ValueSet-mii-vs-icu-method-kalorienbedarf.json",
-    "fshName": "MII_VS_ICU_Method_Kalorienbedarf",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets\\MII_VS_ICU_Method_Kalorienbedarf.fsh",
-    "startLine": 1,
-    "endLine": 10
-  },
-  {
     "outputFile": "ValueSet-mii-vs-icu-method-observation-blutdruck.json",
     "fshName": "MII_VS_ICU_Method_Observation_Blutdruck",
     "fshType": "ValueSet",
@@ -1136,28 +920,12 @@
     "endLine": 10
   },
   {
-    "outputFile": "ValueSet-mii-vs-icu-score-loinc.json",
-    "fshName": "MII_VS_ICU_Score_LOINC",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets\\MII_VS_ICU_Score_LOINC.fsh",
-    "startLine": 1,
-    "endLine": 15
-  },
-  {
-    "outputFile": "ValueSet-mii-vs-icu-score-snomed.json",
-    "fshName": "MII_VS_ICU_Score_SNOMED",
-    "fshType": "ValueSet",
-    "fshFile": "valuesets\\MII_VS_ICU_Score_SNOMED.fsh",
-    "startLine": 1,
-    "endLine": 13
-  },
-  {
     "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-percent-1.json",
     "fshName": "MII_VS_ICU_Unit_equivalent_percent_1",
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_percent_1.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 13
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-ucum-beats-per-minute.json",
@@ -1165,7 +933,7 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_UCUM_beats_per_minute.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 13
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-ucum-breaths-per-minute.json",
@@ -1173,7 +941,7 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_UCUM_breaths_per_minute.fsh",
     "startLine": 1,
-    "endLine": 13
+    "endLine": 12
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-ucum-dyn-s-cm5-m2.json",
@@ -1181,7 +949,7 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_UCUM_dyn_s_cm5_m2.fsh",
     "startLine": 1,
-    "endLine": 16
+    "endLine": 15
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute-and-squaremeter.json",
@@ -1189,7 +957,7 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute_and_squaremeter.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 15
   },
   {
     "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-ucum-l-per-minute.json",
@@ -1197,6 +965,14 @@
     "fshType": "ValueSet",
     "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_UCUM_L_per_minute.fsh",
     "startLine": 1,
-    "endLine": 14
+    "endLine": 13
+  },
+  {
+    "outputFile": "ValueSet-mii-vs-icu-unit-equivalent-ucum-milliliter.json",
+    "fshName": "MII_VS_ICU_Unit_equivalent_UCUM_milliliter",
+    "fshType": "ValueSet",
+    "fshFile": "valuesets\\MII_VS_ICU_Unit_equivalent_UCUM_milliliter.fsh",
+    "startLine": 1,
+    "endLine": 13
   }
 ]
