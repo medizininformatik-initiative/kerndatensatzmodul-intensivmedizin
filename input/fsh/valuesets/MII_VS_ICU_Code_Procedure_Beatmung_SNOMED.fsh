@@ -90,4 +90,3 @@ Title: "MII VS ICU Code Procedure Beatmung SNOMED"
 * include #1258985005 "Invasive mechanical ventilation (regime/therapy)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #1297240007 "Neurally adjusted ventilatory assist (regime/therapy)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #1197610004 "Positive pressure ventilation via bag and mask (regime/therapy)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

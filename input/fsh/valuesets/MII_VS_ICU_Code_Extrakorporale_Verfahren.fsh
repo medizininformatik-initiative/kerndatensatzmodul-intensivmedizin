@@ -59,4 +59,3 @@ Description: "Mögliche Codes für extrakorporale Verfahren. Für die Einteilung
 * include #233565004 "Platelet apheresis using random donors (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #225067007 "Therapeutic plasma exchange (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #19647005 "Therapeutic plasmapheresis using plasma as the major replacement fluid (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

@@ -15,4 +15,3 @@ Description: "Dieses ValueSet enthält Codes für bodySites von Blutdrücken (pu
 * include #277633001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #244383003 from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #244387002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

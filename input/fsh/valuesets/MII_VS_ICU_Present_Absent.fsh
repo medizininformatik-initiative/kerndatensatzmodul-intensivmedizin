@@ -9,4 +9,3 @@ Description: "Present or absent findings"
 * ^experimental = false
 * include #52101004 "Present (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #2667000 "Absent (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

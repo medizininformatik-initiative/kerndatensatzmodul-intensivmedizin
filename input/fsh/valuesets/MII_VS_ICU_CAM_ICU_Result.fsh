@@ -9,4 +9,3 @@ Description: "CAM-ICU assessment result: positive (delirium present) or negative
 * ^experimental = false
 * include #10828004 "Positive (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #260385009 "Negative (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

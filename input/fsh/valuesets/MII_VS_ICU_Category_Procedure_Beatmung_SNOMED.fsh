@@ -10,4 +10,3 @@ Title: "MII VS ICU Category Procedure Beatmung SNOMED"
 
 * include #40617009 "Artificial ventilation (regime/therapy)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #57485005 "Oxygen therapy (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

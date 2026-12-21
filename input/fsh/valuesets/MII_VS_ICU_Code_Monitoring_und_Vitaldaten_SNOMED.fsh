@@ -52,4 +52,3 @@ Description: "Dieses ValueSet enthält Codes für Vitaldaten sowie Daten aus dem
 * include #251408004 "Carbon dioxide output (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #169886007 "Birth length (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #364589006 "Birth weight (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

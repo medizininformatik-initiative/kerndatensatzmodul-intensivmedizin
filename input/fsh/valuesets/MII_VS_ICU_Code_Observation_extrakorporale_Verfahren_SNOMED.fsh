@@ -20,4 +20,3 @@ Description: "Dieses ValueSet enthält Codes für die im Kontext von extrakorale
 * include #252076005 "Venous pressure (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #386534000 "Arterial blood pressure (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #79063001 "Gas flow rate (v) (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

@@ -8,4 +8,3 @@ Description: "Value set for ICU score observation categories"
 * ^status = #active
 * ^experimental = false
 * include #273249006 "Assessment scales (assessment scale)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

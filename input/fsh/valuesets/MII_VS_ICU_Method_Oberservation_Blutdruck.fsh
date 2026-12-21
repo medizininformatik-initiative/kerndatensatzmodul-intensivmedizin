@@ -11,4 +11,3 @@ Description: "Dieses ValueSet enthält Codes zur Angabe, ob ein Blutdruck invasi
 
 * include #10179008 from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #22762002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

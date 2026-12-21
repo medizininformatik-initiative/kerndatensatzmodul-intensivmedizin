@@ -42,4 +42,3 @@ Description: "Dieses ValueSet enthält Codes für bodySites von Vitaldaten sowie
 * include #731998000 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // aus MII_PR_ICU_MUV_Intrakranieller_Druck
 * include #430160002 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // aus MII_PR_ICU_MUV_Pulmonalarterieller_Wedge_Druck
 * include #263353005 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // aus MII_PR_ICU_MUV_zerebraler_Perfusionsdruck
-

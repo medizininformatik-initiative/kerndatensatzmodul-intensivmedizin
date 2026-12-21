@@ -28,4 +28,3 @@ Description: "Dieses ValueSet enthält Codes für die im Kontext einer Beatmung 
 * include #271625008 "Rate of spontaneous respiration (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #250810003 "Total breath rate (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #250774007 "Inspired oxygen concentration (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

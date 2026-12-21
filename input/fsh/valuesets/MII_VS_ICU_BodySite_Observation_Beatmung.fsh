@@ -12,4 +12,3 @@ Description: "Dieses ValueSet enthält Codes für bodySites für die im Kontext 
 //* include $sct#11527006 // Arterial system structure (body structure)
 * include #89187006 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // Airway structure (body structure)
 * include #181216001 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // Entire lung (body structure)
-

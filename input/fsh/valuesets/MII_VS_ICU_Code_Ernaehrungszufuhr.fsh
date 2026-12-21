@@ -12,4 +12,3 @@ Description: "Nutritional intake observables for the generic ICU nutrition-intak
 * include #874875003 from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #787787004 from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * $loinc#9057-1
-

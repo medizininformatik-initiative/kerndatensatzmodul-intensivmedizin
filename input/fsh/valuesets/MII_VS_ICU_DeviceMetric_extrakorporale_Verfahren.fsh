@@ -9,4 +9,3 @@ Title: "MII VS ICU DeviceMetric extrakorporale Verfahren"
 * ^experimental = false
 
 * include #182744004 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // Extracorporeal circulation procedure (procedure)
-

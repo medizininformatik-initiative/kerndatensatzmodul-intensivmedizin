@@ -10,4 +10,3 @@ Description: "Dieses ValueSet enthält Codes für bodySites für die im Kontext 
 * ^experimental = false
 
 * include #87612001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
-

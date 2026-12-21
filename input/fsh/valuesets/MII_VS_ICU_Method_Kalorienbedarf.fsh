@@ -8,4 +8,3 @@ Description: "SNOMED CT qualifiers for how daily energy requirement was determin
 * ^status = #draft
 * include #258090004 "Calculated" from system $sct|http://snomed.info/sct/11000274103/version/20261115
 * include #414135002 "Estimated" from system $sct|http://snomed.info/sct/11000274103/version/20261115
-
