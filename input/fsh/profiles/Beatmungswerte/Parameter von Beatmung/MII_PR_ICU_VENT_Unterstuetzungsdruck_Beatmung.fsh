@@ -7,8 +7,9 @@ Description: "Pressure support set on the ventilator: the pressure above PEEP wi
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-unterstuetzungsdruck-beatmung"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
-* category contains kuenstlicheBeatmung 1..1
+* category[kuenstlicheBeatmung] 1..1
 * category[kuenstlicheBeatmung] = $sct#40617009
 
 * code.coding[sct] ..0

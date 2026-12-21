@@ -1,6 +1,111 @@
 {
   "profiles": [
     {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss",
+      "tests": [
+        {
+          "source": "valid/icu-single-pressure-quantity.json",
+          "valid": true,
+          "description": "Primary quantity remains valid"
+        },
+        {
+          "source": "valid/icu-single-pressure-absent.json",
+          "valid": true,
+          "description": "A missing result has an explicit absent reason"
+        },
+        {
+          "source": "invalid/icu-single-pressure-only-component.json",
+          "valid": false,
+          "description": "Auxiliary component cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "invalid/icu-single-pressure-only-hasMember.json",
+          "valid": false,
+          "description": "Auxiliary hasMember cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "valid/icu-single-pressure-aux-component.json",
+          "valid": true,
+          "description": "Auxiliary data remains allowed alongside the primary result"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-gasfluss",
+      "tests": [
+        {
+          "source": "valid/icu-single-sweep-quantity.json",
+          "valid": true,
+          "description": "Primary quantity remains valid"
+        },
+        {
+          "source": "valid/icu-single-sweep-absent.json",
+          "valid": true,
+          "description": "A missing result has an explicit absent reason"
+        },
+        {
+          "source": "invalid/icu-single-sweep-only-component.json",
+          "valid": false,
+          "description": "Auxiliary component cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "invalid/icu-single-sweep-only-hasMember.json",
+          "valid": false,
+          "description": "Auxiliary hasMember cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "valid/icu-single-sweep-aux-component.json",
+          "valid": true,
+          "description": "Auxiliary data remains allowed alongside the primary result"
+        },
+        {
+          "source": "invalid/icu-single-sweep-forbidden-19941-4.json",
+          "valid": false,
+          "description": "Oxygen flow or oxygen fraction is not a synonym of total sweep-gas flow"
+        },
+        {
+          "source": "invalid/icu-single-sweep-forbidden-101864-7.json",
+          "valid": false,
+          "description": "Oxygen flow or oxygen fraction is not a synonym of total sweep-gas flow"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-beatmung",
+      "tests": [
+        {
+          "source": "valid/icu-single-vent-base-aggregate.json",
+          "valid": true,
+          "description": "Generic base retains component aggregation"
+        },
+        {
+          "source": "valid/icu-single-vent-base-extra-category.json",
+          "valid": true,
+          "description": "HL7 category alongside SNOMED treatment context"
+        },
+        {
+          "source": "invalid/icu-single-vent-base-no-treatment.json",
+          "valid": false,
+          "description": "Additional categories do not replace the required treatment context"
+        },
+        {
+          "source": "valid/icu-single-vent-base-oxygen-therapy.json",
+          "valid": true,
+          "description": "Oxygen therapy is a valid alternative treatment category"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren",
+      "tests": [
+        {
+          "source": "valid/icu-single-ect-base-aggregate.json",
+          "valid": true,
+          "description": "Generic base retains component aggregation"
+        }
+      ]
+    },
+    {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt",
       "tests": [
         {

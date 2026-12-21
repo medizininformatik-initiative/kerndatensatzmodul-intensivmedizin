@@ -7,8 +7,9 @@ Description: "Minute volume of mechanical ventilation: the volume of gas the ven
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungsvolumen-pro-minute-maschineller-beatmung"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
-* category contains kuenstlicheBeatmung 1..1
+* category[kuenstlicheBeatmung] 1..1
 * category[kuenstlicheBeatmung] = $sct#40617009
 
 * code.coding 3..

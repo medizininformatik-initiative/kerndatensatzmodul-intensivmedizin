@@ -7,8 +7,9 @@ Description: "Airway pressure on the ventilator measured at mean expiratory gas 
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-mittlerem-expiratorischem-gasfluss"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
-* category contains kuenstlicheBeatmung 1..1
+* category[kuenstlicheBeatmung] 1..1
 * category[kuenstlicheBeatmung] = $sct#40617009
 
 * code.coding[sct] ..0

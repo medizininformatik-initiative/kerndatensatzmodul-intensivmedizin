@@ -7,6 +7,7 @@ Description: "Pressure measured in the device in the arterial limb of an extraco
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-arterieller-druck"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * code.coding[sct] 1..1 MS
 * code.coding[sct] ^patternCoding.system = $sct

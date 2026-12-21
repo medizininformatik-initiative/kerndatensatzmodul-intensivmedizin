@@ -7,6 +7,7 @@ Description: "Dynamic compliance of the lung, distinguished from total dynamic c
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-dynamische-lungencompliance"
 * ^status = #draft
+* obeys mii-icu-val-xor-dar
 * ^experimental = true
 * category 1..1 MS
 * category = $sct#40617009

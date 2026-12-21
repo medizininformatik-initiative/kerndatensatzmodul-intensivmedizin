@@ -7,6 +7,7 @@ Description: "Blood flow through a cardiovascular device, such as a ventricular 
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutfluss-cardiovasculaeres-geraet"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * code.coding ^slicing.discriminator.type = #pattern
 * code.coding ^slicing.discriminator.path = "$this"

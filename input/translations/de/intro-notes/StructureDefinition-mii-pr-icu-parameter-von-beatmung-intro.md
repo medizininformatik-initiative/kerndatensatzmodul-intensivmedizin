@@ -1,0 +1,2 @@
+
+Künstliche Beatmung oder Sauerstofftherapie muss durch die entsprechende Behandlungskategorie angegeben werden. Zusätzliche Kategorien wie HL7 vital-signs sind zulässig und nicht an das SNOMED-Behandlungs-ValueSet gebunden. Spezialisierte Einzelmessprofile verlangen unabhängig von component oder hasMember einen eigenen Wert oder dataAbsentReason. Die generische Basis behält Aggregationsmöglichkeiten.

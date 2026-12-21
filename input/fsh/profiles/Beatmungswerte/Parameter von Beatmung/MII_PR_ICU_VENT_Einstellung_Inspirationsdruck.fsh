@@ -7,9 +7,10 @@ Description: "Inspiratory pressure set on the ventilator (pInsp) for pressure-co
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-einstellung-inspirationsdruck"
 * ^status = #draft
+* obeys mii-icu-val-xor-dar
 * ^purpose = "Das Profil bezieht sich auf die Einstellung des inspiratorischen Beatmungsdrucks am Beatmungsgerät."
 
-* category contains kuenstlicheBeatmung 1..1
+* category[kuenstlicheBeatmung] 1..1
 * category[kuenstlicheBeatmung] = $sct#40617009
 
 * code.coding 2..

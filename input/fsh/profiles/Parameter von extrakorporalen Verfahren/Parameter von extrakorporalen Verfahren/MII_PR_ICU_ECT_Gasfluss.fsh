@@ -7,6 +7,7 @@ Description: "Flow of sweep gas (oxygen or an air/oxygen blend) through the oxyg
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-gasfluss"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * code.coding ^slicing.discriminator.type = #pattern
 * code.coding ^slicing.discriminator.path = "$this"
@@ -14,6 +15,8 @@ Description: "Flow of sweep gas (oxygen or an air/oxygen blend) through the oxyg
 * code.coding[sct] 1..1
 * code.coding[sct] ^patternCoding.system = $sct
 * code.coding[sct] ^patternCoding.code = #79063001
+// LOINC 19941-4 denotes oxygen flow, not total sweep-gas flow.
+* code.coding[loinc] 0..0
 * code.coding[IEEE-11073] ..0
 * code.coding[IEEE-11073] ^patternCoding.system = "urn:iso:std:iso:11073:10101"
 * value[x] = $ucum#L/min

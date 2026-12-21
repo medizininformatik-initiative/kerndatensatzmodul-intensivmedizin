@@ -7,6 +7,7 @@ Description: "Blood flow through the circuit of an extracorporeal gas exchange, 
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-blutflussindex-extrakorporaler-gasaustausch"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * category 1..
 * code.coding ^slicing.discriminator.type = #pattern
