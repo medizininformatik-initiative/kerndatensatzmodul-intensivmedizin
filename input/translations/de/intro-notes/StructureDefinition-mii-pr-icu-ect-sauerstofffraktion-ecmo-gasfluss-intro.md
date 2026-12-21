@@ -1,4 +1,4 @@
-Dieses Entwurfsprofil beschreibt die **eingestellte Sauerstofffraktion im ECMO-Sweep-Gas**, das dem Oxygenator zugeführt wird. Es verwendet [LOINC 101864-7, Oxygen/Total gas setting ECMO device](https://loinc.org/101864-7/).
+Dieses Profil beschreibt die **eingestellte Sauerstofffraktion im ECMO-Sweep-Gas**, das dem Oxygenator zugeführt wird. Es verwendet [LOINC 101864-7, Oxygen/Total gas setting ECMO device](https://loinc.org/101864-7/).
 
 Die Einheit ist UCUM `%`: Eine Einstellung von 60 Prozent wird mit `value = 60`, `system = http://unitsofmeasure.org` und `code = %` dargestellt. Zulässig sind Werte von 0 bis 100. Ist die Einstellung nicht verfügbar, wird statt `valueQuantity` ein `dataAbsentReason` angegeben.
 

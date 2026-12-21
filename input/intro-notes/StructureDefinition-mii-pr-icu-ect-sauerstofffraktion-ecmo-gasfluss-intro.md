@@ -1,4 +1,4 @@
-This draft profile represents the **set oxygen fraction in the ECMO sweep gas** supplied to the oxygenator. It uses [LOINC 101864-7, Oxygen/Total gas setting ECMO device](https://loinc.org/101864-7/).
+This profile represents the **set oxygen fraction in the ECMO sweep gas** supplied to the oxygenator. It uses [LOINC 101864-7, Oxygen/Total gas setting ECMO device](https://loinc.org/101864-7/).
 
 Use UCUM `%`: a setting of 60 percent is represented as `value = 60`, `system = http://unitsofmeasure.org`, `code = %`. Allowed values are 0 to 100. If the setting is unavailable, supply `dataAbsentReason` instead of `valueQuantity`.
 

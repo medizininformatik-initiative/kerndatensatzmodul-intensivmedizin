@@ -2,7 +2,7 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0
 
-- `feat` Entwurfsprofil für die eingestellte Sauerstofffraktion im ECMO-Sweep-Gas mit LOINC 101864-7, Prozentwerten von 0 bis 100, JSON-Beispiel und Regressionstests ergänzen. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36); PR [#226](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/226)).
+- `feat` Aktives, nicht experimentelles Profil für die eingestellte Sauerstofffraktion im ECMO-Sweep-Gas mit LOINC 101864-7, Prozentwerten von 0 bis 100, JSON-Beispiel und Regressionstests ergänzen. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36); PR [#226](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/226)).
 
 Erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates. Dieser Abschnitt listet alle Änderungen seit 2026.0.x, einschließlich derer aus den Ballot-Releases 2027.0.0-ballot; jeder Eintrag verlinkt die zugehörigen Pull Requests.
 

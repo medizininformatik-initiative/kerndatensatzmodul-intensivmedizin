@@ -6,8 +6,8 @@ Description: "Oxygen volume fraction set on an ECMO device for the sweep gas sup
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss"
-* ^status = #draft
-* ^experimental = true
+* ^status = #active
+* ^experimental = false
 
 * code.coding[loinc] 1..1
 * code.coding[loinc] ^patternCoding.system = $loinc
