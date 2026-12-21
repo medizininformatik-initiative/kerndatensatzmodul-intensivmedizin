@@ -34,9 +34,11 @@ all four — you never store the certificate twice.
 ### What kind of certificate is required
 
 The build workflows pass `-fhir-settings .github/fhir-settings.json` to the
-IG Publisher: it allowlists the proxy's plain-HTTP private-network address
-(`http://127.0.0.1:8090/fhir`), which the publisher's SSRF hardening (2.3.1+)
-would otherwise refuse. The file has no effect on the `tx.fhir.org` fallback.
+IG Publisher: it allowlists the plain-HTTP private-network address of the local
+terminology endpoint (`http://127.0.0.1:8091/fhir`), which the publisher's SSRF
+hardening (2.3.1+) would otherwise refuse. That endpoint is the UCUM router
+(see [ucum-inference-compatibility.md](ucum-inference-compatibility.md)) in front
+of the certificate proxy on `http://127.0.0.1:8090`. The file has no effect on the `tx.fhir.org` fallback.
 
 SU-TermServ authenticates clients with **mutual TLS**. Verified against the live
 server (`openssl s_client` to `ontoserver.mii-termserv.de:443`):

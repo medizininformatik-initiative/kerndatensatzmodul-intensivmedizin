@@ -304,7 +304,7 @@ There is at least one **generic profile** for each of the "structure elements" o
 
 - Parameters of extracorporeal procedures:   - [Extracorporeal procedures (Procedure)](StructureDefinition-mii-pr-icu-extrakorporales-verfahren.html)   - [Set and measured parameters (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.html)   - [Parameters of extracorporeal procedures (Observation)](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.html)
 
-- Ventilation values:   - [Ventilation (Procedure)](StructureDefinition-mii-pr-icu-beatmung.html)   - [Set and measured parameters (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingest-gem-parameter-extrakorporale-verfahren.html)   - [Ventilation parameters (Observation)](StructureDefinition-mii-pr-icu-parameter-von-beatmung.html)
+- Ventilation values:   - [Ventilation (Procedure)](StructureDefinition-mii-pr-icu-beatmung.html)   - [Set and measured parameters (DeviceMetric)](StructureDefinition-mii-pr-icu-dm-eingestellte-gemessene-parameter-beatmung.html)   - [Ventilation parameters (Observation)](StructureDefinition-mii-pr-icu-parameter-von-beatmung.html)
 
 - Monitoring and vital data   - [Monitoring and vital data (Observation)](profiles.html)   - [Other pulsatile pressures generic (Observation)](profiles.html)
 
