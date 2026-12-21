@@ -11,3 +11,4 @@ Description: "Dieses ValueSet enthält Codes für die im Kontext von extrakorale
 
 * include $loinc#83064-6 "Calcium.ionized [Moles/volume] in Blood drawn from CRRT circuit"
 * include $loinc#19941-4 "Oxygen gas flow Oxygen delivery system"
+* include $loinc#101864-7

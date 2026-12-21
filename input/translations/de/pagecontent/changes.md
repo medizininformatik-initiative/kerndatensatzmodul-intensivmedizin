@@ -2,6 +2,8 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0
 
+- `feat` Aktives, nicht experimentelles Profil für die eingestellte Sauerstofffraktion im ECMO-Sweep-Gas mit LOINC 101864-7, Prozentwerten von 0 bis 100, JSON-Beispiel und Regressionstests ergänzen. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36); PR [#226](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/226)).
+
 Erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates. Dieser Abschnitt listet alle Änderungen seit 2026.0.x, einschließlich derer aus den Ballot-Releases 2027.0.0-ballot; jeder Eintrag verlinkt die zugehörigen Pull Requests.
 
 - **`BREAKING`** Ernährungsbeobachtungen verlangen die HL7-Kategorie `therapy`: die generische Basis der Ernährungszufuhr (und damit Eiweiß-, Fett-, Kohlenhydrat- und 24-h-Kalorienzufuhr), der tägliche Energiebedarf und das tägliche Kalorienziel benötigen je eine Kategorie `therapy` mit system, code und version; weitere Kategorien bleiben erlaubt. Der `exam`-Kategorie-Slice der 24-h-Kalorienzufuhr entfällt. Instanzen ohne `therapy`, auch solche nur mit `exam`, scheitern nun bei der Validierung. Alle betroffenen Profile sind Entwürfe ([#225](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/225)).

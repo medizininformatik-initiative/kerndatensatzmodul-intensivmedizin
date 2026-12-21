@@ -1,0 +1,53 @@
+{
+  "resourceType": "Observation",
+  "id": "mii-exa-icu-ect-sauerstofffraktion-ecmo-gasfluss",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss"
+    ]
+  },
+  "partOf": [
+    {
+      "display": "Associated ECMO procedure"
+    }
+  ],
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "182744004",
+          "display": "Extracorporeal circulation procedure (procedure)",
+          "version": "http://snomed.info/sct/900000000000207008/version/20260701"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "code": "101864-7",
+        "display": "Oxygen/Total gas setting ECMO device"
+      }
+    ]
+  },
+  "subject": {
+    "display": "Example patient"
+  },
+  "effectivePeriod": {
+    "start": "2019-12-23T09:30:10+01:00",
+    "end": "2019-12-23T10:30:10+01:00"
+  },
+  "valueQuantity": {
+    "value": 60,
+    "unit": "%",
+    "system": "http://unitsofmeasure.org",
+    "code": "%"
+  },
+  "device": {
+    "display": "ECMO setting DeviceMetric"
+  }
+}
