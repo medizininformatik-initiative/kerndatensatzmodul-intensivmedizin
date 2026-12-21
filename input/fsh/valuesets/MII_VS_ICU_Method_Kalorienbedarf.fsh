@@ -6,5 +6,5 @@ Description: "SNOMED CT qualifiers for how daily energy requirement was determin
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-method-kalorienbedarf"
 * ^status = #draft
-* include $sct#258090004 "Calculated"
-* include $sct#414135002 "Estimated"
+* include #258090004 "Calculated" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #414135002 "Estimated" from system $sct|http://snomed.info/sct/11000274103/version/20261115

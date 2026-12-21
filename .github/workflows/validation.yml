@@ -193,7 +193,8 @@ jobs:
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
-      PATH_TO_EXAMPLES: fsh-generated/resources
+      # Public examples are checked by the full Publisher QA gate.
+      PATH_TO_EXAMPLES: ""
       JAVA_VALIDATION_ENABLED: true
       # Compile FSH in the job so the validator checks the current FSH source,
       # not the committed fsh-generated/. The reusable workflow snapshots the

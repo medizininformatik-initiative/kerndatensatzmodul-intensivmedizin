@@ -410,6 +410,21 @@ jobs:
           retention-days: 7
           if-no-files-found: warn
 
+      - name: Check public example coverage and Publisher QA regressions
+        if: ${{ steps.build.outputs.mode == 'full' }}
+        run: |
+          python3 scripts/check-publisher-qa.py \
+            --qa-json output/qa.json --qa-html output/qa.min.html
+
+      - name: Upload Publisher QA gate report
+        if: ${{ always() && steps.build.outputs.mode == 'full' }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: publisher-qa-gate
+          path: output/qa-gate.json
+          retention-days: 7
+          if-no-files-found: warn
+
       - name: Template-repo self-check DEMO — render the version-comparison report
         # Demonstrates what a version delta looks like and where it lives,
         # using the FHIR validator's compare command (the publisher's own

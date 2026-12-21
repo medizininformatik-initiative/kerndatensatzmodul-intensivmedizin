@@ -10,7 +10,7 @@ Patientendaten in Beispielen verwenden.
 > **Written during migration - review before release.** Aus dem Build generierte Liste (Quelle hatte hier kein Narrativ).
 {: .ig-highlight .ig-highlight-blue}
 
-Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.html) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt *Examples*.
+Das Modul liefert **174 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.html) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt *Examples*.
 
 <!-- BEGIN generiert: scripts/gen-examples-page.py -->
 
@@ -178,15 +178,19 @@ Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Muv Zentralvenoeser Blutdruck](Observation-mii-exa-icu-muv-zentralvenoeser-blutdruck.html) | [SD MII ICU Zentralvenoeser Blutdruck](extern-sd-mii-icu-zentralvenoeser-blutdruck.html) (ISiK) |
 | [Muv Zerebraler Perfusionsdruck](Observation-mii-exa-icu-muv-zerebraler-perfusionsdruck.html) | [MII PR ICU MUV zerebraler Perfusionsdruck](extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html) (ISiK) |
 
-### Untersuchungen (6)
+### Untersuchungen (10)
 
 | Beispiel | illustriert das Profil |
 |---|---|
 | [Untersuchung Pupillenbefund](Observation-mii-exa-icu-untersuchung-pupillenbefund.html) | [MII PR ICU Untersuchung Pupillenbefund](extern-mii-pr-icu-untersuchung-pupillenbefund.html) (ISiK) |
 | [Untersuchung Pupillenform](Observation-mii-exa-icu-untersuchung-pupillenform.html) | [MII PR ICU Untersuchung Pupillenform](extern-mii-pr-icu-untersuchung-pupillenform.html) (ISiK) |
+| [Untersuchung Pupillenform Rechts](Observation-mii-exa-icu-untersuchung-pupillenform-rechts.html) | [MII PR ICU Untersuchung Pupillenform](extern-mii-pr-icu-untersuchung-pupillenform.html) (ISiK) |
 | [Untersuchung Pupillengroesse](Observation-mii-exa-icu-untersuchung-pupillengroesse.html) | [MII PR ICU Untersuchung Pupillengroesse](extern-mii-pr-icu-untersuchung-pupillengroesse.html) (ISiK) |
+| [Untersuchung Pupillengroesse Rechts](Observation-mii-exa-icu-untersuchung-pupillengroesse-rechts.html) | [MII PR ICU Untersuchung Pupillengroesse](extern-mii-pr-icu-untersuchung-pupillengroesse.html) (ISiK) |
 | [Untersuchung Pupillenlichtreaktion Direkt](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Direkt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html) (ISiK) |
+| [Untersuchung Pupillenlichtreaktion Direkt Rechts](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Direkt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html) (ISiK) |
 | [Untersuchung Pupillenlichtreaktion Indirekt](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html) (ISiK) |
+| [Untersuchung Pupillenlichtreaktion Indirekt Rechts](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html) (ISiK) |
 | [Untersuchung Pupillensymmetrie](Observation-mii-exa-icu-untersuchung-pupillensymmetrie.html) | [MII PR ICU Untersuchung Pupillensymmetrie](extern-mii-pr-icu-untersuchung-pupillensymmetrie.html) (ISiK) |
 
 ### Klinische Beurteilungen (4)
@@ -202,7 +206,7 @@ Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 
 | Beispiel | illustriert das Profil |
 |---|---|
-| [Score](Observation-mii-exa-icu-score.html) | [MII PR ICU Score](StructureDefinition-mii-pr-icu-score.html) |
+| [Score](Observation-mii-exa-icu-score.html) | [MII PR ICU Score Numerische Ratingskala](StructureDefinition-mii-pr-icu-score-numerische-ratingskala.html) |
 | [Score Bps](Observation-mii-exa-icu-score-bps.html) | [MII PR ICU Score BPS](StructureDefinition-mii-pr-icu-score-bps.html) |
 | [Score Cam Icu](Observation-mii-exa-icu-score-cam-icu.html) | [MII PR ICU Score CAM-ICU](StructureDefinition-mii-pr-icu-score-cam-icu.html) |
 | [Score Cam Icu Absent](Observation-mii-exa-icu-score-cam-icu-absent.html) | [MII PR ICU Score CAM-ICU](StructureDefinition-mii-pr-icu-score-cam-icu.html) |

@@ -7,4 +7,4 @@ Description: "Value set for ICU score observation categories"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/score-category"
 * ^status = #active
 * ^experimental = false
-* $sct#273249006 "Assessment scales (assessment scale)"
+* include #273249006 "Assessment scales (assessment scale)" from system $sct|http://snomed.info/sct/11000274103/version/20261115

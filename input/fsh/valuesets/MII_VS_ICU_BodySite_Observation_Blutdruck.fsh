@@ -9,9 +9,9 @@ Description: "Dieses ValueSet enthält Codes für bodySites von Blutdrücken (pu
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $sct#11527006
-* include $sct#81040000
-* include $sct#264856002
-* include $sct#277633001
-* include $sct#244383003
-* include $sct#244387002
+* include #11527006 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #81040000 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #264856002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #277633001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #244383003 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #244387002 from system $sct|http://snomed.info/sct/11000274103/version/20261115

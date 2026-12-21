@@ -7,5 +7,5 @@ Description: "CAM-ICU assessment result: positive (delirium present) or negative
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/cam-icu-result"
 * ^status = #active
 * ^experimental = false
-* $sct#10828004 "Positive (qualifier value)"
-* $sct#260385009 "Negative (qualifier value)"
+* include #10828004 "Positive (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #260385009 "Negative (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115

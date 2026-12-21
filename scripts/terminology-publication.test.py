@@ -92,6 +92,24 @@ class RoutingTests(unittest.TestCase):
                     self.assertNotIn("version", include, path.name)
         self.assertGreater(checked, 0)
 
+    def test_snomed_value_sets_and_manifest_follow_mii_2027_policy(self):
+        root = Path(__file__).parent.parent
+        system = "http://snomed.info/sct"
+        edition = system + "/11000274103/version/20261115"
+        manifest = json.loads((root / "input/resources/Parameters-expansion-manifest.json").read_text())
+        selected = [p for p in manifest["parameter"]
+                    if p.get("valueCanonical", "").startswith(system + "|")]
+        self.assertEqual(selected, [{"name": "system-version", "valueCanonical": system + "|" + edition}])
+        checked = 0
+        for path in (root / "fsh-generated/resources").glob("ValueSet-*.json"):
+            value_set = json.loads(path.read_text(encoding="utf-8"))
+            for kind in ("include", "exclude"):
+                for clause in value_set.get("compose", {}).get(kind, []):
+                    if clause.get("system") == system:
+                        checked += 1
+                        self.assertEqual(clause.get("version"), edition, path.name)
+        self.assertGreater(checked, 0)
+
     def test_upstream_responses_and_errors_are_preserved(self):
         received = []
         class Upstream(BaseHTTPRequestHandler):

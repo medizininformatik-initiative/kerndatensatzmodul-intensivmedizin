@@ -8,4 +8,4 @@ Title: "MII VS ICU DeviceMetric extrakorporale Verfahren"
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $sct#182744004 // Extracorporeal circulation procedure (procedure)
+* include #182744004 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // Extracorporeal circulation procedure (procedure)

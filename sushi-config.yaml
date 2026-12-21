@@ -812,6 +812,22 @@ resources:
     name: "Score"
     description: "Beispiel: MII PR ICU Score"
     exampleBoolean: true
+  Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts:
+    name: "Right direct pupillary light reaction"
+    description: "Right-pupil member of the pupil assessment example; result unknown"
+    exampleBoolean: true
+  Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts:
+    name: "Right indirect pupillary light reaction"
+    description: "Right-pupil member of the pupil assessment example; result unknown"
+    exampleBoolean: true
+  Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts:
+    name: "Right pupil size"
+    description: "Right-pupil member of the pupil assessment example; result unknown"
+    exampleBoolean: true
+  Observation/mii-exa-icu-untersuchung-pupillenform-rechts:
+    name: "Right pupil shape"
+    description: "Right-pupil member of the pupil assessment example; result unknown"
+    exampleBoolean: true
   Observation/mii-exa-icu-untersuchung-pupillenbefund:
     name: "Untersuchung Pupillenbefund"
     description: "Beispiel: MII PR ICU Untersuchung Pupillenbefund"

@@ -7,5 +7,5 @@ Description: "Present or absent findings"
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/present-absent"
 * ^status = #active
 * ^experimental = false
-* $sct#52101004 "Present (qualifier value)"
-* $sct#2667000 "Absent (qualifier value)"
+* include #52101004 "Present (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #2667000 "Absent (qualifier value)" from system $sct|http://snomed.info/sct/11000274103/version/20261115

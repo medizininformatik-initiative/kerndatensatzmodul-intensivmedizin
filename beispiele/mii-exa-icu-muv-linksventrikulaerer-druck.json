@@ -23,18 +23,18 @@
       {
         "system": "http://snomed.info/sct",
         "code": "75367002",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
+        "version": "http://snomed.info/sct/11000274103/version/20261115"
       },
       {
         "system": "http://snomed.info/sct",
         "code": "276769008",
         "display": "Left ventricular pressure (observable entity)",
-        "version": "http://snomed.info/sct/900000000000207008/version/20260701"
+        "version": "http://snomed.info/sct/11000274103/version/20261115"
       },
       {
         "system": "urn:iso:std:iso:11073:10101",
         "code": "150100",
-        "display": "Pressure of the blood in the left ventricle of the heart",
+        "display": "MDC_PRESS_BLD_VENT_LEFT",
         "version": "2024-12-05"
       }
     ]

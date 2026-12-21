@@ -72,6 +72,8 @@ jobs:
 
       - name: Test terminology compatibility and publication history
         run: python3 scripts/terminology-publication.test.py
+      - name: Test the Publisher QA gate
+        run: python3 scripts/check-publisher-qa.test.py
 
       # The scaffold contract asserts the un-replaced {{PLACEHOLDER}} values,
       # so it holds on the template repository only — a created module has
