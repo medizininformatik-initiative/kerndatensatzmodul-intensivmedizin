@@ -22,10 +22,15 @@ No advisor.json changes, success fabrication or weakening of ISiK profiles.
 
 ## Baseline maintenance
 
-The initial reference is the reviewed dev build 50799600703 at commit 5a1eb3c3,
-Publisher 3.0.11. The branch's first full build must be reviewed to remove resolved
-seed exceptions and investigate new findings. Do not copy all current failures
-into the baseline automatically. A correction that removes a finding also removes
+The reviewed dev reference is build 50799600703 at commit 5a1eb3c3,
+Publisher 3.0.11. The first full branch build 50823125085 reports **35 errors
+instead of 80**: 47 old findings disappeared and two follow-up requirements from
+the additionally inferred physiological BP profile appeared. Those two findings
+were reviewed individually; the corrected device/circuit category must not be
+replaced by a physiological category merely to hide them. The baseline now contains
+exactly these 35 reviewed errors, with the original reference retained in its metadata.
+Do not copy all current failures into the baseline automatically.
+A correction that removes a finding also removes
 its exception; a changed file needs explicit re-review of any remaining exception.
 After integrating the separate profile-correction PR, recheck and prune category
 exceptions that it resolves. The baseline is not an approval to publish known
@@ -51,15 +56,30 @@ invalid examples or packages.
   only module-owned nutrition profiles.
 - **Additional HL7 base-profile requirements:** distinguish total respiratory rate
   and physiological blood pressure from device/circuit measurements. Do not add
-  imprecise measurement codes solely to satisfy an inferred base profile.
+  imprecise measurement codes solely to satisfy an inferred base profile. Removing
+  the two circuit examples' incompatible extra vital-signs category resolves six
+  ICU errors and exposes two category errors from the same inferred BP profile.
+- **Cardiac-index unit spelling:** L/(min.m2) and the pinned ISiK literal L/min/m2
+  are UCUM-equivalent. Literal alignment remains separately scoped; unlike the
+  indexed resistance finding, this is not a physiological dimensional difference.
 - **Package metadata/Schematron paths:** retain existing canonicals; address
   generator/path and FHIR dependency metadata issues separately.
 
 English displays in examples may be corrected to the terminology's accepted
 labels. Coding versions and displays are not newly pinned in StructureDefinitions.
 The temperature examples that require a German SNOMED edition use the concrete
-2026-05-15 German edition, as in the pinned TI terminology generation. The global
+2026-11-15 German edition supported by the terminology server. The first build's
+2026-05-15 edition caused UNKNOWN_CODESYSTEM_VERSION warnings and was corrected
+after inspecting the server's explicitly listed available editions. The global
 module manifest and the terminology policy are unchanged.
+
+The first branch report had 1,018 warnings versus 984 on dev. The difference was
+reviewed: 20 unsupported-edition warnings, seven dataAbsentReason edition warnings,
+four trailing-whitespace names, four performer recommendations for new examples,
+and the updated repository-script inventory (with two old warnings removed).
+The edition, dataAbsentReason and whitespace findings are corrected in the follow-up.
+Performer identities are not invented. The next complete build must confirm the
+final warning count and revalidate the supported SNOMED edition.
 
 The generic score illustration now uses the concrete supported NRS profile rather
 than claiming an instance of the abstract score base. Its resource id is retained.

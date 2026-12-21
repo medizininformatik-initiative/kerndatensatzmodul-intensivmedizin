@@ -2322,6 +2322,38 @@
       },
       {
         "reference": {
+          "reference": "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts"
+        },
+        "description": "Right-pupil member of the pupil assessment example; result unknown",
+        "exampleBoolean": true,
+        "name": "Right direct pupillary light reaction"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts"
+        },
+        "description": "Right-pupil member of the pupil assessment example; result unknown",
+        "exampleBoolean": true,
+        "name": "Right indirect pupillary light reaction"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-untersuchung-pupillenform-rechts"
+        },
+        "description": "Right-pupil member of the pupil assessment example; result unknown",
+        "exampleBoolean": true,
+        "name": "Right pupil shape"
+      },
+      {
+        "reference": {
+          "reference": "Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts"
+        },
+        "description": "Right-pupil member of the pupil assessment example; result unknown",
+        "exampleBoolean": true,
+        "name": "Right pupil size"
+      },
+      {
+        "reference": {
           "reference": "Observation/mii-exa-icu-score"
         },
         "description": "Beispiel: MII PR ICU Score",
@@ -2487,38 +2519,6 @@
         "description": "Beispiel: MII PR ICU Untersuchung Pupillensymmetrie",
         "exampleBoolean": true,
         "name": "Untersuchung Pupillensymmetrie"
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-icu-untersuchung-pupillenform-rechts"
-        },
-        "description": "Right-pupil member of the pupil assessment example; result unknown",
-        "exampleBoolean": true,
-        "name": "untersuchung-pupillenform-rechts "
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-icu-untersuchung-pupillengroesse-rechts"
-        },
-        "description": "Right-pupil member of the pupil assessment example; result unknown",
-        "exampleBoolean": true,
-        "name": "untersuchung-pupillengroesse-rechts "
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts"
-        },
-        "description": "Right-pupil member of the pupil assessment example; result unknown",
-        "exampleBoolean": true,
-        "name": "untersuchung-pupillenlichtreaktion-direkt-rechts "
-      },
-      {
-        "reference": {
-          "reference": "Observation/mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts"
-        },
-        "description": "Right-pupil member of the pupil assessment example; result unknown",
-        "exampleBoolean": true,
-        "name": "untersuchung-pupillenlichtreaktion-indirekt-rechts "
       },
       {
         "reference": {
