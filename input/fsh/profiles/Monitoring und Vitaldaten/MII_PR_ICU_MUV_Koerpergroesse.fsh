@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_MUV_Koerpergroesse
 Parent: $observation-de-vitalsign-koerpergroesse
 Id: mii-pr-icu-muv-koerpergroesse
 Title: "MII PR ICU MUV Koerpergroesse"
-Description: "Body height, expressed in centimetres. Recumbent body length and birth length are represented by their dedicated profiles."
+Description: "Body height, expressed in centimeters. Recumbent body length and birth length are represented by their dedicated profiles."
 * insert PR_CS_VS_Version
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerpergroesse"
@@ -14,7 +14,7 @@ Description: "Body height, expressed in centimetres. Recumbent body length and b
 * category MS
 * category[VSCat].coding.display MS
 
-// Only the height codings below are permitted in this specialised profile.
+// Only the height codings below are permitted in this specialized profile.
 * code.coding 3.. MS
 * code.coding ^slicing.rules = #closed
 * code.coding[loinc] 1..1 MS

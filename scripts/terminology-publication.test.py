@@ -94,6 +94,17 @@ class RoutingTests(unittest.TestCase):
 
 
 class WorkflowBridgeTests(unittest.TestCase):
+    def test_dotnet_bridge_changes_only_the_verified_yq_installer(self):
+        root = Path(__file__).parent.parent
+        delta = json.loads((root / "tests/fixtures/dotnet-workflow-bridge.json").read_text())
+        bridge = (root / ".github/workflows/ci-dotnet-validation.yml").read_text()
+        self.assertTrue(bridge.startswith(delta["header"]))
+        source = bridge[len(delta["header"]):]
+        self.assertEqual(source.count(delta["block"]), 1)
+        self.assertEqual(source.count(delta["new_use"]), 1)
+        source = source.replace(delta["block"], "").replace(delta["new_use"], delta["old_use"])
+        self.assertEqual(hashlib.sha256(source.encode()).hexdigest(), delta["sha256"])
+
     def test_java_bridge_changes_only_endpoint_startup_and_cleanup(self):
         root = Path(__file__).parent.parent
         delta = json.loads((root / "tests/fixtures/java-workflow-bridge.json").read_text())

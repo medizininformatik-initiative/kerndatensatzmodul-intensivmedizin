@@ -1,5 +1,5 @@
 # Temporary ICU compatibility bridge; restore the shared workflow after central UCUM routing support.
-# Source: mii-kds-module-template@793a50274dfa00c24ac386a84a63f3fa527a4e2a.
+# Source: mii-kds-module-template@0b9d3e449fff140d23f2c1facc2540e799d4f507.
 # Validation criteria, versions, resources, reports and error handling are unchanged.
 # Modified from: https://github.com/FirelyTeam/firely-terminal-pipeline
 # Copyright (c) 2021 Firely
@@ -57,6 +57,11 @@
 #              They were marked required, so GitHub never applied their
 #              defaults; a caller can now omit them and get the validator
 #              version this workflow ships at the caller's pin.
+#            - ZTS_ACCEPTED_DOWNLOAD_CONDITIONS / ZTS_PACKAGES: packages that
+#              exist only on the BfArM ZTS are installed into the package cache
+#              by .github/actions/zts-packages before fhir-pkg-tool, SUSHI and
+#              the validator run. Callers pass vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS
+#              and vars.ZTS_PACKAGES; empty inputs are a no-op (#55).
 #
 # Bootstrap: a module created from this template does NOT keep this file
 #            (first-run-bootstrap.sh REMOVE=); modules call the copy here.
@@ -91,7 +96,7 @@ on:
         type: string
       JAVA_VALIDATOR_VERSION:
         description: 'Version of org.hl7.fhir.core library used for Java-based validation'
-        default: '6.10.4'
+        default: '7.0.8'
         required: false
         type: string
       JAVA_VALIDATOR_DOWNLOAD_LOCATION:
@@ -110,6 +115,16 @@ on:
         type: boolean
       SUSHI_VERSION:
         description: 'When set, compile FSH with this SUSHI release before validating (for repos that do not commit fsh-generated/). Empty skips SUSHI.'
+        default: ''
+        required: false
+        type: string
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS:
+        description: 'Package names whose BfArM ZTS download conditions are accepted (pass vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS). Needed only for dependencies that exist solely on the ZTS.'
+        default: ''
+        required: false
+        type: string
+      ZTS_PACKAGES:
+        description: 'Additional ZTS-only packages as name#version, comma-separated, for transitive needs (pass vars.ZTS_PACKAGES).'
         default: ''
         required: false
         type: string
@@ -155,9 +170,18 @@ jobs:
           CDS_DEV_CLIENT_CERT: ${{ secrets.CDS_DEV_CLIENT_CERT }}
           CDS_DEV_CLIENT_KEY: ${{ secrets.CDS_DEV_CLIENT_KEY }}
           CDS_DEV_CLIENT_CERT_PASSWORD: ${{ secrets.CDS_DEV_CLIENT_CERT_PASSWORD }}
+          SU_TERMSERV_HOST: ${{ vars.SU_TERMSERV_HOST || 'ontoserver.mii-termserv.de' }}
         run: |
 
-          mkdir -p nginx/certs  
+          mkdir -p nginx/certs
+          # The upstream host comes from vars.SU_TERMSERV_HOST (default:
+          # the production SU-TermServ), so the org can switch every module's
+          # terminology, e.g. to ontoserver-staging.su-termserv.de, in one
+          # place. Only a plain host name is accepted.
+          if [[ ! "${SU_TERMSERV_HOST}" =~ ^[A-Za-z0-9.-]+$ ]]; then
+            echo "::error::SU_TERMSERV_HOST '${SU_TERMSERV_HOST}' is not a host name."; exit 1
+          fi
+
 
           # NGINX config, inlined: a reusable workflow cannot read files from
           # its own repository at its own ref, and fetching it from a branch
@@ -177,7 +201,7 @@ jobs:
                   location / {
                       client_max_body_size 5m;
                       # Forward to your target service
-                      proxy_pass https://ontoserver.mii-termserv.de;
+                      proxy_pass https://__SU_TERMSERV_HOST__;
                       proxy_ssl_server_name on;
 
                       # TLS client certificate settings
@@ -187,6 +211,7 @@ jobs:
               }
           }
           NGINX
+          sed -i "s/__SU_TERMSERV_HOST__/${SU_TERMSERV_HOST}/" nginx/nginx.conf
 
           # FHIR settings that allow the validator to use the plain-HTTP proxy
           # above: recent validator releases refuse non-https and private-
@@ -220,7 +245,7 @@ jobs:
           docker run -d --name nginx-proxy \
             -v $PWD/nginx/nginx.conf:/etc/nginx/nginx.conf:ro \
             -v $PWD/nginx/certs:/etc/nginx/certs:ro \
-            -p 8090:80 nginx:alpine
+            -p 8090:80 nginx:1.30.4-alpine@sha256:97d490c12ba55b4946b01546d1c3ed324e8d41ab1c9fcb2a616aa470620e5b46
   
             sleep 5  # Give NGINX some time to start
 
@@ -252,6 +277,18 @@ jobs:
         shell: bash
         env:
           INPUT_JAVA_SNAPSHOT_ENABLED: ${{ inputs.JAVA_SNAPSHOT_ENABLED }}
+
+      # FHIR packages that exist only on the BfArM ZTS (e.g.
+      # kbv.all.terminology.allergyintolerance) must be in the package cache
+      # before fhir-pkg-tool, SUSHI and the validator need them.
+      # No-op without ZTS-only dependencies.
+      # See docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
+      - name: Install ZTS-only FHIR packages
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        with:
+          accepted-download-conditions: ${{ inputs.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: ${{ inputs.ZTS_PACKAGES }}
+          sushi-config: ${{ inputs.working-directory }}/sushi-config.yaml
 
       # fhir-pkg-tool writes into the default FHIR package cache, where the
       # validator's -ig name#version arguments below find the snapshotted

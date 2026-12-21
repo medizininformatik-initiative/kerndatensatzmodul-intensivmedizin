@@ -70,7 +70,7 @@ next authorized publication persists the corrected pointer.
 
 ## Normative Java workflow bridge
 
-The shared workflow at `793a50274dfa00c24ac386a84a63f3fa527a4e2a` has no hook for
+The shared workflow v1.0.0 at `0b9d3e449fff140d23f2c1facc2540e799d4f507` has no hook for
 selective terminology routing and hardcodes its local server endpoint. The
 temporary `ci-java-validation.yml` retains its complete inputs/secrets contract,
 validator version, snapshot/FSH compilation, resource selection, reports and
@@ -78,3 +78,18 @@ error handling. Only router startup, the runtime endpoint/settings and cleanup
 are added. A hash-based regression reconstructs the original shared workflow
 from the bridge and verifies it against the fixed source, protecting against
 accidental weakening. Restore the shared call when it supports UCUM routing.
+
+## Current module toolchain and temporary .NET bridge
+
+The module keeps dev's repository-URL template in `ig.ini`, its Publisher
+3.0.11/SUSHI 3.21.1 pins and its corrected Publisher-3 regression driver. It does
+not restore the removed `ig-template/` folder or template-sync workflow. The
+ISiK external-profile rendering action remains part of the module build.
+
+Both validation bridges are rebased onto the exact module-template v1.0.0 source
+above. Hash-based tests reconstruct both original workflow files, including
+ZTS support, configurable SU-TermServ host, pinned nginx image, snapshot support,
+resource selection, generated-resource commit policy and error/report handling.
+The .NET bridge only replaces the same pinned Firely action's yq/latest installer
+with a verified fixed yq release. It does not override the shared generated-file
+commit policy. Remove each bridge once the corresponding shared fix is available.

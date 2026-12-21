@@ -33,12 +33,6 @@
 #            normally. This workflow PROPAGATES to modules (the first-run
 #            bootstrap keeps it).
 #
-# ICU compatibility exception: the .NET caller temporarily uses a local bridge
-# of the same pinned upstream workflow to replace its yq/latest installer.
-# Validation behavior is unchanged; remove the bridge after the shared fix.
-# The Java caller likewise uses the pinned shared source with the same UCUM
-# routing as Publisher builds; tests verify its narrowly scoped source delta.
-#
 # Fixed versions: the reusable workflows are pinned to a FIXED commit SHA
 #            of mii-kds-module-template. They moved there from
 #            kerndatensatz-meta (meta #251); meta master is frozen only so that
@@ -59,6 +53,8 @@
 #            > SIMPLIFIER_USERNAME / SIMPLIFIER_PASSWORD have no local equivalent
 #            > and stay inherited.
 # Human-gated: none here; supplying the validation secrets is the human step.
+# Temporary ICU bridges retain the v1.0.0 contract and its validation gates.
+# .NET changes only the yq installer; Java adds the UCUM-only terminology route.
 name: FHIR validation
 
 on:
@@ -71,12 +67,6 @@ permissions:
   contents: write # the dotnet reusable workflow auto-commits fsh-generated on PRs
   pull-requests: write
 
-env:
-  # The regression harness uses the normative validator's API, independently
-  # of the HTML Publisher. Publisher 3's internal model API is incompatible.
-  PROFILE_VALIDATOR_VERSION: "6.10.4"
-  PROFILE_VALIDATOR_SHA256: "1106b9d58f9e363e47bea7c4fc065841e5fc91fe9d062775c3bfdd212bd653cc"
-
 jobs:
   profile-regressions:
     name: ICU profile regressions and ISiK parity
@@ -87,7 +77,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
@@ -118,12 +108,14 @@ jobs:
       - name: Run structural positive and negative cases
         run: |
           set -euo pipefail
-          # Match the normative Java validator, not the renderer's private API.
+          # Reuse the IG toolchain pins and verify the downloaded executable.
+          version=$(sed -n 's/^  PUBLISHER_VERSION: "\([^"]*\)"/\1/p' .github/workflows/ig-publisher.yml)
+          checksum=$(sed -n 's/^  PUBLISHER_SHA256: "\([^"]*\)"/\1/p' .github/workflows/ig-publisher.yml)
           curl --fail --location --silent --show-error \
-            "https://github.com/hapifhir/org.hl7.fhir.core/releases/download/${PROFILE_VALIDATOR_VERSION}/validator_cli.jar" \
-            --output "${RUNNER_TEMP}/profile-validator.jar"
-          echo "${PROFILE_VALIDATOR_SHA256}  ${RUNNER_TEMP}/profile-validator.jar" | sha256sum --check
-          java -Xmx3g -cp "${RUNNER_TEMP}/profile-validator.jar" tests/profiles/RunProfileTests.java \
+            "https://github.com/HL7/fhir-ig-publisher/releases/download/${version}/publisher.jar" \
+            --output "${RUNNER_TEMP}/publisher.jar"
+          echo "${checksum}  ${RUNNER_TEMP}/publisher.jar" | sha256sum --check
+          java -Xmx3g -cp "${RUNNER_TEMP}/publisher.jar" tests/profiles/RunProfileTests.java \
             "${RUNNER_TEMP}/icu-regressions/fsh-generated/resources" tests/profiles/profiles.json
       - name: Check the release draft filter
         run: python3 scripts/strip-drafts.py --dry-run
@@ -160,11 +152,11 @@ jobs:
     # ON by default, and only on created modules — the placeholder
     # template repo cannot produce clean SUSHI output for validation.
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.dotnet-validation-guard.outputs.has_creds == 'true' }}
-    uses: ./.github/workflows/ci-dotnet-validation.yml # fixed, verified yq compatibility bridge
+    uses: ./.github/workflows/ci-dotnet-validation.yml # v1.0.0 compatibility bridge; see docs/ucum-inference-compatibility.md
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
-      SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.20.1' }}
+      SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.21.1' }}
     secrets: inherit
 
   # The upstream Java-validation workflow has NO terminology fallback: it
@@ -197,7 +189,7 @@ jobs:
     name: HL7 Java validator (SU-TermServ)
     needs: java-validation-guard
     if: ${{ vars.ENABLE_VALIDATION != 'false' && !endsWith(github.repository, '/mii-kds-module-template') && needs.java-validation-guard.outputs.has_cert == 'true' }}
-    uses: ./.github/workflows/ci-java-validation.yml # fixed upstream copy with UCUM-only routing
+    uses: ./.github/workflows/ci-java-validation.yml # v1.0.0 compatibility bridge; see docs/ucum-inference-compatibility.md
     with:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       PATH_TO_CONFORMANCE_RESOURCES: fsh-generated/resources
@@ -208,7 +200,7 @@ jobs:
       # dependencies (fhir-pkg-tool) before SUSHI since template #52, so the
       # differential-only ISiK base profiles no longer break SUSHI. Same
       # pinned SUSHI as the .NET job above; overridable via the repo variable.
-      SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.20.1' }}
+      SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.21.1' }}
       # Pinned Java validator (fixed versions); mirrors the reusable workflow's
       # own default at the pinned SHA. Overridable via the repo variable.
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.10.4' }}

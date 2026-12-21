@@ -111,7 +111,7 @@ env:
   # scripts/toolchain-pins.test.mjs fails the build if they drift apart.
   PUBLISHER_VERSION: "3.0.11"
   PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
-  SUSHI_VERSION: "3.20.1"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
   JEKYLL_GEM_SHA256: "4c1144d857a5b2b80d45b8cf5138289579a9f8136aadfa6dd684b31fe2bc18c1"
 
@@ -349,8 +349,7 @@ jobs:
           fi
 
           if [[ "${bootstrap}" == "false" ]]; then
-            # Update only the obsolete CI pointer in the staged site; immutable
-            # releases and the strict identity/history checks below stay intact.
+            # Migrate only the known obsolete CI pointer in the staged site.
             python3 automation/scripts/normalize-ci-history.py \
               site/package-list.json source/publication-request.json
             jq -e \
@@ -455,7 +454,7 @@ jobs:
           java-version: "17"
 
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
 
@@ -592,13 +591,17 @@ jobs:
             # Prozesse (aeusserer Build und innerer -go-publish-Build) lesen
             # dieselbe Datei.
             mkdir -p ~/.fhir
-            printf '%s\n' '{"servers":[{"url":"http://127.0.0.1:8091/fhir","authenticationType":"none","type":"fhir","allowHttp":true,"allowPrivateNetwork":true}]}' > ~/.fhir/fhir-settings.json
+            # The inner -go-publish build reads this file for template trust.
+            printf '%s\n' '{"servers":[{"url":"http://127.0.0.1:8091/fhir","authenticationType":"none","type":"fhir","allowHttp":true,"allowPrivateNetwork":true}],"trustedTemplates":["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > ~/.fhir/fhir-settings.json
             bash automation/scripts/start-ucum-terminology-proxy.sh
             echo "tx_url=http://127.0.0.1:8091/fhir" >> "${GITHUB_OUTPUT}"
             echo "Terminology: SU-TermServ for clinical codes; HL7 for UCUM-only validation" >> "${GITHUB_STEP_SUMMARY}"
           else
             echo "::notice::SU-TermServ client-certificate secrets are not configured; falling back to the public HL7 terminology server https://tx.fhir.org. Some MII-specific value sets may not fully expand — review the QA report (QA note, not a failure)."
             echo "tx_url=https://tx.fhir.org" >> "${GITHUB_OUTPUT}"
+            # The inner -go-publish build still needs the template trust.
+            mkdir -p ~/.fhir
+            printf '%s\n' '{"trustedTemplates":["https://github.com/medizininformatik-initiative/ig-template-mii-kds"]}' > ~/.fhir/fhir-settings.json
             echo "Terminology: public HL7 fallback (https://tx.fhir.org)" >> "${GITHUB_STEP_SUMMARY}"
           fi
 
@@ -664,18 +667,13 @@ jobs:
             sushi .
             python3 scripts/gen-examples-page.py --write
             python3 scripts/gen-profile-map.py --write
-            # -fhir-settings: see .github/fhir-settings.json — allowlists the
-            # local SU-TermServ proxy against publisher 2.3.1+ SSRF hardening
-            # (basis idiom). Path is workspace-absolute because this build runs
-            # inside the source/ checkout.
-            # The endpoint belongs to the running automation, including when
-            # correcting an older tag whose settings still name port 8090.
-            cp "${GITHUB_WORKSPACE}/automation/.github/fhir-settings.json" "${RUNNER_TEMP}/ig-fhir-settings.json"
+            # Use the automation checkout settings: older release tags may still
+            # point at the direct proxy instead of the current UCUM router.
+            # The central template URL remains the only trusted template.
             java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" \
               -ig ig.ini \
               -tx "${TX_URL}" \
-              -fhir-settings "${RUNNER_TEMP}/ig-fhir-settings.json" \
-              -trust-template "${GITHUB_WORKSPACE}/source/ig-template"
+              -fhir-settings "${GITHUB_WORKSPACE}/automation/.github/fhir-settings.json"
           )
 
           jq empty source/output/qa.json
@@ -838,8 +836,6 @@ jobs:
             -zips "${RUNNER_TEMP}/publication-zips" \
             -date "${PUBLICATION_DATE}" \
             -tx "${TX_URL}" \
-            -fhir-settings "${RUNNER_TEMP}/ig-fhir-settings.json" \
-            -trust-template "${GITHUB_WORKSPACE}/source/ig-template" \
             2>&1 | tee "${RUNNER_TEMP}/go-publish.log"
 
       - name: Correct and validate FHIR IG registry entry

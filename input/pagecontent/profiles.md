@@ -208,7 +208,7 @@ The individual profiles are characteristics of the generic profile [Monitoring a
 <a href="extern-sd-mii-icu-sonstige-pulsatile-druecke-generisch.html">Sonstige pulsatile Druecke Generisch</a>
 </div></div></details>
 <details>
-<summary>Monitoring and vital sign specialisations<span class="cnt">25</span></summary><div class="body"><div class="items">
+<summary>Monitoring and vital sign specializations<span class="cnt">25</span></summary><div class="body"><div class="items">
 <a href="extern-sd-mii-icu-herzzeitvolumen.html">Herzzeitvolumen</a>
 <a href="extern-sd-mii-icu-ideales-koerpergewicht.html">Ideales Koerpergewicht</a>
 <a href="extern-sd-mii-icu-intrakranieller-druck-icp.html">Intrakranieller Druck ICP</a>
@@ -312,7 +312,7 @@ There are also **specific profiles**, which **fix** the code and unit affiliatio
 
 ### Device information
 
-We consider **measuring and pre-set devices** (see [module description](index.html)). This is the minimum level of differentiation we need to map the data modelled in this module. The DeviceMetric carries the information whether the value is measured or set. A device resource describes which device is set or measures a value. The device is referenced from the DeviceMetric. Depending on the amount of information, available, different modelling levels are available here:
+We consider **measuring and pre-set devices** (see [module description](index.html)). This is the minimum level of differentiation we need to map the data modeled in this module. The DeviceMetric carries the information whether the value is measured or set. A device resource describes which device is set or measures a value. The device is referenced from the DeviceMetric. Depending on the amount of information, available, different modeling levels are available here:
 
 ## 1. No device information
 
@@ -338,4 +338,4 @@ You can also create device resources according to the two fields marked "optiona
 
 ![Devices\_dynamisch\_gerate\_modelliert](devices-dynamisch-gerate-modelliert-fc6ffe20c2.png) If further information is known about the measuring and set devices, or even device IDs are communicated, a separate resource can be created for each device that can be identified in this way via a device ID. The diagram above attempts to illustrate the possible relationships. On the one hand, a device (DeviceMetric and Device) can generate values for different patients over time; on the other hand, several devices can provide values for a single patient at the same time.
 
-**Note:** As a device can only ever be referenced by a higher-level DeviceMetric in the selected modelling, the reverse conclusion is that with this detailed implementation, an associated DeviceMetric (or a pair for measured and set parameters) must be created for each device resource.
+**Note:** As a device can only ever be referenced by a higher-level DeviceMetric in the selected modeling, the reverse conclusion is that with this detailed implementation, an associated DeviceMetric (or a pair for measured and set parameters) must be created for each device resource.

@@ -21,7 +21,7 @@ For pediatric delirium use MII_PR_ICU_Score_SOS_PD."""
 
 * #ped-sos-pd "pediatric SOS-PD" """Sophia Observation withdrawal Symptoms-scale and Pediatric Delirium (SOS-PD).
 This profile covers only the pediatric delirium assessment score, although the instrument also includes SOS.
-Parental behavioural assessment is not captured. For withdrawal symptoms use MII_PR_ICU_Score_SOS."""
+Parental behavioral assessment is not captured. For withdrawal symptoms use MII_PR_ICU_Score_SOS."""
 
 // Erwachsenen Scores Prototypen
 * #bps "BPS" "Behavioral Pain Scale (BPS)"

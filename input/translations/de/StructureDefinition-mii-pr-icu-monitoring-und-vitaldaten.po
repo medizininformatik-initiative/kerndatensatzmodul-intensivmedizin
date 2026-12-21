@@ -1,0 +1,5 @@
+# en -> de
+
+#: StructureDefinition.description
+msgid "Independent counterpart of the ISiK 6.0.0 monitoring profile, with module-specific measurement-code value-set bindings and exactly one coding in the required vital-signs category slice. Terminology bindings are extensible: a suitable concept from the bound value set must be used when available; concepts outside the value set may be used when it does not cover the measurement."
+msgstr "Eigenständiges Gegenstück zum Monitoring-Profil aus ISiK 6.0.0 mit modulspezifischen ValueSet-Bindungen für Messcodes und genau einer Codierung im verpflichtenden Vitalzeichen-Kategorie-Slice. Die Terminologiebindungen sind extensible: Ein passendes Konzept aus dem gebundenen ValueSet muss verwendet werden, sofern vorhanden; Konzepte außerhalb des ValueSets dürfen verwendet werden, wenn dieses die Messgröße nicht abdeckt."

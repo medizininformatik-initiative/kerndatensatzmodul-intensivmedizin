@@ -18,7 +18,7 @@
       ]
     }
   ],
-  "description": "Abstract base for quantitative observations of nutritional intake. Specialisations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
+  "description": "Abstract base for quantitative observations of nutritional intake. Specializations define nutrient or energy, compatible codes and units, and whether the value is an accumulated amount or an intake rate. Requirements and prescribed targets are distinct concepts.",
   "fhirVersion": "4.0.1",
   "kind": "resource",
   "abstract": true,
@@ -125,7 +125,7 @@
           "ordered": false,
           "rules": "open"
         },
-        "definition": "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specialisations may require a period. issued records when this observation was made available.",
+        "definition": "Prefer effectivePeriod with both start and end to identify the interval to which intake relates. Only when that interval is unknown, use effectiveDateTime for the ascertainment time. Specializations may require a period. issued records when this observation was made available.",
         "min": 1,
         "type": [
           {

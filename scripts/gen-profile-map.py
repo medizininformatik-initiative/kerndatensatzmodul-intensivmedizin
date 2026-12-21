@@ -223,7 +223,7 @@ def build(lang, mod, isik, pin):
                   and i not in generics and i not in koerpert)
     groups = [('Generische Profile', 'Generic profiles', generics, ()),
               ('Monitoring- und Vitaldaten-Auspr&auml;gungen',
-               'Monitoring and vital sign specialisations', rest, ()),
+               'Monitoring and vital sign specializations', rest, ()),
               ('K&ouml;rpertemperatur', 'Body temperature', koerpert,
                ('Koerpertemperatur', 'Koerperkerntemperatur')),
               ('Bilanzen', 'Balances', bilanz, ('Bilanz',)),

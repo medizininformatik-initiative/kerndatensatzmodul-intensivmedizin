@@ -56,8 +56,9 @@
 #            WORKSPACE COPY that is NEVER committed, sed-substitutes the
 #            documented self-check values (MODULE_SLUG=template, …) into
 #            sushi-config.yaml, ig.ini and the build inputs so a real build can
-#            run. The template line itself is left alone: `#ig-template` (the
-#            vendored folder) is buildable, so the full build + preview run.
+#            run. The template line itself is left alone: the template
+#            repository URL in ig.ini is buildable, so the full build + preview
+#            run.
 #            Should a repository ever carry a TODO template line instead, the
 #            build DEGRADES at runtime to a SUSHI-only check with a clear
 #            ::notice — no edit to this file needed either way. In a created
@@ -122,7 +123,7 @@ env:
   # fails the build if they drift apart.
   PUBLISHER_VERSION: "3.0.11"
   PUBLISHER_SHA256: "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b"
-  SUSHI_VERSION: "3.20.1"
+  SUSHI_VERSION: "3.21.1"
   JEKYLL_VERSION: "4.4.1"
   # The branch a preview belongs to: the PR head branch on pull_request events,
   # otherwise the pushed/dispatched branch.
@@ -195,7 +196,7 @@ jobs:
           ls ~/.fhir/packages | head -20
 
       - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
 
@@ -216,7 +217,7 @@ jobs:
       # `Cannot run program "jekyll" ... No such file or directory`. Pinned to the
       # same Jekyll version as go-publish.yml / the ig-template-mii-kds preview.
       - name: Set up Ruby (for Jekyll)
-        uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18 # v1.343.0
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           ruby-version: "3.3"
 
@@ -273,13 +274,13 @@ jobs:
           sushi .
           test -d fsh-generated/resources
           # A full IG Publisher build needs a buildable IG template in ig.ini.
-          # `#ig-template` (the vendored folder) is buildable, so this normally
+          # The template repository URL in ig.ini is buildable, so this normally
           # takes the full path; a TODO template line degrades to a SUSHI-only
           # check. Detecting it at runtime keeps this file edit-free either way.
           tmpl_line="$(grep -E '^[[:space:]]*template[[:space:]]*=' ig.ini || true)"
           if printf '%s' "${tmpl_line}" | grep -q 'TODO'; then
             echo "mode=sushi-only" >> "${GITHUB_OUTPUT}"
-            echo "::notice::ig.ini carries a TODO template placeholder — running a SUSHI-only check. The IG Publisher build and the Pages preview are skipped until ig.ini names a buildable template (the vendored #ig-template, or the published package once it exists — see docs/recipes/switch-template-to-published.md)."
+            echo "::notice::ig.ini carries a TODO template placeholder — running a SUSHI-only check. The IG Publisher build and the Pages preview are skipped until ig.ini names a buildable template (the template repository URL, or the published package once it exists — see docs/recipes/switch-template-to-published.md)."
           else
             echo "mode=full" >> "${GITHUB_OUTPUT}"
             echo "IG template reference present — running the full IG Publisher build + preview."
@@ -390,12 +391,8 @@ jobs:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
           # @190a3a18). Inert on the tx.fhir.org fallback path.
-          # Trust only the reviewed template in this checkout; keep runtime trust
-          # out of the committed settings file and the global user settings.
-          cp "${GITHUB_WORKSPACE}/.github/fhir-settings.json" "${RUNNER_TEMP}/ig-fhir-settings.json"
           java -Xmx6g -jar "${RUNNER_TEMP}/publisher.jar" -ig ig.ini -tx "${TX_URL}" \
-            -fhir-settings "${RUNNER_TEMP}/ig-fhir-settings.json" \
-            -trust-template "${GITHUB_WORKSPACE}/ig-template"
+            -fhir-settings "${GITHUB_WORKSPACE}/.github/fhir-settings.json"
           test -s output/index.html
           jq empty output/qa.json
 
