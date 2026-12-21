@@ -160,7 +160,7 @@ jobs:
         working-directory: ${{ inputs.working-directory }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: ${{ inputs.ref }}
 
@@ -284,7 +284,7 @@ jobs:
       # No-op without ZTS-only dependencies.
       # See docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
       - name: Install ZTS-only FHIR packages
-        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@24fb6aeb5fddf946405ec79d662286adc3ec95cc # mii-kds-module-template dev @ 2026-11-13 (#56)
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
         with:
           accepted-download-conditions: ${{ inputs.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
           packages: ${{ inputs.ZTS_PACKAGES }}
@@ -297,13 +297,13 @@ jobs:
       # when there is no sushi-config.yaml.
       - name: Install dependencies and generate snapshots (sushi-config.yaml)
         if: ${{ inputs.SNAPSHOT_DEPENDENCIES && hashFiles(format('{0}/sushi-config.yaml', inputs.working-directory)) != '' }}
-        uses: Gefyra/fhir-pkg-tool@9ca059549c231632f39840981d0dea5b44206aa3 # v0.5.1
+        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
         with:
           sushi-deps-file: ${{ inputs.working-directory }}/sushi-config.yaml
 
       - name: Install dependencies and generate snapshots (package.json fallback)
         if: ${{ inputs.SNAPSHOT_DEPENDENCIES && hashFiles(format('{0}/sushi-config.yaml', inputs.working-directory)) == '' }}
-        uses: Gefyra/fhir-pkg-tool@9ca059549c231632f39840981d0dea5b44206aa3 # v0.5.1
+        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
         with:
           package-json-file: ${{ inputs.working-directory }}/package.json
       
@@ -463,7 +463,7 @@ jobs:
       - name: Upload txlog and validation output
         id: upload_validation_output
         if: always()
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: validation-output
           path: |
@@ -510,7 +510,7 @@ jobs:
 
       - name: Convert Validation Report
         if: ${{ always() && hashFiles(format('{0}/validation.json', inputs.working-directory)) != '' }}
-        uses: patrick-werner/validation-outcome-markdown-renderer@f670de29644fe90e664d217af693a6bc18159fb5 # v1.5.1
+        uses: patrick-werner/validation-outcome-markdown-renderer@09f430c50c24c4d8666158efa4922dd300de6b1b # v1.5.0
         with:
           bundle-file: ${{ inputs.working-directory }}/validation.json
           include: ${{ inputs.VALIDATION_REPORT_INCLUDE }}
