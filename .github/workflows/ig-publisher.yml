@@ -396,6 +396,12 @@ jobs:
           test -s output/index.html
           jq empty output/qa.json
 
+      - name: Check public example coverage and Publisher QA regressions
+        if: ${{ steps.build.outputs.mode == 'full' }}
+        run: |
+          python3 scripts/check-publisher-qa.py \
+            --qa-json output/qa.json --qa-html output/qa.min.html
+
       - name: Collect IG encoding diagnostics
         if: ${{ always() && steps.build.outputs.mode == 'full' }}
         shell: bash
@@ -437,6 +443,7 @@ jobs:
             ig-build-diagnostics/
             ${{ runner.temp }}/ucum-terminology.log
             output/qa-tx.html
+            output/qa-gate.json
           retention-days: 7
           if-no-files-found: warn
 

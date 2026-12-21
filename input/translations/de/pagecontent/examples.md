@@ -177,15 +177,19 @@ Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Muv Zentralvenoeser Blutdruck](Observation-mii-exa-icu-muv-zentralvenoeser-blutdruck.html) | [SD MII ICU Zentralvenoeser Blutdruck](extern-sd-mii-icu-zentralvenoeser-blutdruck.html) (ISiK) |
 | [Muv Zerebraler Perfusionsdruck](Observation-mii-exa-icu-muv-zerebraler-perfusionsdruck.html) | [MII PR ICU MUV zerebraler Perfusionsdruck](extern-mii-pr-icu-muv-zerebraler-perfusionsdruck.html) (ISiK) |
 
-### Untersuchungen (6)
+### Untersuchungen (10)
 
 | Beispiel | illustriert das Profil |
 |---|---|
 | [Untersuchung Pupillenbefund](Observation-mii-exa-icu-untersuchung-pupillenbefund.html) | [MII PR ICU Untersuchung Pupillenbefund](extern-mii-pr-icu-untersuchung-pupillenbefund.html) (ISiK) |
 | [Untersuchung Pupillenform](Observation-mii-exa-icu-untersuchung-pupillenform.html) | [MII PR ICU Untersuchung Pupillenform](extern-mii-pr-icu-untersuchung-pupillenform.html) (ISiK) |
+| [Untersuchung Pupillenform Rechts](Observation-mii-exa-icu-untersuchung-pupillenform-rechts.html) | [MII PR ICU Untersuchung Pupillenform](extern-mii-pr-icu-untersuchung-pupillenform.html) (ISiK) |
 | [Untersuchung Pupillengroesse](Observation-mii-exa-icu-untersuchung-pupillengroesse.html) | [MII PR ICU Untersuchung Pupillengroesse](extern-mii-pr-icu-untersuchung-pupillengroesse.html) (ISiK) |
+| [Untersuchung Pupillengroesse Rechts](Observation-mii-exa-icu-untersuchung-pupillengroesse-rechts.html) | [MII PR ICU Untersuchung Pupillengroesse](extern-mii-pr-icu-untersuchung-pupillengroesse.html) (ISiK) |
 | [Untersuchung Pupillenlichtreaktion Direkt](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Direkt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html) (ISiK) |
+| [Untersuchung Pupillenlichtreaktion Direkt Rechts](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-direkt-rechts.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Direkt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-direkt.html) (ISiK) |
 | [Untersuchung Pupillenlichtreaktion Indirekt](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html) (ISiK) |
+| [Untersuchung Pupillenlichtreaktion Indirekt Rechts](Observation-mii-exa-icu-untersuchung-pupillenlichtreaktion-indirekt-rechts.html) | [MII PR ICU Untersuchung Pupillenlichtreaktion Indirekt](extern-mii-pr-icu-untersuchung-pupillenlichtreaktion-indirekt.html) (ISiK) |
 | [Untersuchung Pupillensymmetrie](Observation-mii-exa-icu-untersuchung-pupillensymmetrie.html) | [MII PR ICU Untersuchung Pupillensymmetrie](extern-mii-pr-icu-untersuchung-pupillensymmetrie.html) (ISiK) |
 
 ### Klinische Beurteilungen (4)

@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "5a1eb3c361dcd9ecdfc00f008bf9670586c59974",
+  "sourceBuild": 50799600703,
+  "publisherVersion": "3.0.11",
+  "exceptions": [
+    {
+      "path": "ImplementationGuide/mii-ig-icu",
+      "id": "",
+      "message": "This IG is for FHIR version 4.0.1, while the package 'hl7.fhir.uv.subscriptions-backport.r4#1.1.0' is for FHIR version 4.0.0",
+      "resource": "n/a",
+      "count": 1,
+      "reason": "Existing package metadata or Schematron path-length finding; not resolved by rewriting clinical codes or canonicals.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "package.tgz",
+      "id": "",
+      "message": "The file 'xml/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.sch' is not in the package under its own name: its path in the package ('package/xml/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss.sch') is 100 characters, and a package entry must be less than 100, so it was renamed to 'xml/StructureDefinition-9f9fe25c99b05978eed2f3bf0a7e087a.sch', and anything that looks for it by name won't find it. Give it a shorter name",
+      "resource": "n/a",
+      "count": 1,
+      "reason": "Existing package metadata or Schematron path-length finding; not resolved by rewriting clinical codes or canonicals.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "package.tgz",
+      "id": "",
+      "message": "The file 'xml/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss.sch' is not in the package under its own name: its path in the package ('package/xml/StructureDefinition-mii-pr-icu-vent-atemwegsdruck-mittlerem-expiratorischem-gasfluss.sch') is 100 characters, and a package entry must be less than 100, so it was renamed to 'xml/StructureDefinition-89c3e256ef10801efb8365530d54f95c.sch', and anything that looks for it by name won't find it. Give it a shorter name",
+      "resource": "n/a",
+      "count": 1,
+      "reason": "Existing package metadata or Schematron path-length finding; not resolved by rewriting clinical codes or canonicals.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1]",
+      "id": "Validation_VAL_Profile_NotSlice",
+      "message": "This element does not match any known slice defined in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-ausfuhr-op-drainage|6.0.0 and slicing is CLOSED: Observation.code.coding[1]: Does not match slice 'sct' (discriminator: $this.where((system = 'http://snomed.info/sct') and (code = '251844004')).exists()), Observation.code.coding[1]: Does not match slice 'loinc' (discriminator: $this.empty()), Observation.code.coding[1]: Does not match slice 'IEEE-11073' (discriminator: $this.empty()) Validation_VAL_Profile_NotSlice",
+      "resource": "beispiele/mii-exa-icu-bilanz-ausfuhr-opdrainage.json",
+      "count": 1,
+      "sourceSha256": "c6e618302f512ab45407c445e9ceeacddcdb0405239205ddd7ca3d3c91900f85",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[0].coding[1].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Fluid balance observable (observable entity' for http://snomed.info/sct#364396009. Valid display is 'Fluid balance observable' (en) (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-enterale-fluessigkeit.json",
+      "count": 1,
+      "sourceSha256": "37fd910ee3bbb6f2ceaf8f5812faee9c930d061601a1a02dce17685069e6dba4",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[0].coding[0].code",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'therapy' but is fixed to 'exam' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit|6.0.0#Observation.category.coding:hl7-category.code _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-enterale-fluessigkeit.json",
+      "count": 1,
+      "sourceSha256": "37fd910ee3bbb6f2ceaf8f5812faee9c930d061601a1a02dce17685069e6dba4",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[0].coding[0].code",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'therapy' but is fixed to 'exam' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt|6.0.0#Observation.category.coding:hl7-category.code _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-fluessigkeit-gesamt.json",
+      "count": 1,
+      "sourceSha256": "32241a914252878d55c4e30cd0efe119da09acda6cede78f81dec203aa424d0b",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[0].coding[0].code",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'therapy' but is fixed to 'exam' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit|6.0.0#Observation.category.coding:hl7-category.code _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-oraler-fluessigkeit.json",
+      "count": 1,
+      "sourceSha256": "160c2d232918945a7e92df82b79c3d1b6ade2814aead09d7fd41d4e4083e6876",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2]",
+      "id": "Validation_VAL_Profile_NotSlice",
+      "message": "This element does not match any known slice defined in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-tagesbilanz-fluessigkeit|6.0.0 and slicing is CLOSED: Observation.code.coding[2]: Does not match slice 'sct' (discriminator: $this.where((system = 'http://snomed.info/sct') and (code = '251856003')).exists()), Observation.code.coding[2]: Does not match slice 'loinc' (discriminator: $this.where((system = 'http://loinc.org') and (code = '9097-7')).exists()), Observation.code.coding[2]: Does not match slice 'IEEE-11073' (discriminator: $this.empty()) Validation_VAL_Profile_NotSlice",
+      "resource": "beispiele/mii-exa-icu-bilanz-tagesbilanz-fluessigkeit.json",
+      "count": 1,
+      "sourceSha256": "3791ef83cc3b1eae0885d48ea33fa4ea7ff44c1cfe7f29992f5f662d7256dfe0",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Maximum",
+      "message": "Observation.category: max allowed = 1, but found 2 (from https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-arterieller-druck|2027.0.0) Validation_VAL_Profile_Maximum",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1].coding[0]",
+      "id": "Validation_VAL_Profile_NotSlice",
+      "message": "This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-arterieller-druck|2027.0.0 and slicing is CLOSED: Observation.category[1].coding[0]: Does not match slice 'sct' (discriminator: $this.where((system = 'http://snomed.info/sct') and (code = '182744004')).exists()) Validation_VAL_Profile_NotSlice",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1]",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.category.coding:sct': a matching slice is required, but not found (from https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-arterieller-druck|2027.0.0). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(Quantity)",
+      "id": "Validation_VAL_Profile_NotSlice",
+      "message": "This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 and slicing is CLOSED: Observation.value.ofType(Quantity): Does not match slice 'valueQuantity' (discriminator: $this.empty()) Validation_VAL_Profile_NotSlice",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum",
+      "message": "Observation.component: minimum required = 2, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1) Validation_VAL_Profile_Minimum",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.component:SystolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.component:DiastolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code",
+      "id": "VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "message": "BPCode: magic LOINC code 85354-9 required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
+      "count": 1,
+      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "reason": "Validator infers an additional HL7 physiological BP/respiratory-rate profile; do not append an imprecise measurement code only to satisfy that inference.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Maximum",
+      "message": "Observation.category: max allowed = 1, but found 2 (from https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren|2027.0.0) Validation_VAL_Profile_Maximum",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1].coding[0]",
+      "id": "Validation_VAL_Profile_NotSlice",
+      "message": "This element does not match any known slice defined in the profile https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren|2027.0.0 and slicing is CLOSED: Observation.category[1].coding[0]: Does not match slice 'sct' (discriminator: $this.where((system = 'http://snomed.info/sct') and (code = '182744004')).exists()) Validation_VAL_Profile_NotSlice",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1]",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.category.coding:sct': a matching slice is required, but not found (from https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren|2027.0.0). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(Quantity)",
+      "id": "Validation_VAL_Profile_NotSlice",
+      "message": "This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 and slicing is CLOSED: Observation.value.ofType(Quantity): Does not match slice 'valueQuantity' (discriminator: $this.empty()) Validation_VAL_Profile_NotSlice",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum",
+      "message": "Observation.component: minimum required = 2, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1) Validation_VAL_Profile_Minimum",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.component:SystolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.component:DiastolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code",
+      "id": "VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "message": "BPCode: magic LOINC code 85354-9 required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
+      "count": 1,
+      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "reason": "Validator infers an additional HL7 physiological BP/respiratory-rate profile; do not append an imprecise measurement code only to satisfy that inference.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Respiratory Rate' for http://loinc.org#9279-1. Valid display is 'Respiratory rate' (en) (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-atemfrequenz.json",
+      "count": 1,
+      "sourceSha256": "372d474b758c23e5870454db010e72766da9f999c900c6d9c464fc70a938052c",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Heart Rate' for http://loinc.org#8867-4. Valid display is 'Heart rate' (en) (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-herzfrequenz.json",
+      "count": 1,
+      "sourceSha256": "dbd9d30d3a6dc166fc180d69eeb64cd0350b1a09e5602e81acc924c325055320",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Heart Rate' for urn:iso:std:iso:11073:10101#147842. Valid display is 'MDC_ECG_HEART_RATE' (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-herzfrequenz.json",
+      "count": 1,
+      "sourceSha256": "dbd9d30d3a6dc166fc180d69eeb64cd0350b1a09e5602e81acc924c325055320",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (http://loinc.org#8867-4) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [LOINC]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-loinc|6.0.0), and a code from this value set is required: Wrong Display Name 'Heart Rate' for http://loinc.org#8867-4. Valid display is 'Heart rate' (en) (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-herzfrequenz.json",
+      "count": 1,
+      "sourceSha256": "dbd9d30d3a6dc166fc180d69eeb64cd0350b1a09e5602e81acc924c325055320",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (urn:iso:std:iso:11073:10101#147842) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [ISO11073]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0), and a code from this value set is required: Wrong Display Name 'Heart Rate' for urn:iso:std:iso:11073:10101#147842. Valid display is 'MDC_ECG_HEART_RATE' (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-herzfrequenz.json",
+      "count": 1,
+      "sourceSha256": "dbd9d30d3a6dc166fc180d69eeb64cd0350b1a09e5602e81acc924c325055320",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-achsel.json",
+      "count": 1,
+      "sourceSha256": "ef3d5a12cfa085c05abcbc8bbdd17b57ac393c9a2395fa8685ef734969509dfc",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Airway temperature' for urn:iso:std:iso:11073:10101#150356. Valid display is 'MDC_TEMP_AWAY' (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-atemwege.json",
+      "count": 1,
+      "sourceSha256": "e8d2d3fae468ba92cde9461a3816a21874e10f5fafeb6ec1b41f8e46fcd12a5e",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (urn:iso:std:iso:11073:10101#150356) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [ISO11073]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0), and a code from this value set is required: Wrong Display Name 'Airway temperature' for urn:iso:std:iso:11073:10101#150356. Valid display is 'MDC_TEMP_AWAY' (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-atemwege.json",
+      "count": 1,
+      "sourceSha256": "e8d2d3fae468ba92cde9461a3816a21874e10f5fafeb6ec1b41f8e46fcd12a5e",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-blut.json",
+      "count": 1,
+      "sourceSha256": "b21be8d6f63c5b75562431d9dc75db1b9317f246059e6e006c0e1e962d728156",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-harnblase.json",
+      "count": 1,
+      "sourceSha256": "5a7b9f41d5b4c701cb99876a3853d8fae4102f92ab25bd481bc3fc552aec1101",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Body temperature - Core' for urn:iso:std:iso:11073:10101#150364. Valid display is 'MDC_TEMP_BODY' (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-kern.json",
+      "count": 1,
+      "sourceSha256": "78d711bc94fa5de5ad2fd1a9430e7566ed2e5d32a59d1207ca86b9837f78c4d1",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-kern.json",
+      "count": 1,
+      "sourceSha256": "78d711bc94fa5de5ad2fd1a9430e7566ed2e5d32a59d1207ca86b9837f78c4d1",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-leiste.json",
+      "count": 1,
+      "sourceSha256": "e402733dd7be5b52f7db659d5dffa40d1b8cedead9bf867d150c4852e436b797",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Body temperature' for http://loinc.org#60838-0. Valid display is 'Nasopharyngeal temperature' (en) (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-nasen-rachen-raum.json",
+      "count": 1,
+      "sourceSha256": "5a860794052e942ca756e7a25863f62eb61c16cc4e1974c5f9fc0c08ef466c97",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Nasopharynx temperature' for urn:iso:std:iso:11073:10101#150380. Valid display is 'MDC_TEMP_NASOPH' (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-nasen-rachen-raum.json",
+      "count": 1,
+      "sourceSha256": "5a860794052e942ca756e7a25863f62eb61c16cc4e1974c5f9fc0c08ef466c97",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (http://loinc.org#60838-0) is not in the value set 'ISiK Specific Generische Koerpertemperatur LOINC Konzepte' (https://gematik.de/fhir/isik/ValueSet/ISiKSpecificGenericTempLoincVS|6.0.0), and a code from this value set is required: Wrong Display Name 'Body temperature' for http://loinc.org#60838-0. Valid display is 'Nasopharyngeal temperature' (en) (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-nasen-rachen-raum.json",
+      "count": 1,
+      "sourceSha256": "5a860794052e942ca756e7a25863f62eb61c16cc4e1974c5f9fc0c08ef466c97",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (urn:iso:std:iso:11073:10101#150380) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [ISO11073]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0), and a code from this value set is required: Wrong Display Name 'Nasopharynx temperature' for urn:iso:std:iso:11073:10101#150380. Valid display is 'MDC_TEMP_NASOPH' (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-nasen-rachen-raum.json",
+      "count": 1,
+      "sourceSha256": "5a860794052e942ca756e7a25863f62eb61c16cc4e1974c5f9fc0c08ef466c97",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-rektal.json",
+      "count": 1,
+      "sourceSha256": "ce7d497d41f262db79f3be7bba23192d34d385647ab3d33e0f7e3c775f14127f",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-speiseroehre.json",
+      "count": 1,
+      "sourceSha256": "6b510a7e14f06b80a53fb1f6bc195005e9efc7ef01e0c06563bd007784ebb3d4",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-trommelfell.json",
+      "count": 1,
+      "sourceSha256": "adc65d7c566ec2a998da73a542314863fb8d6aeeb53e8a2f3c580f20f502f99d",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-unter-der-zunge.json",
+      "count": 1,
+      "sourceSha256": "d0bbe5baeb464e09279c0abbd93dc01c2162432e06d98797314787eedbbf10eb",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0].version",
+      "id": "https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "message": "Constraint failed: sct-version-de: 'Die SnomedCT-Version muss sich auf eine konkrete deutsche Edition beziehen (startsWith('http://snomed.info/sct/11000274103/'))' (defined in https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding) https://gematik.de/fhir/isik/StructureDefinition/ISiKSnomedCTCoding#sct-version-de",
+      "resource": "beispiele/mii-exa-icu-muv-koerpertemperatur-vaginal.json",
+      "count": 1,
+      "sourceSha256": "6383bcfb8855f6ae4582e027e7880bebe07a82109d3af419447d64ad746c5006",
+      "reason": "German-edition constraint in the pinned ISiK temperature profile; seed is expected to resolve after the example edition correction and must then be removed.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Pressure of the blood in the left ventricle of the heart' for urn:iso:std:iso:11073:10101#150100. Valid display is 'MDC_PRESS_BLD_VENT_LEFT' (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-linksventrikulaerer-druck.json",
+      "count": 1,
+      "sourceSha256": "b5b705f7dbe4c58cf92937efd3f2c9167399b2ea6b7afabc5ef6a9a886077b40",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(Quantity).code",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'L/(min.m2)' but is fixed to 'L/min/m2' in the profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventrikulaerer-herzindex|6.0.0#Observation.value[x].code _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-muv-linksventrikulaerer-herzindex.json",
+      "count": 1,
+      "sourceSha256": "8dc0c3b11f6ff7597599f5438244bf85dd6b75be9125dc7febcfd8af4757b45c",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Ventricular stroke' for urn:iso:std:iso:11073:10101#150408. Valid display is 'MDC_VOL_BLD_VENT_LEFT_STROKE' (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-linksventrikulaeres-schlagvolumen.json",
+      "count": 1,
+      "sourceSha256": "fd9a2a8a162472c1051154da5c2c578550de5c16fa59b3c7d1c8df1282fccdfa",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (urn:iso:std:iso:11073:10101#150408) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [ISO11073]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0), and a code from this value set is required: Wrong Display Name 'Ventricular stroke' for urn:iso:std:iso:11073:10101#150408. Valid display is 'MDC_VOL_BLD_VENT_LEFT_STROKE' (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-linksventrikulaeres-schlagvolumen.json",
+      "count": 1,
+      "sourceSha256": "fd9a2a8a162472c1051154da5c2c578550de5c16fa59b3c7d1c8df1282fccdfa",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(Quantity).code",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'dyn.s/(cm5.m2)' but is fixed to 'dyn.s/cm5/m2' in the profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-pulmonalvaskulaerer-widerstandsindex|6.0.0#Observation.value[x].code _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-muv-pulmonalvaskulaerer-widerstandsindex.json",
+      "count": 1,
+      "sourceSha256": "9f704b7b00bc22a78ef546553732aad8d31da6856f2243ba618a6ae20f989844",
+      "reason": "ISiK 6 requires dyn.s/cm5/m2, which has the same clinically incorrect inverse-BSA dimension as the example. Await upstream unit correction; do not make a misleading literal-only change.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0]",
+      "id": "SLICING_CANNOT_BE_EVALUATED",
+      "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:sct in profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-sonstige-pulsatile-druecke-generisch|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
+      "resource": "beispiele/mii-exa-icu-muv-sonstige-pulsatile-druecke-generisch.json",
+      "count": 1,
+      "sourceSha256": "c34ce72bac85bcc765f8d8310ce34043d65ebce65f28e0f120385638ba4c1821",
+      "reason": "Pinned ISiK discriminator has no evaluable fixed/pattern/binding assertion at the requested slice; dependency correction required.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1].display",
+      "id": "Display_Name_for__should_be_one_of__instead_of",
+      "message": "Wrong Display Name 'Systemic vascular Resistance index (observable entity)' for http://snomed.info/sct#276900001. Valid display is 'Systemic vascular resistance index' (en) (for the language(s) 'en') (from http://127.0.0.1:8091/fhir , see log ) Display_Name_for__should_be_one_of__instead_of",
+      "resource": "beispiele/mii-exa-icu-muv-systemischer-vaskulaerer-widerstandsindex.json",
+      "count": 1,
+      "sourceSha256": "e6a18a5c719136491945709d50e60273db368c4a7c3225b58a1d220ea599eba2",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (http://snomed.info/sct#276900001) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [sct]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-snomed|6.0.0), and a code from this value set is required: Wrong Display Name 'Systemic vascular Resistance index (observable entity)' for http://snomed.info/sct#276900001. Valid display is 'Systemic vascular resistance index' (en) (for the language(s) 'en') (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-systemischer-vaskulaerer-widerstandsindex.json",
+      "count": 1,
+      "sourceSha256": "e6a18a5c719136491945709d50e60273db368c4a7c3225b58a1d220ea599eba2",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(Quantity).code",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'dyn.s/(cm5.m2)' but is fixed to 'dyn.s/cm5/m2' in the profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-systemischer-vaskulaerer-widerstandsindex|6.0.0#Observation.value[x].code _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-muv-systemischer-vaskulaerer-widerstandsindex.json",
+      "count": 1,
+      "sourceSha256": "e6a18a5c719136491945709d50e60273db368c4a7c3225b58a1d220ea599eba2",
+      "reason": "ISiK 6 requires dyn.s/cm5/m2, which has the same clinically incorrect inverse-BSA dimension as the example. Await upstream unit correction; do not make a misleading literal-only change.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[2]",
+      "id": "Terminology_TX_Confirm_4a",
+      "message": "The code provided (urn:iso:std:iso:11073:10101#153604) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [ISO11073]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0), and a code from this value set is required: The provided code 'urn:iso:std:iso:11073:10101|2024-12-05#153604' was not found in the value set 'https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0' (from server , see log ) Terminology_TX_Confirm_4a",
+      "resource": "beispiele/mii-exa-icu-muv-zerebraler-perfusionsdruck.json",
+      "count": 1,
+      "sourceSha256": "d9f29223e94bc0efcd806a571d4e4ec995e5d1c8779b0d568592b7037a65e87a",
+      "reason": "Pinned ISiK required ISO11073 value set does not include CPP code 153604; upstream terminology/profile review required.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.category:assessment-scale': a matching slice is required, but not found (from https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score|2027.0.0). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-score.json",
+      "count": 1,
+      "sourceSha256": "14d863c9a7f94efdc7433946f91bc76e6eefb0f2b30fce4480dc8f5fe107de9d",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum",
+      "message": "Observation.code: minimum required = 1, but only found 0 (from https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score|2027.0.0) Validation_VAL_Profile_Minimum",
+      "resource": "beispiele/mii-exa-icu-score.json",
+      "count": 1,
+      "sourceSha256": "14d863c9a7f94efdc7433946f91bc76e6eefb0f2b30fce4480dc8f5fe107de9d",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score#mii-icu-val-xor-dar",
+      "message": "Constraint failed: mii-icu-val-xor-dar: 'Resource must have either value or dataAbsentReason. (value.exists() xor dataAbsentReason.exists())' (defined in https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score) https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score#mii-icu-val-xor-dar",
+      "resource": "beispiele/mii-exa-icu-score.json",
+      "count": 1,
+      "sourceSha256": "14d863c9a7f94efdc7433946f91bc76e6eefb0f2b30fce4480dc8f5fe107de9d",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score#mii-icu-comp-xor-val",
+      "message": "Constraint failed: mii-icu-comp-xor-val: 'If there is no component or hasMember element then either a value[x] or a data absent reason must be present ((component.empty() and hasMember.empty()) implies (dataAbsentReason.exists() xor value.exists()))' (defined in https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score) https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-score#mii-icu-comp-xor-val",
+      "resource": "beispiele/mii-exa-icu-score.json",
+      "count": 1,
+      "sourceSha256": "14d863c9a7f94efdc7433946f91bc76e6eefb0f2b30fce4480dc8f5fe107de9d",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0].display",
+      "id": "_DT_Fixed_Wrong",
+      "message": "Value is 'Richmond Agitation Sedation Scale score (observable entity)' but is fixed to 'Richmond Agitation Sedation Scale score' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-score-rass|6.0.0#Observation.code.coding.display _DT_Fixed_Wrong",
+      "resource": "beispiele/mii-exa-icu-score-rass.json",
+      "count": 1,
+      "sourceSha256": "3fc2532650fb8149adb1eb2620a1eda12eee4c866857b916264168a67a29d73b",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(CodeableConcept).coding[0].code",
+      "id": "Unknown_Code_in_Version",
+      "message": "Unknown code 'LA33962-4' in the CodeSystem 'http://loinc.org' version '2.83' (from http://127.0.0.1:8091/fhir , see log ) Unknown_Code_in_Version",
+      "resource": "beispiele/mii-exa-icu-score-rass.json",
+      "count": 1,
+      "sourceSha256": "3fc2532650fb8149adb1eb2620a1eda12eee4c866857b916264168a67a29d73b",
+      "reason": "Official active LOINC answer LA33962-4 is rejected by the terminology server; retain the valid clinical answer and resolve terminology support upstream.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.value.ofType(CodeableConcept)",
+      "id": "Terminology_TX_NoValid_1_CC",
+      "message": "None of the codings provided are in the value set 'MII VS ICU Score RASS' (https://gematik.de/fhir/isik/ValueSet/mii-vs-icu-score-rass|6.0.0), and a coding from this value set is required) (codes = http://loinc.org#LA33962-4) (from server , see log ) Terminology_TX_NoValid_1_CC",
+      "resource": "beispiele/mii-exa-icu-score-rass.json",
+      "count": 1,
+      "sourceSha256": "3fc2532650fb8149adb1eb2620a1eda12eee4c866857b916264168a67a29d73b",
+      "reason": "Official active LOINC answer LA33962-4 is rejected by the terminology server; retain the valid clinical answer and resolve terminology support upstream.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum",
+      "message": "Observation.hasMember: minimum required = 9, but only found 0 (from https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0) Validation_VAL_Profile_Minimum",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.hasMember:PupillenlichtreaktionDirekt': minimum required = 2, but only found 0 (from https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0) Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.hasMember:PupillenlichtreaktionIndirekt': minimum required = 2, but only found 0 (from https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0) Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.hasMember:Pupillengroesse': minimum required = 2, but only found 0 (from https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0) Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.hasMember:Pupillenform': minimum required = 2, but only found 0 (from https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0) Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation",
+      "id": "Validation_VAL_Profile_Minimum_SLICE",
+      "message": "Slice 'Observation.hasMember:Pupillensymmetrie': a matching slice is required, but not found (from https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Previously reviewed Publisher finding; see individual cause and ownership in docs/qa-baseline.md. Seed exception must be removed if the corrected branch no longer reports it.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0]",
+      "id": "SLICING_CANNOT_BE_EVALUATED",
+      "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Snomed in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Pinned ISiK discriminator has no evaluable fixed/pattern/binding assertion at the requested slice; dependency correction required.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1]",
+      "id": "SLICING_CANNOT_BE_EVALUATED",
+      "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Snomed in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Pinned ISiK discriminator has no evaluable fixed/pattern/binding assertion at the requested slice; dependency correction required.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[0]",
+      "id": "SLICING_CANNOT_BE_EVALUATED",
+      "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Loinc in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Pinned ISiK discriminator has no evaluable fixed/pattern/binding assertion at the requested slice; dependency correction required.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code.coding[1]",
+      "id": "SLICING_CANNOT_BE_EVALUATED",
+      "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Loinc in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
+      "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
+      "count": 1,
+      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "reason": "Pinned ISiK discriminator has no evaluable fixed/pattern/binding assertion at the requested slice; dependency correction required.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1]",
+      "id": "Terminology_TX_NoValid_1_CC",
+      "message": "None of the codings provided are in the value set 'MII VS ICU Category Procedure Beatmung SNOMED' (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed|2027.0.0), and a coding from this value set is required) (codes = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs) Terminology_TX_NoValid_1_CC",
+      "resource": "beispiele/mii-exa-icu-vent-mechanische-atemfrequenz-beatmet-eingestellt.json",
+      "count": 1,
+      "sourceSha256": "ab7eaa3cc362404000e90600ebb5f1ad58560706357a49cda4fa1b3cddf57812",
+      "reason": "Global treatment-category binding in the current ICU ventilation base; addressed by the separate profile-correction PR, then remove this exception.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code",
+      "id": "VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "message": "RespRateCode: magic LOINC code 9279-1 required, but not found (from http://hl7.org/fhir/StructureDefinition/resprate|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "resource": "beispiele/mii-exa-icu-vent-mechanische-atemfrequenz-beatmet-eingestellt.json",
+      "count": 1,
+      "sourceSha256": "ab7eaa3cc362404000e90600ebb5f1ad58560706357a49cda4fa1b3cddf57812",
+      "reason": "Validator infers an additional HL7 physiological BP/respiratory-rate profile; do not append an imprecise measurement code only to satisfy that inference.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1]",
+      "id": "Terminology_TX_NoValid_1_CC",
+      "message": "None of the codings provided are in the value set 'MII VS ICU Category Procedure Beatmung SNOMED' (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed|2027.0.0), and a coding from this value set is required) (codes = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs) Terminology_TX_NoValid_1_CC",
+      "resource": "beispiele/mii-exa-icu-vent-spontane-atemfrequenz-beatmet-gemessen.json",
+      "count": 1,
+      "sourceSha256": "b07d61b9744c325582ed5d75cc7a7b7d10fff9369065e34e9fed320361336391",
+      "reason": "Global treatment-category binding in the current ICU ventilation base; addressed by the separate profile-correction PR, then remove this exception.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code",
+      "id": "VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "message": "RespRateCode: magic LOINC code 9279-1 required, but not found (from http://hl7.org/fhir/StructureDefinition/resprate|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "resource": "beispiele/mii-exa-icu-vent-spontane-atemfrequenz-beatmet-gemessen.json",
+      "count": 1,
+      "sourceSha256": "b07d61b9744c325582ed5d75cc7a7b7d10fff9369065e34e9fed320361336391",
+      "reason": "Validator infers an additional HL7 physiological BP/respiratory-rate profile; do not append an imprecise measurement code only to satisfy that inference.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.category[1]",
+      "id": "Terminology_TX_NoValid_1_CC",
+      "message": "None of the codings provided are in the value set 'MII VS ICU Category Procedure Beatmung SNOMED' (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed|2027.0.0), and a coding from this value set is required) (codes = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs) Terminology_TX_NoValid_1_CC",
+      "resource": "beispiele/mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet-gemessen.json",
+      "count": 1,
+      "sourceSha256": "1218d3bc9e0869f0eab055cbf22188f05e6b1244dd1124ba3b5ba16e69c3a290",
+      "reason": "Global treatment-category binding in the current ICU ventilation base; addressed by the separate profile-correction PR, then remove this exception.",
+      "tracking": "docs/qa-baseline.md"
+    },
+    {
+      "path": "Observation.code",
+      "id": "VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "message": "RespRateCode: magic LOINC code 9279-1 required, but not found (from http://hl7.org/fhir/StructureDefinition/resprate|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
+      "resource": "beispiele/mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet-gemessen.json",
+      "count": 1,
+      "sourceSha256": "1218d3bc9e0869f0eab055cbf22188f05e6b1244dd1124ba3b5ba16e69c3a290",
+      "reason": "Validator infers an additional HL7 physiological BP/respiratory-rate profile; do not append an imprecise measurement code only to satisfy that inference.",
+      "tracking": "docs/qa-baseline.md"
+    }
+  ]
+}

@@ -44,5 +44,14 @@
         "version": "http://snomed.info/sct/900000000000207008/version/20260701"
       }
     ]
+  },
+  "dataAbsentReason": {
+    "coding": [
+      {
+        "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+        "version": "1.0.0",
+        "code": "unknown"
+      }
+    ]
   }
 }
