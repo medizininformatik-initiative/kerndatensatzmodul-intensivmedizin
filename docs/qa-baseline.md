@@ -10,7 +10,7 @@ of these public examples. The pinned reusable workflow bridges remain unchanged.
 checks their count against qa.json and the HTML summary, and compares them with
 `tests/qa/publisher-errors.json`. Missing or inconsistent reports fail. New errors,
 increased counts, changed example content and obsolete exceptions fail. The gate
-writes output/qa-gate.json, which is retained in the QA artifact even on failure.
+writes output/qa-gate.json, which is retained in the separate publisher-qa-gate artifact even on failure.
 Warnings remain visible in the ordinary QA report; they are not silently promoted
 or suppressed by this error baseline.
 
