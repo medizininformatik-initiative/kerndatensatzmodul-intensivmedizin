@@ -332,7 +332,7 @@
       50830633922
     ],
     "expectedErrors": 32,
-    "pendingFullBuild": true,
-    "changes": "Align SNOMED manifest, eighteen module-owned ValueSets and public example codings to MII CalVer 2027 German edition 2026-11-15; remove ten obsolete temperature-edition exceptions and three category exceptions resolved by merged PR #229. Full QA must confirm the new baseline."
+    "changes": "Align SNOMED manifest, eighteen module-owned ValueSets and public example codings to MII CalVer 2027 German edition 2026-11-15; remove ten obsolete temperature-edition exceptions and three category exceptions resolved by merged PR #229. Full QA must confirm the new baseline.",
+    "requiresFullBuild": true
   }
 }
