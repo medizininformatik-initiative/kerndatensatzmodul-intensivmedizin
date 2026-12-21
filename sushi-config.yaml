@@ -456,6 +456,10 @@ resources:
     name: "Ect Gemessene Parameter Ecmo"
     description: "Beispiel: MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahren"
     exampleBoolean: true
+  Observation/mii-exa-icu-ect-sauerstofffraktion-ecmo-gasfluss:
+    name: "Ect Sauerstofffraktion Ecmo Gasfluss"
+    description: "Example: ECMO sweep-gas oxygen fraction setting of 60 percent"
+    exampleBoolean: true
   Observation/mii-exa-icu-ect-gasfluss-eingestellt:
     name: "Ect Gasfluss Eingestellt"
     description: "Beispiel: MII PR ICU Gasfluss"

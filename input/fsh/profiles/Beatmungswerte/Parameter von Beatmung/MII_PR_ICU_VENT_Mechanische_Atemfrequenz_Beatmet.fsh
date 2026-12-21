@@ -7,8 +7,9 @@ Description: "Mechanical breath rate: the number of breaths per minute delivered
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-mechanische-atemfrequenz-beatmet"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
-* category contains kuenstlicheBeatmung 1..1
+* category[kuenstlicheBeatmung] 1..1
 * category[kuenstlicheBeatmung] = $sct#40617009
 
 * code.coding 3..

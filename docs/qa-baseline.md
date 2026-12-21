@@ -23,17 +23,20 @@ No advisor.json changes, success fabrication or weakening of ISiK profiles.
 ## Baseline maintenance
 
 The reviewed dev reference is build 50799600703 at commit 5a1eb3c3,
-Publisher 3.0.11. The first full branch build 50823125085 reports **35 errors
-instead of 80**: 47 old findings disappeared and two follow-up requirements from
-the additionally inferred physiological BP profile appeared. Those two findings
-were reviewed individually; the corrected device/circuit category must not be
-replaced by a physiological category merely to hide them. The baseline now contains
-exactly these 35 reviewed errors, with the original reference retained in its metadata.
+Publisher 3.0.11. The first branch report had 35 errors but used a German edition
+unavailable on the server. Build 50830633922 then had 55 errors: the QA gate
+correctly rejected 20 new temperature version-mismatch findings. Changing only
+instance versions while retaining an international expansion context was wrong.
+The repair aligns the release context, ValueSets and public examples to MII
+CalVer 2027, removes the ten original temperature-edition exceptions, and removes
+three category exceptions resolved by merged PR #229. The expected integrated
+baseline is **32 errors**, pending a complete new build. No exception is added
+for the 20 newly introduced version-mismatch errors.
 Do not copy all current failures into the baseline automatically.
 A correction that removes a finding also removes
 its exception; a changed file needs explicit re-review of any remaining exception.
-After integrating the separate profile-correction PR, recheck and prune category
-exceptions that it resolves. The baseline is not an approval to publish known
+After further profile or dependency changes, recheck and prune exceptions that
+they resolve. The baseline is not an approval to publish known
 invalid examples or packages.
 
 ## Remaining upstream or separately scoped findings
@@ -67,19 +70,27 @@ invalid examples or packages.
 
 English displays in examples may be corrected to the terminology's accepted
 labels. Coding versions and displays are not newly pinned in StructureDefinitions.
-The temperature examples that require a German SNOMED edition use the concrete
-2026-11-15 German edition supported by the terminology server. The first build's
-2026-05-15 edition caused UNKNOWN_CODESYSTEM_VERSION warnings and was corrected
-after inspecting the server's explicitly listed available editions. The global
-module manifest and the terminology policy are unchanged.
+## SNOMED edition and instance versions
 
-The first branch report had 1,018 warnings versus 984 on dev. The difference was
-reviewed: 20 unsupported-edition warnings, seven dataAbsentReason edition warnings,
-four trailing-whitespace names, four performer recommendations for new examples,
-and the updated repository-script inventory (with two old warnings removed).
-The edition, dataAbsentReason and whitespace findings are corrected in the follow-up.
-Performer identities are not invented. The next complete build must confirm the
-final warning count and revalidate the supported SNOMED edition.
+The [MII terminology version policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy)
+selects the German SNOMED edition **2026-11-15** for CalVer 2027:
+`http://snomed.info/sct/11000274103/version/20261115`.
+The expansion manifest and all 18 module-owned SNOMED ValueSets now select that
+edition. Public example codings use it as well; clinical codes and measured
+values are preserved. UCUM remains unversioned in released ValueSets, with its
+separate build selection retained from PR #228. The two code systems have
+different versioning policies.
+
+The policy's instance-level note does not generally require SNOMED Coding.version.
+That differs from the existing stricter ICU/ISiK profile constraints. This PR
+neither introduces nor removes those cardinalities and does not pin Coding.version
+or display text in StructureDefinitions. Updating illustrative examples to the
+release edition does not require rewriting historical patient data.
+
+Seven newly supplied dataAbsentReason codings use version 2.0.0, as selected by
+their value set. Four new example names have no surrounding whitespace. Remaining
+performer recommendations stay visible; no identities are invented. The next
+complete build must confirm the final warning count and 32-error baseline.
 
 The generic score illustration now uses the concrete supported NRS profile rather
 than claiming an instance of the abstract score base. Its resource id is retained.

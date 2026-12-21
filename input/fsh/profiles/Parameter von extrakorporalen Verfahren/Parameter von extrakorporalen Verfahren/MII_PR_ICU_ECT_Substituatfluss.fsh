@@ -7,6 +7,7 @@ Description: "Flow rate of the substitution fluid given during a renal replaceme
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-substituatfluss"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * category 1..
 * code.coding ^slicing.discriminator.type = #pattern

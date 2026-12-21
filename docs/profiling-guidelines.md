@@ -74,3 +74,12 @@ such tightening in the changelog and check all derived score profiles.
 
 The same invariant is attached to the other clinical CodeableConcept fields to
 enforce completeness for additional codings in open slices as well as named slices.
+
+## Specialized single measurements
+
+Specialized ventilation and extracorporeal single-measurement profiles require
+one primary value or dataAbsentReason even when component or hasMember is present.
+Generic bases retain their aggregation support. Extra HL7 observation categories
+may accompany the named SNOMED ventilation/oxygen-therapy categories; the treatment
+binding applies to those slices rather than every category. Total sweep-gas flow
+must not carry the oxygen-only flow code as a synonym for arbitrary gas mixtures.

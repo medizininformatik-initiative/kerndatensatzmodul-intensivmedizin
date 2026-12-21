@@ -7,10 +7,11 @@ Description: "End-tidal carbon dioxide partial pressure (etCO2): the partial pre
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-endexpiratorischer-kohlendioxidpartialdruck"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
-* category contains kuenstlicheBeatmung 0..1
+* category[kuenstlicheBeatmung] 0..1
 * category[kuenstlicheBeatmung] = $sct#40617009
-* category contains Sauerstofftherapie 0..1
+* category[Sauerstofftherapie] 0..1
 * category[Sauerstofftherapie] = $sct#57485005
 
 

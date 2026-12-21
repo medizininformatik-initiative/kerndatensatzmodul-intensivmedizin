@@ -7,6 +7,7 @@ Description: "Total dynamic compliance of the respiratory system, including lung
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-totale-dynamische-compliance"
 * ^status = #draft
+* obeys mii-icu-val-xor-dar
 * ^experimental = true
 * category 1..1 MS
 * category = $sct#40617009

@@ -37,7 +37,7 @@
       "message": "Value is 'therapy' but is fixed to 'exam' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-enterale-fluessigkeit|6.0.0#Observation.category.coding:hl7-category.code _DT_Fixed_Wrong",
       "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-enterale-fluessigkeit.json",
       "count": 1,
-      "sourceSha256": "37fd910ee3bbb6f2ceaf8f5812faee9c930d061601a1a02dce17685069e6dba4",
+      "sourceSha256": "bb7af49b340e637c5f83ebaef634f1a31e686a19b200585655d1c61356bd0aa8",
       "reason": "The example describes therapy; pinned ISiK fixes exam. Coordinate the external category correction rather than relabel therapeutic intake as physical examination.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -47,7 +47,7 @@
       "message": "Value is 'therapy' but is fixed to 'exam' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-fluessigkeit-gesamt|6.0.0#Observation.category.coding:hl7-category.code _DT_Fixed_Wrong",
       "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-fluessigkeit-gesamt.json",
       "count": 1,
-      "sourceSha256": "32241a914252878d55c4e30cd0efe119da09acda6cede78f81dec203aa424d0b",
+      "sourceSha256": "a23ec28b34c054f44f03bcad3956693eb11f803204d77a6676717cdf643c8127",
       "reason": "The example describes therapy; pinned ISiK fixes exam. Coordinate the external category correction rather than relabel therapeutic intake as physical examination.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -57,7 +57,7 @@
       "message": "Value is 'therapy' but is fixed to 'exam' in the profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-bilanz-einfuhr-orale-fluessigkeit|6.0.0#Observation.category.coding:hl7-category.code _DT_Fixed_Wrong",
       "resource": "beispiele/mii-exa-icu-bilanz-einfuhr-oraler-fluessigkeit.json",
       "count": 1,
-      "sourceSha256": "160c2d232918945a7e92df82b79c3d1b6ade2814aead09d7fd41d4e4083e6876",
+      "sourceSha256": "da47f52edd61587b04e42a89e738d8dc76eeb18381d9e46d2b59027a0bd98281",
       "reason": "The example describes therapy; pinned ISiK fixes exam. Coordinate the external category correction rather than relabel therapeutic intake as physical examination.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -67,7 +67,7 @@
       "message": "This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 and slicing is CLOSED: Observation.value.ofType(Quantity): Does not match slice 'valueQuantity' (discriminator: $this.empty()) Validation_VAL_Profile_NotSlice",
       "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
       "count": 1,
-      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -79,7 +79,7 @@
       "count": 1,
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md",
-      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29"
+      "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f"
     },
     {
       "path": "Observation",
@@ -87,7 +87,7 @@
       "message": "Observation.component: minimum required = 2, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1) Validation_VAL_Profile_Minimum",
       "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
       "count": 1,
-      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -97,7 +97,7 @@
       "message": "Slice 'Observation.component:SystolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
       "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
       "count": 1,
-      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -107,7 +107,7 @@
       "message": "Slice 'Observation.component:DiastolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
       "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
       "count": 1,
-      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -117,7 +117,7 @@
       "message": "BPCode: magic LOINC code 85354-9 required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
       "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
       "count": 1,
-      "sourceSha256": "98f575d87dd7853ec7ef6a8c568cfebe0340164c89f1aab4904cfe8b1e601f29",
+      "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -127,7 +127,7 @@
       "message": "This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/bp|4.0.1 and slicing is CLOSED: Observation.value.ofType(Quantity): Does not match slice 'valueQuantity' (discriminator: $this.empty()) Validation_VAL_Profile_NotSlice",
       "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
       "count": 1,
-      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -139,7 +139,7 @@
       "count": 1,
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md",
-      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373"
+      "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed"
     },
     {
       "path": "Observation",
@@ -147,7 +147,7 @@
       "message": "Observation.component: minimum required = 2, but only found 0 (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1) Validation_VAL_Profile_Minimum",
       "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
       "count": 1,
-      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -157,7 +157,7 @@
       "message": "Slice 'Observation.component:SystolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
       "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
       "count": 1,
-      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -167,7 +167,7 @@
       "message": "Slice 'Observation.component:DiastolicBP': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
       "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
       "count": 1,
-      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -177,7 +177,7 @@
       "message": "BPCode: magic LOINC code 85354-9 required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
       "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
       "count": 1,
-      "sourceSha256": "00813e822de20b8d02455dd5469df4642e92c877b5e59b084ceec20ef5dde373",
+      "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -187,7 +187,7 @@
       "message": "Value is 'L/(min.m2)' but is fixed to 'L/min/m2' in the profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-linksventrikulaerer-herzindex|6.0.0#Observation.value[x].code _DT_Fixed_Wrong",
       "resource": "beispiele/mii-exa-icu-muv-linksventrikulaerer-herzindex.json",
       "count": 1,
-      "sourceSha256": "8dc0c3b11f6ff7597599f5438244bf85dd6b75be9125dc7febcfd8af4757b45c",
+      "sourceSha256": "041d578f78bd16b64de1b9a56f986b6a0cfce016dbb8b14c4375ba95298414e1",
       "reason": "UCUM-equivalent L/(min.m2) versus the pinned ISiK fixed literal L/min/m2; external unit spelling alignment remains separately scoped. No physiological value conversion is needed.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -197,7 +197,7 @@
       "message": "Value is 'dyn.s/(cm5.m2)' but is fixed to 'dyn.s/cm5/m2' in the profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-pulmonalvaskulaerer-widerstandsindex|6.0.0#Observation.value[x].code _DT_Fixed_Wrong",
       "resource": "beispiele/mii-exa-icu-muv-pulmonalvaskulaerer-widerstandsindex.json",
       "count": 1,
-      "sourceSha256": "9f704b7b00bc22a78ef546553732aad8d31da6856f2243ba618a6ae20f989844",
+      "sourceSha256": "e5b3a93a0411d8fdd3c3d3f805bb4e339cc25d81333288a8c1e75bba8e5bc39f",
       "reason": "Indexed resistance units need clinical upstream correction: both current example and pinned ISiK literal put m2 in the denominator. Do not change only the spelling to conceal the dimensional error.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -207,7 +207,7 @@
       "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:sct in profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-sonstige-pulsatile-druecke-generisch|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
       "resource": "beispiele/mii-exa-icu-muv-sonstige-pulsatile-druecke-generisch.json",
       "count": 1,
-      "sourceSha256": "c34ce72bac85bcc765f8d8310ce34043d65ebce65f28e0f120385638ba4c1821",
+      "sourceSha256": "9071325e9ceda9d85af01d6d96307072f21aaeed7ce84739d704b516a3d78ddf",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -217,7 +217,7 @@
       "message": "Value is 'dyn.s/(cm5.m2)' but is fixed to 'dyn.s/cm5/m2' in the profile https://gematik.de/fhir/isik/StructureDefinition/sd-mii-icu-systemischer-vaskulaerer-widerstandsindex|6.0.0#Observation.value[x].code _DT_Fixed_Wrong",
       "resource": "beispiele/mii-exa-icu-muv-systemischer-vaskulaerer-widerstandsindex.json",
       "count": 1,
-      "sourceSha256": "e6a18a5c719136491945709d50e60273db368c4a7c3225b58a1d220ea599eba2",
+      "sourceSha256": "8413320b59a1227d301ef50be09961e83a584c383f273593e358b02ef97e9170",
       "reason": "Indexed resistance units need clinical upstream correction: both current example and pinned ISiK literal put m2 in the denominator. Do not change only the spelling to conceal the dimensional error.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -227,7 +227,7 @@
       "message": "The code provided (urn:iso:std:iso:11073:10101#153604) is not in the value set 'VS MII ICU Code Monitoring und Vitaldaten [ISO11073]' (https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0), and a code from this value set is required: The provided code 'urn:iso:std:iso:11073:10101|2024-12-05#153604' was not found in the value set 'https://gematik.de/fhir/isik/ValueSet/vs-mii-icu-code-monitoring-und-vitaldaten-iso11073|6.0.0' (from server , see log ) Terminology_TX_Confirm_4a",
       "resource": "beispiele/mii-exa-icu-muv-zerebraler-perfusionsdruck.json",
       "count": 1,
-      "sourceSha256": "d9f29223e94bc0efcd806a571d4e4ec995e5d1c8779b0d568592b7037a65e87a",
+      "sourceSha256": "fc67f857ec57fb8d7e9aa5f8f2b743eb7fd38a5924e58f3476f2cb737e1045be",
       "reason": "The precise existing IEEE 11073 code 153604 is absent from the pinned ISiK required monitoring value set; coordinate the upstream value-set correction.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -237,7 +237,7 @@
       "message": "Unknown code 'LA33962-4' in the CodeSystem 'http://loinc.org' version '2.83' (from http://127.0.0.1:8091/fhir , see log ) Unknown_Code_in_Version",
       "resource": "beispiele/mii-exa-icu-score-rass.json",
       "count": 1,
-      "sourceSha256": "3fc2532650fb8149adb1eb2620a1eda12eee4c866857b916264168a67a29d73b",
+      "sourceSha256": "b4c711fe9a64e3bf4b6580ab3384094944ecf55b8ec6d831c90f08d808bb3841",
       "reason": "LA33962-4 is the active official LOINC Alert and calm answer (https://loinc.org/LA33962-4/). Terminology server rejection and its follow-up required-binding error need upstream review; preserve the valid answer.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -247,7 +247,7 @@
       "message": "None of the codings provided are in the value set 'MII VS ICU Score RASS' (https://gematik.de/fhir/isik/ValueSet/mii-vs-icu-score-rass|6.0.0), and a coding from this value set is required) (codes = http://loinc.org#LA33962-4) (from server , see log ) Terminology_TX_NoValid_1_CC",
       "resource": "beispiele/mii-exa-icu-score-rass.json",
       "count": 1,
-      "sourceSha256": "3fc2532650fb8149adb1eb2620a1eda12eee4c866857b916264168a67a29d73b",
+      "sourceSha256": "b4c711fe9a64e3bf4b6580ab3384094944ecf55b8ec6d831c90f08d808bb3841",
       "reason": "LA33962-4 is the active official LOINC Alert and calm answer (https://loinc.org/LA33962-4/). Terminology server rejection and its follow-up required-binding error need upstream review; preserve the valid answer.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -257,7 +257,7 @@
       "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Snomed in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
       "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
       "count": 1,
-      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -267,7 +267,7 @@
       "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Snomed in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
       "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
       "count": 1,
-      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -277,7 +277,7 @@
       "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Loinc in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
       "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
       "count": 1,
-      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
       "tracking": "docs/qa-baseline.md"
     },
@@ -287,38 +287,18 @@
       "message": "Slicing cannot be evaluated: Could not match discriminator ($this) for slice Observation.code.coding:Loinc in profile https://gematik.de/fhir/isik/StructureDefinition/mii-pr-icu-untersuchung-pupillenbefund|6.0.0 - the discriminator [$this] does not have fixed value, binding or existence assertions SLICING_CANNOT_BE_EVALUATED",
       "resource": "beispiele/mii-exa-icu-untersuchung-pupillenbefund.json",
       "count": 1,
-      "sourceSha256": "c6d86b747ce2cbcb10c85af6352cf6e52898b8435297f0662357770074a99807",
+      "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
       "tracking": "docs/qa-baseline.md"
     },
     {
-      "path": "Observation.category[1]",
-      "id": "Terminology_TX_NoValid_1_CC",
-      "message": "None of the codings provided are in the value set 'MII VS ICU Category Procedure Beatmung SNOMED' (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed|2027.0.0), and a coding from this value set is required) (codes = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs) Terminology_TX_NoValid_1_CC",
-      "resource": "beispiele/mii-exa-icu-vent-mechanische-atemfrequenz-beatmet-eingestellt.json",
-      "count": 1,
-      "sourceSha256": "ab7eaa3cc362404000e90600ebb5f1ad58560706357a49cda4fa1b3cddf57812",
-      "reason": "Global treatment-category binding in the current ICU ventilation base; addressed by the separate profile-correction PR, then remove this exception.",
-      "tracking": "docs/qa-baseline.md"
-    },
-    {
       "path": "Observation.code",
       "id": "VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
       "message": "RespRateCode: magic LOINC code 9279-1 required, but not found (from http://hl7.org/fhir/StructureDefinition/resprate|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
       "resource": "beispiele/mii-exa-icu-vent-mechanische-atemfrequenz-beatmet-eingestellt.json",
       "count": 1,
-      "sourceSha256": "ab7eaa3cc362404000e90600ebb5f1ad58560706357a49cda4fa1b3cddf57812",
+      "sourceSha256": "c5dc7bcfc44eceb67fe9a1141dce3913f675883f0718f15d9862a248220a4051",
       "reason": "Validator additionally infers the total respiratory-rate base profile. Preserve the precise mechanical/spontaneous measurement codes rather than append an imprecise code solely to satisfy this inference.",
-      "tracking": "docs/qa-baseline.md"
-    },
-    {
-      "path": "Observation.category[1]",
-      "id": "Terminology_TX_NoValid_1_CC",
-      "message": "None of the codings provided are in the value set 'MII VS ICU Category Procedure Beatmung SNOMED' (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed|2027.0.0), and a coding from this value set is required) (codes = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs) Terminology_TX_NoValid_1_CC",
-      "resource": "beispiele/mii-exa-icu-vent-spontane-atemfrequenz-beatmet-gemessen.json",
-      "count": 1,
-      "sourceSha256": "b07d61b9744c325582ed5d75cc7a7b7d10fff9369065e34e9fed320361336391",
-      "reason": "Global treatment-category binding in the current ICU ventilation base; addressed by the separate profile-correction PR, then remove this exception.",
       "tracking": "docs/qa-baseline.md"
     },
     {
@@ -327,18 +307,8 @@
       "message": "RespRateCode: magic LOINC code 9279-1 required, but not found (from http://hl7.org/fhir/StructureDefinition/resprate|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
       "resource": "beispiele/mii-exa-icu-vent-spontane-atemfrequenz-beatmet-gemessen.json",
       "count": 1,
-      "sourceSha256": "b07d61b9744c325582ed5d75cc7a7b7d10fff9369065e34e9fed320361336391",
+      "sourceSha256": "0aa4d96e418866d1ea3f86e7b3992d587b76a5dd9d86d001fee8ec39afba231f",
       "reason": "Validator additionally infers the total respiratory-rate base profile. Preserve the precise mechanical/spontaneous measurement codes rather than append an imprecise code solely to satisfy this inference.",
-      "tracking": "docs/qa-baseline.md"
-    },
-    {
-      "path": "Observation.category[1]",
-      "id": "Terminology_TX_NoValid_1_CC",
-      "message": "None of the codings provided are in the value set 'MII VS ICU Category Procedure Beatmung SNOMED' (https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/ValueSet/mii-vs-icu-category-procedure-beatmung-snomed|2027.0.0), and a coding from this value set is required) (codes = http://terminology.hl7.org/CodeSystem/observation-category#vital-signs) Terminology_TX_NoValid_1_CC",
-      "resource": "beispiele/mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet-gemessen.json",
-      "count": 1,
-      "sourceSha256": "1218d3bc9e0869f0eab055cbf22188f05e6b1244dd1124ba3b5ba16e69c3a290",
-      "reason": "Global treatment-category binding in the current ICU ventilation base; addressed by the separate profile-correction PR, then remove this exception.",
       "tracking": "docs/qa-baseline.md"
     },
     {
@@ -347,11 +317,22 @@
       "message": "RespRateCode: magic LOINC code 9279-1 required, but not found (from http://hl7.org/fhir/StructureDefinition/resprate|4.0.1). Note that other Observation codes are allowed in addition to this required magic code VALIDATION_VAL_PROFILE_MINIMUM_MAGIC",
       "resource": "beispiele/mii-exa-icu-vent-spontane-mechanische-atemfrequenz-beatmet-gemessen.json",
       "count": 1,
-      "sourceSha256": "1218d3bc9e0869f0eab055cbf22188f05e6b1244dd1124ba3b5ba16e69c3a290",
+      "sourceSha256": "36ce53bac932eda2623869613227261a95a8691b6ea9a53ecc24c471b16ca24f",
       "reason": "Validator additionally infers the total respiratory-rate base profile. Preserve the precise mechanical/spontaneous measurement codes rather than append an imprecise code solely to satisfy this inference.",
       "tracking": "docs/qa-baseline.md"
     }
   ],
   "comparisonBaseCommit": "5a1eb3c361dcd9ecdfc00f008bf9670586c59974",
-  "comparisonBaseBuild": 50799600703
+  "comparisonBaseBuild": 50799600703,
+  "maintenanceReview": {
+    "baseCommit": "6957ff96",
+    "previousReports": [
+      50799600703,
+      50823125085,
+      50830633922
+    ],
+    "expectedErrors": 32,
+    "pendingFullBuild": true,
+    "changes": "Align SNOMED manifest, eighteen module-owned ValueSets and public example codings to MII CalVer 2027 German edition 2026-11-15; remove ten obsolete temperature-edition exceptions and three category exceptions resolved by merged PR #229. Full QA must confirm the new baseline."
+  }
 }

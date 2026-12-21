@@ -7,6 +7,7 @@ Description: "Blood flow through the extracorporeal circuit during hemodialysis.
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * category 1..
 * code.coding ^slicing.discriminator.type = #pattern

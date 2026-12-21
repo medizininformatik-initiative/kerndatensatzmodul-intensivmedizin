@@ -9,4 +9,5 @@ Description: "Dieses ValueSet enthält Codes für bodySites für die im Kontext 
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $sct#87612001
+* include #87612001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+

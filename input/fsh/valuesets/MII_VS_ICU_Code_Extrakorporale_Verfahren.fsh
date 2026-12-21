@@ -9,53 +9,54 @@ Description: "Mögliche Codes für extrakorporale Verfahren. Für die Einteilung
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $sct#265764009 "Renal dialysis (procedure)"
-* include $sct#341939001 "Extracorporeal hemofiltration (procedure)"
-* include $sct#127788007 "Apheresis (procedure)"
-* include $sct#233572003 "Extracorporeal gas exchange (procedure)"
-* include $sct#302497006 "Hemodialysis (procedure)"
-* include $sct#233586004 "Hemodiafiltration (procedure)"
-* include $sct#233581009 "Hemofiltration (procedure)"
-* include $sct#182750009 "Ultrafiltration (procedure)"
-* include $sct#714749008 "Continuous renal replacement therapy (procedure)"
-* include $sct#233573008 "Extracorporeal membrane oxygenation (procedure)"
-* include $sct#233578004 "Continuous hemodialysis (procedure)"
-* include $sct#233575001 "Intermittent hemodialysis (procedure)"
-* include $sct#233588003 "Continuous hemodiafiltration (procedure)"
-* include $sct#233583007 "Continuous hemofiltration (procedure)"
-* include $sct#233594006 "Lipopheresis (procedure)"
-* include $sct#72541002 "Plateletpheresis (procedure)"
-* include $sct#233574002 "Extracorporeal carbon dioxide removal (procedure)"
-* include $sct#786452006 "Arteriovenous extracorporeal membrane oxygenation (procedure)"
-* include $sct#786451004 "Venoarterial extracorporeal membrane oxygenation (procedure)"
-* include $sct#786453001 "Venovenous extracorporeal membrane oxygenation (procedure)"
-* include $sct#233579007 "Continuous arteriovenous hemodialysis (procedure)"
-* include $sct#233580005 "Continuous venovenous hemodialysis (procedure)"
-* include $sct#708932005 "Emergency hemodialysis (procedure)"
-* include $sct#427053002 "Extracorporeal albumin hemodialysis (procedure)"
-* include $sct#57274006 "Initial hemodialysis (procedure)"
-* include $sct#233577009 "Intermittent hemodialysis with continuous ultrafiltration (procedure)"
-* include $sct#233576000 "Intermittent hemodialysis with sequential ultrafiltration (procedure)"
-* include $sct#11932001 "Stabilizing hemodialysis (procedure)"
-* include $sct#698074000 "Sustained low-efficiency dialysis (procedure)"
-* include $sct#233589006 "Continuous arteriovenous hemodiafiltration (procedure)"
-* include $sct#233590002 "Continuous venovenous hemodiafiltration (procedure)"
-* include $sct#708933000 "Emergency hemodiafiltration (procedure)"
-* include $sct#233587008 "Intermittent hemodiafiltration (procedure)"
-* include $sct#708930002 "Maintenance hemodiafiltration (procedure)"
-* include $sct#233584001 "Continuous arteriovenous hemofiltration (procedure)"
-* include $sct#233585000 "Continuous venovenous hemofiltration (procedure)"
-* include $sct#715743002 "Emergency hemofiltration (procedure)"
-* include $sct#233582002 "Intermittent hemofiltration (procedure)"
-* include $sct#708934006 "Maintenance hemofiltration (procedure)"
-* include $sct#14130001000004103 "Aquapheresis (procedure)"
-* include $sct#182749009 "Extracorporeal blood irradiation (procedure)"
-* include $sct#438839005 "Erythrocytapheresis (procedure)"
-* include $sct#83794005 "Extracorporeal photopheresis (procedure)"
-* include $sct#77257005 "Leukopheresis (procedure)"
-* include $sct#448955002 "Low density lipoprotein apheresis (procedure)"
-* include $sct#20720000 "Plasmapheresis (procedure)"
-* include $sct#233564000 "Platelet apheresis using human leukocyte antigen matched donors (procedure)"
-* include $sct#233565004 "Platelet apheresis using random donors (procedure)"
-* include $sct#225067007 "Therapeutic plasma exchange (procedure)"
-* include $sct#19647005 "Therapeutic plasmapheresis using plasma as the major replacement fluid (procedure)"
+* include #265764009 "Renal dialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #341939001 "Extracorporeal hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #127788007 "Apheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233572003 "Extracorporeal gas exchange (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #302497006 "Hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233586004 "Hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233581009 "Hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #182750009 "Ultrafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #714749008 "Continuous renal replacement therapy (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233573008 "Extracorporeal membrane oxygenation (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233578004 "Continuous hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233575001 "Intermittent hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233588003 "Continuous hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233583007 "Continuous hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233594006 "Lipopheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #72541002 "Plateletpheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233574002 "Extracorporeal carbon dioxide removal (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #786452006 "Arteriovenous extracorporeal membrane oxygenation (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #786451004 "Venoarterial extracorporeal membrane oxygenation (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #786453001 "Venovenous extracorporeal membrane oxygenation (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233579007 "Continuous arteriovenous hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233580005 "Continuous venovenous hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #708932005 "Emergency hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #427053002 "Extracorporeal albumin hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #57274006 "Initial hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233577009 "Intermittent hemodialysis with continuous ultrafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233576000 "Intermittent hemodialysis with sequential ultrafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #11932001 "Stabilizing hemodialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #698074000 "Sustained low-efficiency dialysis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233589006 "Continuous arteriovenous hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233590002 "Continuous venovenous hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #708933000 "Emergency hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233587008 "Intermittent hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #708930002 "Maintenance hemodiafiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233584001 "Continuous arteriovenous hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233585000 "Continuous venovenous hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #715743002 "Emergency hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233582002 "Intermittent hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #708934006 "Maintenance hemofiltration (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #14130001000004103 "Aquapheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #182749009 "Extracorporeal blood irradiation (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #438839005 "Erythrocytapheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #83794005 "Extracorporeal photopheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #77257005 "Leukopheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #448955002 "Low density lipoprotein apheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #20720000 "Plasmapheresis (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233564000 "Platelet apheresis using human leukocyte antigen matched donors (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #233565004 "Platelet apheresis using random donors (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #225067007 "Therapeutic plasma exchange (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #19647005 "Therapeutic plasmapheresis using plasma as the major replacement fluid (procedure)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+

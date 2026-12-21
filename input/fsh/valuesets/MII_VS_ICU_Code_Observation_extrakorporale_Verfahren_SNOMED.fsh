@@ -9,14 +9,15 @@ Description: "Dieses ValueSet enthält Codes für die im Kontext von extrakorale
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $sct#444479000 "Rate of blood flow through cardiovascular device (observable entity)"
-* include $sct#445940005 "Duration of hemodialysis session (observable entity)"
-* include $sct#401000124105 "Duration of hemodialysis session (observable entity)"
-* include $sct#708513005 "Substitution flow rate (observable entity)"
-* include $sct#708514004 "Substitution volume (observable entity)"
-* include $sct#251286000 "Extracorporeal gas exchange duration (observable entity)"
-* include $sct#251288004 "Extracorporeal gas exchange flow rate (observable entity)"
-* include $sct#251289007 "Extracorporeal gas exchange flow index (observable entity)"
-* include $sct#252076005 "Venous pressure (observable entity)"
-* include $sct#386534000 "Arterial blood pressure (observable entity)"
-* include $sct#79063001 "Gas flow rate (v) (observable entity)"
+* include #444479000 "Rate of blood flow through cardiovascular device (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #445940005 "Duration of hemodialysis session (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #401000124105 "Duration of hemodialysis session (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #708513005 "Substitution flow rate (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #708514004 "Substitution volume (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #251286000 "Extracorporeal gas exchange duration (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #251288004 "Extracorporeal gas exchange flow rate (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #251289007 "Extracorporeal gas exchange flow index (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #252076005 "Venous pressure (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #386534000 "Arterial blood pressure (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #79063001 "Gas flow rate (v) (observable entity)" from system $sct|http://snomed.info/sct/11000274103/version/20261115
+

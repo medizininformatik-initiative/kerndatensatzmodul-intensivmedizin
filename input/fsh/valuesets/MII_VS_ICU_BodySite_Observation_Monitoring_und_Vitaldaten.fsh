@@ -9,36 +9,37 @@ Description: "Dieses ValueSet enthält Codes für bodySites von Vitaldaten sowie
 * ^date = "2025-02-11"
 * ^experimental = false
 
-* include $sct#80891009
-* include $sct#81040000
-* include $sct#87878005
-* include $sct#727614001
-* include $sct#123851003
-* include $sct#11527006
-* include $sct#56459004
-* include $sct#85562004
-* include $sct#12738006
-* include $sct#264856002
-* include $sct#277633001
-* include $sct#244387002
-* include $sct#32849002
-* include $sct#244383003
-* include $sct#76752008
-* include $sct#91470000
-* include $sct#122495006
-* include $sct#39352004
-* include $sct#122494005
-* include $sct#89837001
-* include $sct#26893007
-* include $sct#122496007
-* include $sct#74281007
-* include $sct#71836000
-* include $sct#52795006
-* include $sct#42859004
-* include $sct#45206002
-* include $sct#34402009
-* include $sct#76784001
-* include $sct#89187006
-* include $sct#731998000  // aus MII_PR_ICU_MUV_Intrakranieller_Druck
-* include $sct#430160002  // aus MII_PR_ICU_MUV_Pulmonalarterieller_Wedge_Druck
-* include $sct#263353005  // aus MII_PR_ICU_MUV_zerebraler_Perfusionsdruck
+* include #80891009 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #81040000 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #87878005 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #727614001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #123851003 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #11527006 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #56459004 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #85562004 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #12738006 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #264856002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #277633001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #244387002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #32849002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #244383003 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #76752008 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #91470000 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #122495006 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #39352004 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #122494005 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #89837001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #26893007 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #122496007 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #74281007 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #71836000 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #52795006 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #42859004 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #45206002 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #34402009 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #76784001 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #89187006 from system $sct|http://snomed.info/sct/11000274103/version/20261115
+* include #731998000 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // aus MII_PR_ICU_MUV_Intrakranieller_Druck
+* include #430160002 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // aus MII_PR_ICU_MUV_Pulmonalarterieller_Wedge_Druck
+* include #263353005 from system $sct|http://snomed.info/sct/11000274103/version/20261115 // aus MII_PR_ICU_MUV_zerebraler_Perfusionsdruck
+

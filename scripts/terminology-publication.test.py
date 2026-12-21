@@ -72,9 +72,43 @@ class RoutingTests(unittest.TestCase):
 
     def test_manifest_pins_the_terminology_edition_not_the_placeholder_resource_version(self):
         manifest = json.loads((Path(__file__).parent.parent / "input/resources/Parameters-expansion-manifest.json").read_text())
-        pins = [p["valueCanonical"] for p in manifest["parameter"] if p.get("name") == "system-version"]
-        self.assertIn(proxy.UCUM + "|2.2", pins)
-        self.assertNotIn(proxy.UCUM + "|3.0.1", pins)
+        def pins(name):
+            return [p["valueCanonical"] for p in manifest["parameter"] if p.get("name") == name]
+        # force-system-version: a plain system-version makes the Publisher abort
+        # when it tries to add the placeholder version 3.0.1.
+        self.assertIn(proxy.UCUM + "|2.2", pins("force-system-version"))
+        for name in ("system-version", "force-system-version"):
+            self.assertNotIn(proxy.UCUM + "|3.0.1", pins(name))
+        self.assertFalse([p for p in pins("system-version") if p.startswith(proxy.UCUM + "|")])
+
+    def test_released_ucum_value_sets_carry_no_edition(self):
+        root = Path(__file__).parent.parent / "fsh-generated/resources"
+        checked = 0
+        for path in sorted(root.glob("ValueSet-*.json")):
+            value_set = json.loads(path.read_text(encoding="utf-8"))
+            for include in value_set.get("compose", {}).get("include", []):
+                if include.get("system") == proxy.UCUM:
+                    checked += 1
+                    self.assertNotIn("version", include, path.name)
+        self.assertGreater(checked, 0)
+
+    def test_snomed_value_sets_and_manifest_follow_mii_2027_policy(self):
+        root = Path(__file__).parent.parent
+        system = "http://snomed.info/sct"
+        edition = system + "/11000274103/version/20261115"
+        manifest = json.loads((root / "input/resources/Parameters-expansion-manifest.json").read_text())
+        selected = [p for p in manifest["parameter"]
+                    if p.get("valueCanonical", "").startswith(system + "|")]
+        self.assertEqual(selected, [{"name": "system-version", "valueCanonical": system + "|" + edition}])
+        checked = 0
+        for path in (root / "fsh-generated/resources").glob("ValueSet-*.json"):
+            value_set = json.loads(path.read_text(encoding="utf-8"))
+            for kind in ("include", "exclude"):
+                for clause in value_set.get("compose", {}).get(kind, []):
+                    if clause.get("system") == system:
+                        checked += 1
+                        self.assertEqual(clause.get("version"), edition, path.name)
+        self.assertGreater(checked, 0)
 
     def test_upstream_responses_and_errors_are_preserved(self):
         received = []

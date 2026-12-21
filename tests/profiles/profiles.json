@@ -1,6 +1,111 @@
 {
   "profiles": [
     {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss",
+      "tests": [
+        {
+          "source": "valid/icu-single-pressure-quantity.json",
+          "valid": true,
+          "description": "Primary quantity remains valid"
+        },
+        {
+          "source": "valid/icu-single-pressure-absent.json",
+          "valid": true,
+          "description": "A missing result has an explicit absent reason"
+        },
+        {
+          "source": "invalid/icu-single-pressure-only-component.json",
+          "valid": false,
+          "description": "Auxiliary component cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "invalid/icu-single-pressure-only-hasMember.json",
+          "valid": false,
+          "description": "Auxiliary hasMember cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "valid/icu-single-pressure-aux-component.json",
+          "valid": true,
+          "description": "Auxiliary data remains allowed alongside the primary result"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-gasfluss",
+      "tests": [
+        {
+          "source": "valid/icu-single-sweep-quantity.json",
+          "valid": true,
+          "description": "Primary quantity remains valid"
+        },
+        {
+          "source": "valid/icu-single-sweep-absent.json",
+          "valid": true,
+          "description": "A missing result has an explicit absent reason"
+        },
+        {
+          "source": "invalid/icu-single-sweep-only-component.json",
+          "valid": false,
+          "description": "Auxiliary component cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "invalid/icu-single-sweep-only-hasMember.json",
+          "valid": false,
+          "description": "Auxiliary hasMember cannot replace the primary result or absence reason"
+        },
+        {
+          "source": "valid/icu-single-sweep-aux-component.json",
+          "valid": true,
+          "description": "Auxiliary data remains allowed alongside the primary result"
+        },
+        {
+          "source": "invalid/icu-single-sweep-forbidden-19941-4.json",
+          "valid": false,
+          "description": "Oxygen flow or oxygen fraction is not a synonym of total sweep-gas flow"
+        },
+        {
+          "source": "invalid/icu-single-sweep-forbidden-101864-7.json",
+          "valid": false,
+          "description": "Oxygen flow or oxygen fraction is not a synonym of total sweep-gas flow"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-beatmung",
+      "tests": [
+        {
+          "source": "valid/icu-single-vent-base-aggregate.json",
+          "valid": true,
+          "description": "Generic base retains component aggregation"
+        },
+        {
+          "source": "valid/icu-single-vent-base-extra-category.json",
+          "valid": true,
+          "description": "HL7 category alongside SNOMED treatment context"
+        },
+        {
+          "source": "invalid/icu-single-vent-base-no-treatment.json",
+          "valid": false,
+          "description": "Additional categories do not replace the required treatment context"
+        },
+        {
+          "source": "valid/icu-single-vent-base-oxygen-therapy.json",
+          "valid": true,
+          "description": "Oxygen therapy is a valid alternative treatment category"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-extrakorporalen-verfahren",
+      "tests": [
+        {
+          "source": "valid/icu-single-ect-base-aggregate.json",
+          "valid": true,
+          "description": "Generic base retains component aggregation"
+        }
+      ]
+    },
+    {
       "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-muv-koerperlaenge-bei-geburt",
       "tests": [
         {
@@ -482,6 +587,11 @@
           "source": "invalid/icu-calorie-need-missing-version.json",
           "valid": false,
           "description": "missing version"
+        },
+        {
+          "source": "invalid/icu-calorie-need-no-category.json",
+          "valid": false,
+          "description": "Invalid: therapy category missing"
         }
       ]
     },
@@ -517,6 +627,11 @@
           "source": "invalid/icu-calorie-intake-value-and-absent.json",
           "valid": false,
           "description": "Invalid: value and dataAbsentReason at the same time"
+        },
+        {
+          "source": "invalid/icu-calorie-intake-exam-category.json",
+          "valid": false,
+          "description": "Invalid: exam category without therapy"
         }
       ]
     },
@@ -1052,6 +1167,11 @@
           "source": "invalid/icu-protein-period-no-end.json",
           "valid": false,
           "description": "An accumulated intake period must have an end"
+        },
+        {
+          "source": "invalid/icu-protein-no-category.json",
+          "valid": false,
+          "description": "Invalid: therapy category missing (inherited from the generic nutrition base)"
         }
       ]
     },
@@ -1567,6 +1687,21 @@
           "source": "invalid/icu-calorie-goal-comparator.json",
           "description": "Daily calorie target: comparator",
           "valid": false
+        },
+        {
+          "source": "invalid/icu-calorie-goal-no-category.json",
+          "valid": false,
+          "description": "Invalid: therapy category missing"
+        },
+        {
+          "source": "invalid/icu-calorie-goal-category-missing-version.json",
+          "valid": false,
+          "description": "Invalid: therapy category coding without version"
+        },
+        {
+          "source": "valid/icu-calorie-goal-additional-category.json",
+          "valid": true,
+          "description": "Valid: additional category next to therapy"
         }
       ]
     },
@@ -1727,6 +1862,81 @@
           "source": "invalid/icu-dynamische-lungencompliance-wrong-category.json",
           "valid": false,
           "description": "The artificial-ventilation category is required"
+        }
+      ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss",
+      "tests": [
+        {
+          "source": "valid/icu-ecmo-oxygen-60-percent.json",
+          "description": "ECMO oxygen setting 60 percent with an effective period",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-0-percent.json",
+          "description": "Valid percentage boundary 0",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-100-percent.json",
+          "description": "Valid percentage boundary 100",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-point-in-time.json",
+          "description": "Setting documented at a point in time",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-absent.json",
+          "description": "Unknown setting may use dataAbsentReason",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-out-of-range-minus-1.json",
+          "description": "Setting outside 0 to 100 percent",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-out-of-range-101.json",
+          "description": "Setting outside 0 to 100 percent",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-unit-one.json",
+          "description": "Fraction unit 1 cannot replace required percent",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-gas-flow-code.json",
+          "description": "Gas-flow code cannot replace oxygen-fraction code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-additional-snomed.json",
+          "description": "Additional generic oxygen coding is not permitted",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-missing-version.json",
+          "description": "LOINC coding version is required",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-missing-unit.json",
+          "description": "Quantity unit is required",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-no-value-or-reason.json",
+          "description": "Neither setting nor absent reason",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-value-and-reason.json",
+          "description": "Setting and absent reason are mutually exclusive",
+          "valid": false
         }
       ]
     }

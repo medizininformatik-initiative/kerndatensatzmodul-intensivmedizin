@@ -12,8 +12,16 @@ Description: "Documented target for daily calorie intake, expressed in kcal/(24.
 
 * identifier MS
 * status MS
-* category MS
-* category.coding 1..1 MS
+* category 1.. MS
+* category ^slicing.discriminator.type = #pattern
+* category ^slicing.discriminator.path = "$this"
+* category ^slicing.rules = #open
+* category contains therapy 1..1 MS
+* category[therapy] ^patternCodeableConcept.coding[0].system = $observation-category
+* category[therapy] ^patternCodeableConcept.coding[0].code = #therapy
+* category[therapy] ^short = "Therapy category"
+* category[therapy] ^definition = "HL7 observation category therapy. Nutrition intake, energy requirement and nutrition targets are observations of nutritional therapy, not physical examination or vital signs findings."
+* category[therapy].coding 1.. MS
 * category.coding.system 1..1 MS
 * category.coding.code 1..1 MS
 * category.coding.version 1..1 MS
