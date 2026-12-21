@@ -22,7 +22,7 @@ class QAGateTests(unittest.TestCase):
         self.path.write_text(json.dumps({"resourceType": "Observation", "id": "example"}), encoding="utf-8")
         self.row = {"resource": "beispiele/example.json", "path": "Observation.code", "id": "test-id", "message": "Existing error test-id"}
         self.baseline = {"schemaVersion": 1, "exceptions": [{**self.row, "count": 1,
-            "reason": "Tracked upstream finding", "tracking": "docs/qa-baseline.md",
+            "reason": "Tracked upstream finding", "tracking": "https://github.com/example/repo/issues/1",
             "sourceSha256": hashlib.sha256(self.path.read_bytes()).hexdigest()}]}
         self.ig = {"definition": {"parameter": [{"code": "path-resource", "value": "beispiele"}],
                                   "resource": [{"reference": {"reference": "Observation/example"}, "exampleBoolean": True}]}}
@@ -54,6 +54,12 @@ class QAGateTests(unittest.TestCase):
             value["exceptions"][0].pop(field)
             with self.assertRaises(ValueError):
                 gate.compare([self.row], value, self.root)
+
+    def test_tracking_must_link_an_issue(self):
+        value = copy.deepcopy(self.baseline)
+        value["exceptions"][0]["tracking"] = "docs/qa-baseline.md"
+        with self.assertRaisesRegex(ValueError, "GitHub issue"):
+            gate.compare([self.row], value, self.root)
 
     def test_parser_requires_complete_consistent_error_count(self):
         markup = '<!-- broken links = 0, errors = 1, --><h2>beispiele/example.json</h2><table><tr><td>Observation.code (l1/c2)</td><td>error</td><td>Existing error <span class="code-value">test-id</span></td></tr></table>'

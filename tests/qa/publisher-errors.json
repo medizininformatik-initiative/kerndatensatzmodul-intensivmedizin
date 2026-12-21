@@ -11,7 +11,7 @@
       "resource": "n/a",
       "count": 1,
       "reason": "Existing package metadata or Schematron path-length finding; not resolved by rewriting clinical codes or canonicals.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/237"
     },
     {
       "path": "package.tgz",
@@ -20,7 +20,7 @@
       "resource": "n/a",
       "count": 1,
       "reason": "Existing package metadata or Schematron path-length finding; not resolved by rewriting clinical codes or canonicals.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/237"
     },
     {
       "path": "package.tgz",
@@ -29,7 +29,7 @@
       "resource": "n/a",
       "count": 1,
       "reason": "Existing package metadata or Schematron path-length finding; not resolved by rewriting clinical codes or canonicals.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/237"
     },
     {
       "path": "Observation.category[0].coding[0].code",
@@ -39,7 +39,7 @@
       "count": 1,
       "sourceSha256": "bb7af49b340e637c5f83ebaef634f1a31e686a19b200585655d1c61356bd0aa8",
       "reason": "The example describes therapy; pinned ISiK fixes exam. Coordinate the external category correction rather than relabel therapeutic intake as physical examination.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/234"
     },
     {
       "path": "Observation.category[0].coding[0].code",
@@ -49,7 +49,7 @@
       "count": 1,
       "sourceSha256": "a23ec28b34c054f44f03bcad3956693eb11f803204d77a6676717cdf643c8127",
       "reason": "The example describes therapy; pinned ISiK fixes exam. Coordinate the external category correction rather than relabel therapeutic intake as physical examination.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/234"
     },
     {
       "path": "Observation.category[0].coding[0].code",
@@ -59,7 +59,7 @@
       "count": 1,
       "sourceSha256": "da47f52edd61587b04e42a89e738d8dc76eeb18381d9e46d2b59027a0bd98281",
       "reason": "The example describes therapy; pinned ISiK fixes exam. Coordinate the external category correction rather than relabel therapeutic intake as physical examination.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/234"
     },
     {
       "path": "Observation.value.ofType(Quantity)",
@@ -69,7 +69,7 @@
       "count": 1,
       "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "resource": "beispiele/mii-exa-icu-ect-arterieller-druck-gemessen.json",
@@ -78,7 +78,7 @@
       "message": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
       "count": 1,
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md",
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236",
       "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f"
     },
     {
@@ -89,7 +89,7 @@
       "count": 1,
       "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation",
@@ -99,7 +99,7 @@
       "count": 1,
       "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation",
@@ -109,7 +109,7 @@
       "count": 1,
       "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation.code",
@@ -119,7 +119,7 @@
       "count": 1,
       "sourceSha256": "dff670b6d4e7b8b632789461586953790b292cd5133e3b4784d8d8a4fdec4f1f",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation.value.ofType(Quantity)",
@@ -129,7 +129,7 @@
       "count": 1,
       "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "resource": "beispiele/mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.json",
@@ -138,7 +138,7 @@
       "message": "Slice 'Observation.category:VSCat': a matching slice is required, but not found (from http://hl7.org/fhir/StructureDefinition/bp|4.0.1). Note that other slices are allowed in addition to this required slice Validation_VAL_Profile_Minimum_SLICE",
       "count": 1,
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md",
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236",
       "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed"
     },
     {
@@ -149,7 +149,7 @@
       "count": 1,
       "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation",
@@ -159,7 +159,7 @@
       "count": 1,
       "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation",
@@ -169,7 +169,7 @@
       "count": 1,
       "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation.code",
@@ -179,7 +179,7 @@
       "count": 1,
       "sourceSha256": "0b26a94cbb06cfe52d6c785752c48a575ab5fa948d8e5ec1e695bcf2104763ed",
       "reason": "Validator additionally enforces physiological BP constraints on a device/circuit pressure. Removing the incompatible extra vital-signs category resolves three ICU category errors per example but exposes this same inferred BP category requirement. Do not invent systolic/diastolic results or add an imprecise BP code.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation.value.ofType(Quantity).code",
@@ -189,7 +189,7 @@
       "count": 1,
       "sourceSha256": "041d578f78bd16b64de1b9a56f986b6a0cfce016dbb8b14c4375ba95298414e1",
       "reason": "UCUM-equivalent L/(min.m2) versus the pinned ISiK fixed literal L/min/m2; external unit spelling alignment remains separately scoped. No physiological value conversion is needed.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/233"
     },
     {
       "path": "Observation.value.ofType(Quantity).code",
@@ -199,7 +199,7 @@
       "count": 1,
       "sourceSha256": "e5b3a93a0411d8fdd3c3d3f805bb4e339cc25d81333288a8c1e75bba8e5bc39f",
       "reason": "Indexed resistance units need clinical upstream correction: both current example and pinned ISiK literal put m2 in the denominator. Do not change only the spelling to conceal the dimensional error.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/233"
     },
     {
       "path": "Observation.code.coding[0]",
@@ -209,7 +209,7 @@
       "count": 1,
       "sourceSha256": "9071325e9ceda9d85af01d6d96307072f21aaeed7ce84739d704b516a3d78ddf",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/231"
     },
     {
       "path": "Observation.value.ofType(Quantity).code",
@@ -219,7 +219,7 @@
       "count": 1,
       "sourceSha256": "8413320b59a1227d301ef50be09961e83a584c383f273593e358b02ef97e9170",
       "reason": "Indexed resistance units need clinical upstream correction: both current example and pinned ISiK literal put m2 in the denominator. Do not change only the spelling to conceal the dimensional error.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/233"
     },
     {
       "path": "Observation.code.coding[2]",
@@ -229,7 +229,7 @@
       "count": 1,
       "sourceSha256": "fc67f857ec57fb8d7e9aa5f8f2b743eb7fd38a5924e58f3476f2cb737e1045be",
       "reason": "The precise existing IEEE 11073 code 153604 is absent from the pinned ISiK required monitoring value set; coordinate the upstream value-set correction.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/235"
     },
     {
       "path": "Observation.value.ofType(CodeableConcept).coding[0].code",
@@ -239,7 +239,7 @@
       "count": 1,
       "sourceSha256": "b4c711fe9a64e3bf4b6580ab3384094944ecf55b8ec6d831c90f08d808bb3841",
       "reason": "LA33962-4 is the active official LOINC Alert and calm answer (https://loinc.org/LA33962-4/). Terminology server rejection and its follow-up required-binding error need upstream review; preserve the valid answer.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/232"
     },
     {
       "path": "Observation.value.ofType(CodeableConcept)",
@@ -249,7 +249,7 @@
       "count": 1,
       "sourceSha256": "b4c711fe9a64e3bf4b6580ab3384094944ecf55b8ec6d831c90f08d808bb3841",
       "reason": "LA33962-4 is the active official LOINC Alert and calm answer (https://loinc.org/LA33962-4/). Terminology server rejection and its follow-up required-binding error need upstream review; preserve the valid answer.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/232"
     },
     {
       "path": "Observation.code.coding[0]",
@@ -259,7 +259,7 @@
       "count": 1,
       "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/231"
     },
     {
       "path": "Observation.code.coding[1]",
@@ -269,7 +269,7 @@
       "count": 1,
       "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/231"
     },
     {
       "path": "Observation.code.coding[0]",
@@ -279,7 +279,7 @@
       "count": 1,
       "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/231"
     },
     {
       "path": "Observation.code.coding[1]",
@@ -289,7 +289,7 @@
       "count": 1,
       "sourceSha256": "e6177d090a0d87ed012e7272a0c06262d03ebbb886e47c123e59fbca2719b5b6",
       "reason": "Pinned ISiK slicing discriminator cannot be evaluated; correcting example values or adding real member references does not repair the external definition.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/231"
     },
     {
       "path": "Observation.code",
@@ -299,7 +299,7 @@
       "count": 1,
       "sourceSha256": "c5dc7bcfc44eceb67fe9a1141dce3913f675883f0718f15d9862a248220a4051",
       "reason": "Validator additionally infers the total respiratory-rate base profile. Preserve the precise mechanical/spontaneous measurement codes rather than append an imprecise code solely to satisfy this inference.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation.code",
@@ -309,7 +309,7 @@
       "count": 1,
       "sourceSha256": "0aa4d96e418866d1ea3f86e7b3992d587b76a5dd9d86d001fee8ec39afba231f",
       "reason": "Validator additionally infers the total respiratory-rate base profile. Preserve the precise mechanical/spontaneous measurement codes rather than append an imprecise code solely to satisfy this inference.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     },
     {
       "path": "Observation.code",
@@ -319,7 +319,7 @@
       "count": 1,
       "sourceSha256": "36ce53bac932eda2623869613227261a95a8691b6ea9a53ecc24c471b16ca24f",
       "reason": "Validator additionally infers the total respiratory-rate base profile. Preserve the precise mechanical/spontaneous measurement codes rather than append an imprecise code solely to satisfy this inference.",
-      "tracking": "docs/qa-baseline.md"
+      "tracking": "https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236"
     }
   ],
   "comparisonBaseCommit": "5a1eb3c361dcd9ecdfc00f008bf9670586c59974",

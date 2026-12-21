@@ -8,6 +8,9 @@ import json
 from pathlib import Path
 import re
 
+# An exception stays until its issue is resolved, so it must name one.
+TRACKING = re.compile(r"https://github\.com/[\w.-]+/[\w.-]+/issues/\d+$")
+
 
 def clean(value):
     return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", value)).replace("\u200b", "").split())
@@ -81,6 +84,8 @@ def compare(rows, baseline, root):
     for entry in baseline["exceptions"]:
         if not entry.get("reason") or not entry.get("tracking"):
             raise ValueError("Every exception needs a reason and tracking reference")
+        if not TRACKING.match(entry["tracking"]):
+            raise ValueError("Tracking reference must link a GitHub issue: " + entry["tracking"])
         if entry["count"] < 1:
             raise ValueError("Invalid baseline count")
         resource = entry["resource"]

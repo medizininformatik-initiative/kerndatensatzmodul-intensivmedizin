@@ -15,7 +15,8 @@ Warnings remain visible in the ordinary QA report; they are not silently promote
 or suppressed by this error baseline.
 
 Every exception carries the resource/path/message identifier, full normalized
-message, allowed count, reason and tracking reference. For public examples it is
+message, allowed count, reason and tracking issue (a GitHub issue URL; the gate
+rejects anything else). For public examples it is
 also bound to the UTF-8 source bytes with checkout line endings normalized to LF. Line positions and loopback ports are
 normalized; codes, values, terminology editions and profile constraints are not.
 No advisor.json changes, success fabrication or weakening of ISiK profiles.
@@ -30,7 +31,7 @@ instance versions while retaining an international expansion context was wrong.
 The repair aligns the release context, ValueSets and public examples to MII
 CalVer 2027, removes the ten original temperature-edition exceptions, and removes
 three category exceptions resolved by merged PR #229. The expected integrated
-baseline is **32 errors**, pending a complete new build. No exception is added
+baseline is **32 errors**, confirmed by build 50869348191 at 6fbc2a47. No exception is added
 for the 20 newly introduced version-mismatch errors.
 Do not copy all current failures into the baseline automatically.
 A correction that removes a finding also removes
@@ -38,6 +39,38 @@ its exception; a changed file needs explicit re-review of any remaining exceptio
 After further profile or dependency changes, recheck and prune exceptions that
 they resolve. The baseline is not an approval to publish known
 invalid examples or packages.
+
+### Refreshing the baseline
+
+The gate compares full message texts, so a new IG Publisher or validator version,
+or a terminology server that words a finding differently, can report known errors
+as new and stale entries as obsolete. When that happens:
+
+1. Download the `publisher-qa-gate` artifact of the failing build and open
+   `qa-gate.json`. It lists `new` and `resolved` entries.
+2. If a `new` entry and a `resolved` entry describe the same finding with changed
+   wording, update `message` (and `path` or `id` if they changed) in
+   `tests/qa/publisher-errors.json`. Keep `reason` and `tracking`.
+3. If an entry is `resolved` because the finding is fixed, delete it and close or
+   update its tracking issue.
+4. If an example under `beispiele/` changed, check its remaining findings and set
+   `sourceSha256` to `sha256sum` of the file with LF line endings.
+5. A truly new error is fixed, not added. If it can't be fixed in this repository,
+   open an issue first and add the exception with that issue as `tracking`.
+
+Update `sourceCommit`, `sourceBuild` and `publisherVersion` to the build you checked.
+
+## Tracking issues
+
+| Issue | Finding | Errors |
+|---|---|---|
+| [#231](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/231) | ISiK slicing discriminator `$this` (pupil finding, other pulsatile pressures) | 5 |
+| [#232](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/232) | RASS answer LA33962-4 rejected | 2 |
+| [#233](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/233) | ISiK index units (resistance indices, cardiac index) | 3 |
+| [#234](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/234) | ISiK fluid intake category `exam` | 3 |
+| [#235](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/235) | IEEE 11073 code 153604 missing from the ISiK monitoring ValueSet | 1 |
+| [#236](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/236) | Inferred HL7 `bp` / `resprate` base profiles | 15 |
+| [#237](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/237) | Package metadata and Schematron path length | 3 |
 
 ## Remaining upstream or separately scoped findings
 
