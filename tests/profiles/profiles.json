@@ -1729,6 +1729,81 @@
           "description": "The artificial-ventilation category is required"
         }
       ]
+    },
+    {
+      "url": "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss",
+      "tests": [
+        {
+          "source": "valid/icu-ecmo-oxygen-60-percent.json",
+          "description": "ECMO oxygen setting 60 percent with an effective period",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-0-percent.json",
+          "description": "Valid percentage boundary 0",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-100-percent.json",
+          "description": "Valid percentage boundary 100",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-point-in-time.json",
+          "description": "Setting documented at a point in time",
+          "valid": true
+        },
+        {
+          "source": "valid/icu-ecmo-oxygen-absent.json",
+          "description": "Unknown setting may use dataAbsentReason",
+          "valid": true
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-out-of-range-minus-1.json",
+          "description": "Setting outside 0 to 100 percent",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-out-of-range-101.json",
+          "description": "Setting outside 0 to 100 percent",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-unit-one.json",
+          "description": "Fraction unit 1 cannot replace required percent",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-gas-flow-code.json",
+          "description": "Gas-flow code cannot replace oxygen-fraction code",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-additional-snomed.json",
+          "description": "Additional generic oxygen coding is not permitted",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-missing-version.json",
+          "description": "LOINC coding version is required",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-missing-unit.json",
+          "description": "Quantity unit is required",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-no-value-or-reason.json",
+          "description": "Neither setting nor absent reason",
+          "valid": false
+        },
+        {
+          "source": "invalid/icu-ecmo-oxygen-value-and-reason.json",
+          "description": "Setting and absent reason are mutually exclusive",
+          "valid": false
+        }
+      ]
     }
   ]
 }

@@ -2,6 +2,8 @@ Alle Änderungen sind hier gelistet.
 
 ## Änderungen in 2027.0.0
 
+- `feat` Entwurfsprofil für die eingestellte Sauerstofffraktion im ECMO-Sweep-Gas mit LOINC 101864-7, Prozentwerten von 0 bis 100, JSON-Beispiel und Regressionstests ergänzen. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36)).
+
 Erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates. Dieser Abschnitt listet alle Änderungen seit 2026.0.x, einschließlich derer aus den Ballot-Releases 2027.0.0-ballot; jeder Eintrag verlinkt die zugehörigen Pull Requests.
 
 - **`BREAKING`** Die ungültigen UCUM-Schreibweisen `L/min7m2` und `l/min7m2` aus dem Einheiten-ValueSet für indexierten Fluss entfernen. Die gültigen Varianten `L/(min.m2)` und `l/(min.m2)` bleiben erhalten. Instanzen mit den ungültigen Schreibweisen erfüllen die ValueSet-Bindung nicht mehr. ([#223](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/223)).
