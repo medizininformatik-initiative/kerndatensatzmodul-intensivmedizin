@@ -69,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_COMFORT_B",
   "title" : "MII PR ICU Score COMFORT-B",
   "status" : "draft",
-  "date" : "2026-12-21T22:50:27+00:00",
+  "date" : "2026-12-21T23:28:57+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

@@ -32,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-b
   "name" : "MII_PR_ICU_VENT_Beatmungszeit_Hohem_Druck",
   "title" : "MII PR ICU Beatmungszeit Hohem Druck",
   "status" : "active",
-  "date" : "2026-12-21T22:50:27+00:00",
+  "date" : "2026-12-21T23:28:57+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

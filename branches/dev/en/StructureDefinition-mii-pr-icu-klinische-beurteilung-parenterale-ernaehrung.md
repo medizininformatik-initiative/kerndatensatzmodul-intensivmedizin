@@ -43,7 +43,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-klinis
   "title" : "MII PR ICU Klinische Beurteilung Parenterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-21T22:50:27+00:00",
+  "date" : "2026-12-21T23:28:57+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
