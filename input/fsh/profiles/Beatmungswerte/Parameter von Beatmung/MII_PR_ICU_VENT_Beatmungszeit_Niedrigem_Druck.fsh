@@ -7,8 +7,9 @@ Description: "Set duration of the low pressure level in pressure-controlled vent
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-beatmungszeit-niedrigem-druck"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
-* category contains kuenstlicheBeatmung 1..1
+* category[kuenstlicheBeatmung] 1..1
 * category[kuenstlicheBeatmung] = $sct#40617009
 
 * code.coding 2..

@@ -7,6 +7,7 @@ Description: "Duration of a single hemodialysis session."
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-dauer-haemodialysesitzung"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * category 1..
 * code.coding ^slicing.discriminator.type = #pattern

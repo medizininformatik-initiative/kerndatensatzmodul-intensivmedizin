@@ -19,10 +19,15 @@ Description: "Generic profile for a single setting or measurement of mechanical 
 * status MS
 
 * category 1.. MS
-* category from mii-vs-icu-category-procedure-beatmung-snomed (required)
 * category ^slicing.discriminator.type = #pattern
 * category ^slicing.discriminator.path = "$this"
 * category ^slicing.rules = #open
+* category contains kuenstlicheBeatmung 0..1 MS and Sauerstofftherapie 0..1 MS
+* category[kuenstlicheBeatmung] = $sct#40617009
+* category[Sauerstofftherapie] = $sct#57485005
+* category[kuenstlicheBeatmung] from mii-vs-icu-category-procedure-beatmung-snomed (required)
+* category[Sauerstofftherapie] from mii-vs-icu-category-procedure-beatmung-snomed (required)
+* obeys mii-icu-vent-treatment-category
 * category.coding MS
 * category.coding.system 1.. MS
 * category.coding.code 1.. MS
@@ -91,3 +96,8 @@ Description: "Generic profile for a single setting or measurement of mechanical 
 * code.coding[sct].version 1..1 MS
 * dataAbsentReason.coding.display 0..1 MS
 * dataAbsentReason.coding.version 1..1 MS
+
+Invariant: mii-icu-vent-treatment-category
+Description: "At least one category must identify artificial ventilation or oxygen therapy; additional categories are permitted."
+* severity = #error
+* expression = "category.coding.where(system = 'http://snomed.info/sct' and (code = '40617009' or code = '57485005')).exists()"

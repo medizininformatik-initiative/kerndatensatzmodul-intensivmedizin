@@ -7,6 +7,7 @@ Description: "Concentration of ionized calcium measured in the circuit of a rena
 * insert Publisher
 * ^url = "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren"
 * ^status = #active
+* obeys mii-icu-val-xor-dar
 
 * category 1..
 * code obeys mii-icu-loinc-sct-dgai-ieee11073

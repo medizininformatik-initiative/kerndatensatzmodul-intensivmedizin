@@ -1,0 +1,38 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-atemwegsdruck-bei-null-inspiratorischem-gasfluss"
+    ]
+  },
+  "subject": {
+    "display": "Example patient"
+  },
+  "effectiveDateTime": "2026-12-21T12:00:00+01:00",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "code": "40617009"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "code": "20060-0"
+      }
+    ]
+  },
+  "hasMember": [
+    {
+      "display": "Another observation"
+    }
+  ]
+}

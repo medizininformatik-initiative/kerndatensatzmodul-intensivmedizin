@@ -1,0 +1,39 @@
+{
+  "resourceType": "Observation",
+  "status": "final",
+  "meta": {
+    "profile": [
+      "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-parameter-von-beatmung"
+    ]
+  },
+  "subject": {
+    "display": "Example patient"
+  },
+  "effectiveDateTime": "2026-12-21T12:00:00+01:00",
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "version": "http://snomed.info/sct/900000000000207008/version/20260701",
+          "code": "57485005"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "version": "2.83",
+        "code": "20060-0"
+      }
+    ]
+  },
+  "valueQuantity": {
+    "value": 15,
+    "system": "http://unitsofmeasure.org",
+    "code": "cm[H2O]",
+    "unit": "cmH2O"
+  }
+}
