@@ -80,6 +80,10 @@
   </parameter>
   <parameter>
     <name value="default-canonical-version"/>
+    <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss|2027.0.0"/>
+  </parameter>
+  <parameter>
+    <name value="default-canonical-version"/>
     <valueCanonical value="https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-haemodialyse-blutfluss|2027.0.0"/>
   </parameter>
   <parameter>

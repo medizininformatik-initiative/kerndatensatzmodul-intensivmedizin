@@ -55,12 +55,6 @@ Profil: [MII PR ICU Gasfluss](StructureDefinition-mii-pr-icu-ect-gasfluss.md)
       "version" : "http://snomed.info/sct/900000000000207008/version/20260701",
       "code" : "79063001",
       "display" : "Gas flow rate (v) (observable entity)"
-    },
-    {
-      "system" : "http://loinc.org",
-      "version" : "2.83",
-      "code" : "19941-4",
-      "display" : "Oxygen gas flow Oxygen delivery system"
     }]
   },
   "subject" : {

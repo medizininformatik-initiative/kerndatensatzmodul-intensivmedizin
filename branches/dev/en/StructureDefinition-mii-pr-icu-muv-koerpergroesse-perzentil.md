@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-muv-ko
   "name" : "MII_PR_ICU_MUV_Koerpergroesse_Perzentil",
   "title" : "MII PR ICU MUV Koerpergroesse Perzentil (altersabhaengig)",
   "status" : "draft",
-  "date" : "2026-12-21T16:56:00+00:00",
+  "date" : "2026-12-21T17:40:45+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

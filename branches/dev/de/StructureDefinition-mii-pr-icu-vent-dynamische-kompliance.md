@@ -91,7 +91,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Dynamische_Kompliance",
   "title" : "MII PR ICU Dynamische Compliance (Legacy)",
   "status" : "retired",
-  "date" : "2026-12-21T16:56:00+00:00",
+  "date" : "2026-12-21T17:40:45+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -148,14 +148,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
       "id" : "Observation.category:kuenstlicheBeatmung",
       "path" : "Observation.category",
       "sliceName" : "kuenstlicheBeatmung",
-      "min" : 1,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "40617009"
-        }]
-      }
+      "min" : 1
     },
     {
       "id" : "Observation.code.coding",

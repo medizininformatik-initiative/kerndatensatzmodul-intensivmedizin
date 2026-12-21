@@ -70,7 +70,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-m
   "name" : "MII_PR_ICU_MUV_Geburtsgewicht",
   "title" : "MII PR ICU MUV Geburtsgewicht",
   "status" : "active",
-  "date" : "2026-12-21T16:56:00+00:00",
+  "date" : "2026-12-21T17:40:45+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

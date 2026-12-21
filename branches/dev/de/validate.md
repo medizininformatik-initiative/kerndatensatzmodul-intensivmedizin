@@ -97,6 +97,7 @@ MII PR ICU DeviceMetric Eingestellte Gemessene Parameter Extrakorporale Verfahre
 MII PR ICU Druckdifferenz Beatmung (Observation)
 MII PR ICU Dynamische Compliance (Legacy) (Observation)
 MII PR ICU Dynamische Lungencompliance (Observation)
+MII PR ICU Eingestellte Sauerstofffraktion im ECMO-Gasfluss (Observation)
 MII PR ICU Eingestellter Inspiratorischer Gasfluss (Observation)
 MII PR ICU Einstellung Ausatmungszeit Beatmung (Observation)
 MII PR ICU Einstellung Einatmungszeit Beatmung (Observation)

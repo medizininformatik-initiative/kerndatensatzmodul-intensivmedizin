@@ -237,6 +237,13 @@
   "name" : "MII_PR_ICU_ECT_Ionisiertes_Kalzium_Nierenersatzverfahren"
 },
 {
+  "id" : "mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss",
+  "type" : "StructureDefinition",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss",
+  "version" : "2027.0.0",
+  "name" : "MII_PR_ICU_ECT_Sauerstofffraktion_ECMO_Gasfluss"
+},
+{
   "id" : "mii-pr-icu-ect-substituatfluss",
   "type" : "StructureDefinition",
   "url" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-ect-substituatfluss",

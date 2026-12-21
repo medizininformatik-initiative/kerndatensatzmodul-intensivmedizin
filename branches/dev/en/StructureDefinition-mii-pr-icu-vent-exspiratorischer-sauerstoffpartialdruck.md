@@ -32,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-e
   "name" : "MII_PR_ICU_VENT_Exspiratorischer_Sauerstoffpartialdruck",
   "title" : "MII PR ICU Exspiratorischer Sauerstoffpartialdruck",
   "status" : "active",
-  "date" : "2026-12-21T16:56:00+00:00",
+  "date" : "2026-12-21T17:40:45+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -83,33 +83,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-e
   "differential" : {
     "element" : [{
       "id" : "Observation",
-      "path" : "Observation"
-    },
-    {
-      "id" : "Observation.category:kuenstlicheBeatmung",
-      "path" : "Observation.category",
-      "sliceName" : "kuenstlicheBeatmung",
-      "min" : 0,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "40617009"
-        }]
-      }
-    },
-    {
-      "id" : "Observation.category:Sauerstofftherapie",
-      "path" : "Observation.category",
-      "sliceName" : "Sauerstofftherapie",
-      "min" : 0,
-      "max" : "1",
-      "patternCodeableConcept" : {
-        "coding" : [{
-          "system" : "http://snomed.info/sct",
-          "code" : "57485005"
-        }]
-      }
+      "path" : "Observation",
+      "constraint" : [{
+        "key" : "mii-icu-val-xor-dar",
+        "severity" : "error",
+        "human" : "Resource must have either value or dataAbsentReason.",
+        "expression" : "value.exists() xor dataAbsentReason.exists()",
+        "source" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-vent-exspiratorischer-sauerstoffpartialdruck"
+      }]
     },
     {
       "id" : "Observation.code.coding",

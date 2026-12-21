@@ -1169,6 +1169,17 @@
         <valueString value="Observation"/>
       </extension>
       <reference>
+        <reference value="Observation/mii-exa-icu-ect-sauerstofffraktion-ecmo-gasfluss"/>
+      </reference>
+      <name value="Ect Sauerstofffraktion Ecmo Gasfluss"/>
+      <description value="Example: ECMO sweep-gas oxygen fraction setting of 60 percent"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
         <reference value="Observation/mii-exa-icu-ect-substituatfluss"/>
       </reference>
       <name value="Ect Substituatfluss"/>
@@ -1558,6 +1569,17 @@
       </reference>
       <name value="MII PR ICU Dynamische Lungencompliance"/>
       <description value="Dynamic compliance of the lung, distinguished from total dynamic compliance of the respiratory system. The intended measurand relates changes in lung volume to changes in pressure across the lung (transpulmonary pressure). LOINC 60827-3 identifies dynamic lung compliance but does not prescribe a calculation algorithm. Do not assign this profile to a ventilator value solely because its display label says lung compliance; confirm the measurement and pressure basis."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss"/>
+      </reference>
+      <name value="MII PR ICU Eingestellte Sauerstofffraktion im ECMO-Gasfluss"/>
+      <description value="Oxygen volume fraction set on an ECMO device for the sweep gas supplied to the oxygenator, expressed as a percentage. This is a device setting, not a measured blood oxygen saturation or ventilator inspiratory oxygen fraction."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

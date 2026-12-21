@@ -12,7 +12,7 @@ Diese Seite führt die Beispielinstanzen des Moduls **Intensive Care** auf. Das 
 
 Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vollständiger Beatmungs-, Bilanz-, ECT-, Monitoring-, Untersuchungs- und Score-Ketten). Jedes Beispiel ist in der [Artefakt-Übersicht](artifacts.md) unter seinem Profil gelistet; zusätzlich führt jede Profilseite ihre Beispiele im Abschnitt **Examples**.
 
-### Parameter von extrakorporalen Verfahren (20)
+### Parameter von extrakorporalen Verfahren (21)
 
 | | |
 | :--- | :--- |
@@ -33,6 +33,7 @@ Das Modul liefert **169 Beispiele** (mindestens eines je Profilfamilie, inkl. vo
 | [Ect Haemodialyse Blutfluss Gemessen](Observation-mii-exa-icu-ect-haemodialyse-blutfluss-gemessen.md) | [MII PR ICU Haemodialyse Blutfluss](StructureDefinition-mii-pr-icu-ect-haemodialyse-blutfluss.md) |
 | [Ect Ionisiertes Kalzium Aus Nierenersatzverfahren](Observation-mii-exa-icu-ect-ionisiertes-kalzium-aus-nierenersatzverfahren.md) | [MII PR ICU Ionisiertes Kalzium Nierenersatzverfahren](StructureDefinition-mii-pr-icu-ect-ionisiertes-kalzium-nierenersatzverfahren.md) |
 | [Ect Parameter Von Extrakorporalen Verfahren](Observation-mii-exa-icu-ect-parameter-von-extrakorporalen-verfahren.md) | [MII PR ICU Parameter von Extrakorporalen Verfahren](StructureDefinition-mii-pr-icu-parameter-von-extrakorporalen-verfahren.md) |
+| [Ect Sauerstofffraktion Ecmo Gasfluss](Observation-mii-exa-icu-ect-sauerstofffraktion-ecmo-gasfluss.md) | [MII PR ICU Eingestellte Sauerstofffraktion im ECMO-Gasfluss](StructureDefinition-mii-pr-icu-ect-sauerstofffraktion-ecmo-gasfluss.md) |
 | [Ect Substituatfluss](Observation-mii-exa-icu-ect-substituatfluss.md) | [MII PR ICU Substituatfluss](StructureDefinition-mii-pr-icu-ect-substituatfluss.md) |
 | [Ect Substituatvolumen](Observation-mii-exa-icu-ect-substituatvolumen.md) | [MII PR ICU Substituatvolumen](StructureDefinition-mii-pr-icu-ect-substituatvolumen.md) |
 | [Ect Venoeser Druck](Observation-mii-exa-icu-ect-venoeser-druck.md) | [MII PR ICU Venoeser Druck](StructureDefinition-mii-pr-icu-ect-venoeser-druck.md) |
