@@ -5,4 +5,4 @@ Die Quantity enthält Energie pro 24 Stunden (`kcal/(24.h)`), ohne Körpergewich
 
 `effectiveDateTime` bezeichnet den Zeitpunkt, für den das Ziel gilt; `effectivePeriod` den Gültigkeitszeitraum mit verpflichtendem Beginn und Ende. Dasselbe Tagesziel kann über mehrere Tage gelten. `issued` bezeichnet den Bereitstellungszeitpunkt. `basedOn` kann auf Ernährungsanordnung oder Behandlungsplan verweisen, `derivedFrom` auf die zugrunde liegende Bedarfsbestimmung. Diese Observation dokumentiert das Ziel und ersetzt keine Verordnung oder Goal-Ressource im Behandlungsplan.
 
-Die Kategorie bleibt optional, ohne feste Vorgabe für Untersuchung, Vitalzeichen oder Therapie. Das Profil ist draft und experimentell. Terminologieversionen sind an den eingeschränkten Codings verpflichtend, ohne feste Edition oder Displays.
+Wie bei Ernährungszufuhr und Energiebedarf ist die Kategorie therapy verpflichtend; weitere Kategorien sind erlaubt. Das Profil ist draft und experimentell. Terminologieversionen sind an den eingeschränkten Codings verpflichtend, ohne feste Edition oder Displays.
