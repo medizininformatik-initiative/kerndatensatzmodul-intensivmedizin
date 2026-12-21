@@ -9,12 +9,16 @@ UCUM system; the unchanged ValueSet includes `ml` and `mL`.
 The Publisher also automatically pins UCUM to `3.0.1` from a dependency's
 `CodeSystem-v3-ucum.json` metadata placeholder (`content: not-present`). This is
 not a code-bearing UCUM edition available on either tested terminology server.
-`Parameters-expansion-manifest.json` therefore explicitly selects UCUM **2.2**,
-the edition available on the HL7 server. The six module-owned UCUM ValueSets
-select the same edition explicitly in their includes: otherwise the Publisher
-tries to insert the placeholder version and rejects the conflicting manifest.
-Compiled comparison confirms edition-only changes, apart from the two invalid
-legacy indexed-flow spellings described below. No existing SNOMED/other pins change.
+The placeholder comes from `hl7.fhir.uv.xver-r5.r4` 0.1.0, which ISiK 6.0.0 and
+the MII base module depend on. `Parameters-expansion-manifest.json` therefore
+selects UCUM **2.2**, the edition available on the HL7 server, with
+`force-system-version`. A plain `system-version` is not enough: the Publisher
+then aborts with "wanted to add version 3.0.1 but found
+http://unitsofmeasure.org|2.2 already specified". The forced edition applies
+to expansion and validation only. The module's UCUM ValueSets carry no edition
+in their `compose`, so the released ValueSets stay unversioned. The Publisher
+still adds its own `system-version` entry for `3.0.1` to the built manifest; the
+forced entry takes precedence over it.
 
 The build, module release, publication and normative Java-validation workflows use
 `scripts/ucum-terminology-proxy.py` in front of their existing certificate proxy:

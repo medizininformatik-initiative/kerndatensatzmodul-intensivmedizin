@@ -9,6 +9,5 @@ Description: "Dieses ValueSet enthält äquivalente Codes für Herzschläge pro 
 * ^date = "2025-02-11"
 * ^experimental = false
 
-// Pin the UCUM edition, not the imported CodeSystem metadata version.
-* include #/min from system http://unitsofmeasure.org|2.2
-* include #1/min from system http://unitsofmeasure.org|2.2
+* include $ucum#/min
+* include $ucum#1/min
