@@ -285,8 +285,9 @@ jobs:
           sushi .
           python3 scripts/gen-examples-page.py --write
           python3 scripts/gen-profile-map.py --write
-          # -fhir-settings allowlists the local SU-TermServ nginx proxy
-          # (http://127.0.0.1:8090) for the publisher's terminology access:
+          # -fhir-settings allowlists the local terminology endpoint
+          # (UCUM router http://127.0.0.1:8091 in front of the SU-TermServ
+          # nginx proxy on 8090) for the publisher's terminology access:
           # publisher 2.3.1+ SSRF hardening can refuse plain-HTTP/private-
           # network -tx targets without it (basis idiom, kerndatensatz-basis
           # @190a3a18). Inert on the tx.fhir.org fallback path.
