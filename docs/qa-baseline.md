@@ -60,3 +60,6 @@ labels. Coding versions and displays are not newly pinned in StructureDefinition
 The temperature examples that require a German SNOMED edition use the concrete
 2026-05-15 German edition, as in the pinned TI terminology generation. The global
 module manifest and the terminology policy are unchanged.
+
+The generic score illustration now uses the concrete supported NRS profile rather
+than claiming an instance of the abstract score base. Its resource id is retained.
