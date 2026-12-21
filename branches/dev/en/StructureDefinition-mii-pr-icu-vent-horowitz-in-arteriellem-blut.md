@@ -32,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-vent-h
   "name" : "MII_PR_ICU_VENT_Horowitz_In_Arteriellem_Blut",
   "title" : "MII PR ICU Horowitz In Arteriellem Blut",
   "status" : "active",
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

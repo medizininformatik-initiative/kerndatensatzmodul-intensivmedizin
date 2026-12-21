@@ -71,7 +71,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-k
   "title" : "MII PR ICU Kontraindikation Enterale Ernaehrung",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

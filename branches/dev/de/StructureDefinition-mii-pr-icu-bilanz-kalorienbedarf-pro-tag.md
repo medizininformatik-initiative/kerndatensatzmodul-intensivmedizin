@@ -69,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "name" : "MII_PR_ICU_Bilanz_Kalorienbedarf_Pro_Tag",
   "title" : "MII PR ICU Bilanz Kalorienbedarf pro Tag",
   "status" : "draft",
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -121,6 +121,64 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
+    },
+    {
+      "id" : "Observation.category",
+      "path" : "Observation.category",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      },
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.system",
+      "path" : "Observation.category.coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.version",
+      "path" : "Observation.category.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.code",
+      "path" : "Observation.category.coding.code",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.display",
+      "path" : "Observation.category.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:therapy",
+      "path" : "Observation.category",
+      "sliceName" : "therapy",
+      "short" : "Therapy category",
+      "definition" : "HL7 observation category therapy. Nutrition intake, energy requirement and nutrition targets are observations of nutritional therapy, not physical examination or vital signs findings.",
+      "min" : 1,
+      "max" : "1",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code" : "therapy"
+        }]
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:therapy.coding",
+      "path" : "Observation.category.coding",
+      "min" : 1,
+      "mustSupport" : true
     },
     {
       "id" : "Observation.code",

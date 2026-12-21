@@ -4,4 +4,4 @@ The quantity is energy per 24 hours (`kcal/(24.h)`), without body-weight normali
 
 `effectiveDateTime` identifies when the target applies; `effectivePeriod` gives its validity interval, with start and end required. The same daily target may apply across several days. `issued` records when this observation was made available. `basedOn` may reference a nutrition order or care plan, and `derivedFrom` may reference the underlying energy-requirement assessment. This Observation documents the target; it does not replace a prescription or a care-plan Goal.
 
-Category remains optional, without a fixed examination, vital-signs or therapy code. The profile is draft and experimental. Coding versions are mandatory where constrained, without fixing an edition or display.
+Category therapy is required, as for nutrition intake and energy requirement; additional categories are permitted. The profile is draft and experimental. Coding versions are mandatory where constrained, without fixing an edition or display.

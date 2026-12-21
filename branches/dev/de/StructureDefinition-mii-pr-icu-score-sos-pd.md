@@ -69,7 +69,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-s
   "name" : "MII_PR_ICU_Score_SOS_PD",
   "title" : "MII PR ICU Score SOS-PD",
   "status" : "draft",
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

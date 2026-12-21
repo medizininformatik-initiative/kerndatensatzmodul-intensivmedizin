@@ -12,6 +12,8 @@ Profil: [MII PR ICU Kalorienziel pro Tag](StructureDefinition-mii-pr-icu-bilanz-
 
 **status**: Final
 
+**category**: Therapy
+
 **code**: Calorie Goal in 24h
 
 **subject**: [Ida Intensivbeispiel (official) Female, DoB: 1998-06-15 ( Krankenaktennummer: 111)](Patient-mii-exa-icu-patient.md)
@@ -41,6 +43,13 @@ Planned daily energy intake. This is not a measurement of intake or an estimate 
     "profile" : ["https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/StructureDefinition/mii-pr-icu-bilanz-kalorienziel-pro-tag"]
   },
   "status" : "final",
+  "category" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+      "version" : "2.0.0",
+      "code" : "therapy"
+    }]
+  }],
   "code" : {
     "coding" : [{
       "system" : "https://www.medizininformatik-initiative.de/fhir/ext/modul-icu/CodeSystem/mii-cs-icu-dgai",

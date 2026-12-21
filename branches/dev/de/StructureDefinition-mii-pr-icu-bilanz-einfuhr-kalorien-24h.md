@@ -66,7 +66,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "name" : "MII_PR_ICU_Bilanz_Einfuhr_Kalorien_24h",
   "title" : "MII PR ICU Bilanz Einfuhr Kalorien 24h",
   "status" : "draft",
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -118,69 +118,6 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
     "element" : [{
       "id" : "Observation",
       "path" : "Observation"
-    },
-    {
-      "id" : "Observation.category",
-      "path" : "Observation.category",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding",
-      "path" : "Observation.category.coding",
-      "slicing" : {
-        "discriminator" : [{
-          "type" : "pattern",
-          "path" : "$this"
-        }],
-        "rules" : "open"
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding.version",
-      "path" : "Observation.category.coding.version",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding.display",
-      "path" : "Observation.category.coding.display",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding:hl7-category",
-      "path" : "Observation.category.coding",
-      "sliceName" : "hl7-category",
-      "min" : 0,
-      "max" : "1",
-      "patternCoding" : {
-        "system" : "http://terminology.hl7.org/CodeSystem/observation-category"
-      },
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding:hl7-category.system",
-      "path" : "Observation.category.coding.system",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding:hl7-category.version",
-      "path" : "Observation.category.coding.version",
-      "min" : 1,
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding:hl7-category.code",
-      "path" : "Observation.category.coding.code",
-      "min" : 1,
-      "patternCode" : "exam",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding:hl7-category.display",
-      "path" : "Observation.category.coding.display",
-      "mustSupport" : true
     },
     {
       "id" : "Observation.code.coding",

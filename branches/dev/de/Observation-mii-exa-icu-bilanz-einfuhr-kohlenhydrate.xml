@@ -7,10 +7,17 @@
   </meta>
   <language value="de"/>
   <text>
-    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-bilanz-einfuhr-kohlenhydrate</b></p><a name="de-mii-exa-icu-bilanz-einfuhr-kohlenhydrate"> </a><a name="de-hcmii-exa-icu-bilanz-einfuhr-kohlenhydrate"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.html">MII PR ICU Bilanz Einfuhr Kohlenhydrate</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 788472008}">Carbohydrate intake</span></p><p><b>subject</b>: Synthetic example patient</p><p><b>effective</b>: 2026-11-19 06:00:00+0100 --&gt; 2026-11-20 06:00:00+0100</p><p><b>value</b>: 180 g<span style="background: LightGoldenRodYellow"> (Details: UCUM  codeg = 'g')</span></p><p><b>note</b>: </p><blockquote><div><p>Total carbohydrate intake over the documented interval, including enteral and parenteral contributions.</p>
+    <status value="generated"/><div xml:lang="de" lang="de"><hr/><p><b>German</b></p><hr/><p class="res-header-id"><b>Generated Narrative: Observation mii-exa-icu-bilanz-einfuhr-kohlenhydrate</b></p><a name="de-mii-exa-icu-bilanz-einfuhr-kohlenhydrate"> </a><a name="de-hcmii-exa-icu-bilanz-einfuhr-kohlenhydrate"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-mii-pr-icu-bilanz-einfuhr-kohlenhydrate.html">MII PR ICU Bilanz Einfuhr Kohlenhydrate</a></p></div><p><b>status</b>: Final</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/observation-category therapy}">Therapy</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 788472008}">Carbohydrate intake</span></p><p><b>subject</b>: Synthetic example patient</p><p><b>effective</b>: 2026-11-19 06:00:00+0100 --&gt; 2026-11-20 06:00:00+0100</p><p><b>value</b>: 180 g<span style="background: LightGoldenRodYellow"> (Details: UCUM  codeg = 'g')</span></p><p><b>note</b>: </p><blockquote><div><p>Total carbohydrate intake over the documented interval, including enteral and parenteral contributions.</p>
 </div></blockquote></div>
   </text>
   <status value="final"/>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+      <version value="2.0.0"/>
+      <code value="therapy"/>
+    </coding>
+  </category>
   <code>
     <coding>
       <system value="http://snomed.info/sct"/>

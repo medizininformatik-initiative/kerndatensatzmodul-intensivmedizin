@@ -2,7 +2,7 @@
 
 ## Ressourcenprofil: MII PR ICU Bilanz Ernährung Generisch ( Abstrakt Experimentell ) 
 
-Abstrakte Basis für quantitative Ernährungszufuhr. Konkrete Profile legen Nährstoff/Energie, Codes, Einheit und Mengen- oder Ratensemantik fest. Das Identitätscode-ValueSet ist extensible. Keine Flüssigkeitsbilanzcodes, feste Kategorie oder Milliliter-Vorgabe. Patient, Zeitbezug, Coding-Version und vollständige Mengenangaben sind verpflichtend; entweder Menge oder dataAbsentReason. Zeiträume benötigen Anfang und Ende. Performer behält alle FHIR-Standardreferenztypen.
+Abstrakte Basis für quantitative Ernährungszufuhr. Konkrete Profile legen Nährstoff/Energie, Codes, Einheit und Mengen- oder Ratensemantik fest. Das Identitätscode-ValueSet ist extensible. Keine Flüssigkeitsbilanzcodes oder Milliliter-Vorgabe. Wie bei allen Ernährungsbeobachtungen ist die Kategorie therapy verpflichtend; weitere Kategorien sind erlaubt. Patient, Zeitbezug, Coding-Version und vollständige Mengenangaben sind verpflichtend; entweder Menge oder dataAbsentReason. Zeiträume benötigen Anfang und Ende. Performer behält alle FHIR-Standardreferenztypen.
 
 **Usages:**
 
@@ -76,7 +76,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Bilanz Ernährung Generisch",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -144,6 +144,64 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
     {
       "id" : "Observation.status",
       "path" : "Observation.status",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category",
+      "path" : "Observation.category",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      },
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.system",
+      "path" : "Observation.category.coding.system",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.version",
+      "path" : "Observation.category.coding.version",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.code",
+      "path" : "Observation.category.coding.code",
+      "min" : 1,
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category.coding.display",
+      "path" : "Observation.category.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:therapy",
+      "path" : "Observation.category",
+      "sliceName" : "therapy",
+      "short" : "Therapy category",
+      "definition" : "HL7 observation category therapy. Nutrition intake, energy requirement and nutrition targets are observations of nutritional therapy, not physical examination or vital signs findings.",
+      "min" : 1,
+      "max" : "1",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code" : "therapy"
+        }]
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:therapy.coding",
+      "path" : "Observation.category.coding",
+      "min" : 1,
       "mustSupport" : true
     },
     {

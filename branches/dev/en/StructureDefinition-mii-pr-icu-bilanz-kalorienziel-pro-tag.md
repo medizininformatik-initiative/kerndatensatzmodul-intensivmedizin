@@ -8,7 +8,7 @@ The quantity is energy per 24 hours (`kcal/(24.h)`), without body-weight normali
 
 `effectiveDateTime` identifies when the target applies; `effectivePeriod` gives its validity interval, with start and end required. The same daily target may apply across several days. `issued` records when this observation was made available. `basedOn` may reference a nutrition order or care plan, and `derivedFrom` may reference the underlying energy-requirement assessment. This Observation documents the target; it does not replace a prescription or a care-plan Goal.
 
-Category remains optional, without a fixed examination, vital-signs or therapy code. The profile is draft and experimental. Coding versions are mandatory where constrained, without fixing an edition or display.
+Category therapy is required, as for nutrition intake and energy requirement; additional categories are permitted. The profile is draft and experimental. Coding versions are mandatory where constrained, without fixing an edition or display.
 
 **Usages:**
 
@@ -39,7 +39,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
   "title" : "MII PR ICU Kalorienziel pro Tag",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-21T12:27:12+00:00",
+  "date" : "2026-12-21T14:23:47+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
@@ -117,13 +117,14 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
     {
       "id" : "Observation.category",
       "path" : "Observation.category",
-      "mustSupport" : true
-    },
-    {
-      "id" : "Observation.category.coding",
-      "path" : "Observation.category.coding",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "$this"
+        }],
+        "rules" : "open"
+      },
       "min" : 1,
-      "max" : "1",
       "mustSupport" : true
     },
     {
@@ -147,6 +148,28 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-bilanz
     {
       "id" : "Observation.category.coding.display",
       "path" : "Observation.category.coding.display",
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:therapy",
+      "path" : "Observation.category",
+      "sliceName" : "therapy",
+      "short" : "Therapy category",
+      "definition" : "HL7 observation category therapy. Nutrition intake, energy requirement and nutrition targets are observations of nutritional therapy, not physical examination or vital signs findings.",
+      "min" : 1,
+      "max" : "1",
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code" : "therapy"
+        }]
+      },
+      "mustSupport" : true
+    },
+    {
+      "id" : "Observation.category:therapy.coding",
+      "path" : "Observation.category.coding",
+      "min" : 1,
       "mustSupport" : true
     },
     {
