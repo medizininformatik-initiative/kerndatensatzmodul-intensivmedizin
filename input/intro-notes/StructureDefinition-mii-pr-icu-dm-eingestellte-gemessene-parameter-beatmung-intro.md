@@ -5,9 +5,9 @@
 
 **Recommendation:** For measured as well as set values we can distinguish two cases (see also the page [Description of module](index.html)):
 
-1. The device that recorded the measured value / on which a value was set is **known** and is to be modelled.
+1. The device that recorded the measured value / on which a value was set is **known** and is to be modeled.
 
-2. The device is **not known and cannot be modelled**, or the device is **known but cannot/should not be modelled**.
+2. The device is **not known and cannot be modeled**, or the device is **known but cannot/should not be modeled**.
 
 The information whether a value is measured or set is carried by the DeviceMetric; the information which device was involved is carried by a Device resource referenced from the DeviceMetric. For the two cases above we propose the following:
 

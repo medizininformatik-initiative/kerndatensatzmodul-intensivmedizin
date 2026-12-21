@@ -14,12 +14,12 @@ Description: "Reusable categorical clinical assessment with explicit question, p
 * identifier MS
 * status MS
 * category MS
-* category ^definition = "General category of the observation. Specialisations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery."
+* category ^definition = "General category of the observation. Specializations may require a category when it matches their clinical scope; assessing a contraindication does not assert treatment delivery."
 * category.coding MS
 
 * code MS
 * code from MII_VS_ICU_Code_Klinische_Beurteilung (extensible)
-* code ^definition = "Identifies the clinical assessment question. Where an intervention is being assessed, the question must identify that intervention. Specialised profiles define appropriate codes and result value sets."
+* code ^definition = "Identifies the clinical assessment question. Where an intervention is being assessed, the question must identify that intervention. Specialized profiles define appropriate codes and result value sets."
 * code.coding 1.. MS
 * code.coding.system 1..1 MS
 * code.coding.code 1..1 MS

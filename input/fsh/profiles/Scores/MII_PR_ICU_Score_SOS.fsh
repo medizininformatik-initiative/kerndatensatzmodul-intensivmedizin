@@ -2,7 +2,7 @@ Profile: MII_PR_ICU_Score_SOS
 Parent: MII_PR_ICU_Score
 Id: mii-pr-icu-score-sos
 Title: "MII PR ICU Score SOS"
-Description: "Früherkennung von Entzugssymptomen bei kritisch kranken Kindern auf der Intensivstation mittels Sophia Observation withdrawal Symptoms-scale. Der Scope dieses Profils liegt auf dem Assessment der Entzugssymptomatik, für das Delir ist das Profil MII_PR_ICU_Score_SOS_PD zu verwenden. Abgebildet wird nur der Gesamtwert des Entzugsscores."
+Description: "Early detection of withdrawal symptoms in critically ill children in intensive care using the Sophia Observation withdrawal Symptoms-scale. This profile covers assessment of withdrawal symptoms; use MII_PR_ICU_Score_SOS_PD for delirium. Only the total withdrawal score is represented."
 * insert PR_CS_VS_Version
 * insert Publisher
 * component 0..0

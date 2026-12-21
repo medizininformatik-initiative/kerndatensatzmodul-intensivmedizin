@@ -2,8 +2,7 @@ Profile: MII_PR_ICU_Score_Numerische_Ratingskala
 Parent: MII_PR_ICU_Score
 Id: mii-pr-icu-score-numerische-ratingskala
 Title: "MII PR ICU Score Numerische Ratingskala"
-Description: """Erfassung der globalen Schmerzintensitaet mittels Numerischer Ratingskala (NRS) von 0 bis 10.
-0 = kein Schmerz, 10 = staerkster vorstellbarer Schmerz. Der Score wird als ganzzahliger Wert dokumentiert."""
+Description: "Assessment of overall pain intensity using the Numeric Rating Scale (NRS) from 0 to 10. 0 means no pain; 10 means the worst imaginable pain. The score is recorded as an integer."
 
 * insert PR_CS_VS_Version
 * insert Publisher
