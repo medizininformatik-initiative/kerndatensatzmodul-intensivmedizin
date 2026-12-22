@@ -4,7 +4,7 @@ All changes are listed here.
 
 ## Changes in 2027.0.0
 
-- `chore` Upgrade the Basis dependency from 2027.0.0-ballot to the final 2027.0.0 release and review the full Publisher QA delta against the existing baseline. Preserve ICU clinical codes and profile constraints. (Issue [#239](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/239)).
+- `chore` Upgrade the Basis dependency from 2027.0.0-ballot to the final 2027.0.0 release and review the full Publisher QA delta against the existing baseline. Preserve ICU clinical codes and profile constraints. ([#239](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/239); PR [#240](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/240)).
 
 - `feat` Add an active, non-experimental ECMO sweep-gas oxygen fraction setting profile with LOINC 101864-7, percent values from 0 to 100, a JSON example and regression coverage. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36); PR [#226](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/226)).
 
