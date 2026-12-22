@@ -11,10 +11,28 @@ Basis already installs these through its ZTS action. See
 and the [successful final main build](https://github.com/medizininformatik-initiative/kerndatensatz-basis/actions/runs/49569920026).
 
 The ICU workflows use the shared module-template ZTS action, pinned to the same
-commit already used by the reusable Java/.NET validation bridges. They pass both
-transitive package coordinates explicitly; SUSHI only lists Basis directly.
+commit already used by the reusable Java/.NET validation bridges. Current-source
+builds pass both transitive package coordinates explicitly; SUSHI lists Basis directly.
 The action runs before package consumers and after cache seeding. Both validation
 callers pass the existing ZTS inputs; the hash-pinned bridges are not modified.
+
+## Historical publication source
+
+`go-publish.yml` runs automation from its own checkout but builds the separately
+checked-out release tag under `source/`. Its Basis-owned ZTS package list is
+therefore selected by `scripts/select-basis-zts-packages.mjs` from that source's
+dependency map and the exact Basis package manifest. Cached metadata is checked
+for name/version; an uncached manifest comes from the same immutable public
+package coordinate required by the source. Missing or mismatched metadata fails
+the selection rather than silently skipping required terminology packages.
+
+For example, Basis 2027.0.0-ballot does not declare these two packages: the ZTS
+step is skipped for that source, even if the global `ZTS_PACKAGES` variable lists
+them for current dev. A final Basis release installs exactly its declared versions.
+Direct source requirements for these package names are retained. The selector
+does not guess needs from a version-name cutoff. Other operator-configured extra
+packages remain explicit overrides; keep them appropriate for the release being built.
+The accepted-conditions variable is not changed by selection.
 
 ## Required repository or organization configuration
 

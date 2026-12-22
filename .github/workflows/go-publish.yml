@@ -475,6 +475,7 @@ jobs:
             automation/scripts/fix-publication-history-links.test.mjs \
             automation/scripts/install-history-template.test.mjs \
             automation/scripts/merge-publication-webroot.test.mjs \
+            automation/scripts/select-basis-zts-packages.test.mjs \
             automation/scripts/verify-preview-preservation.test.mjs
           python3 automation/scripts/terminology-publication.test.py
 
@@ -646,16 +647,28 @@ jobs:
           rm -rf .fhir-package-store
           ls ~/.fhir/packages | head -20
 
-      # Renders the ISiK-hosted ICU profiles into source/input/includes/extern-*
-      # (same step as ig-publisher.yml; HTML only, nothing enters the package).
+      - name: Select Basis ZTS packages from the tagged source
+        id: release_zts
+        shell: bash
+        env:
+          ZTS_PACKAGES: ${{ vars.ZTS_PACKAGES }}
+        run: |
+          set -euo pipefail
+          yq -o=json '.dependencies // {}' source/sushi-config.yaml > "${RUNNER_TEMP}/release-dependencies.json"
+          node automation/scripts/select-basis-zts-packages.mjs \
+            --dependencies-json "${RUNNER_TEMP}/release-dependencies.json" \
+            --output "${GITHUB_OUTPUT}"
+
       - name: Install transitive Basis terminology packages from BfArM ZTS
+        if: ${{ steps.release_zts.outputs.packages != '' }}
         uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c
         with:
           sushi-config: source/sushi-config.yaml
           accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
-          packages: >-
-            kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0,${{ vars.ZTS_PACKAGES }}
+          packages: ${{ steps.release_zts.outputs.packages }}
 
+      # Renders the ISiK-hosted ICU profiles into source/input/includes/extern-*
+      # (same step as ig-publisher.yml; HTML only, nothing enters the package).
       - name: Render the ISiK-hosted profiles (external profiles)
         uses: Gefyra/ig-external-profiles-action@2e978a88629ab199d4ed2d1f824f53bf051d622a # v1.3.0
         with:
