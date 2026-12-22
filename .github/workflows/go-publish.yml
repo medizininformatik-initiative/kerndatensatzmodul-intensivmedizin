@@ -648,6 +648,14 @@ jobs:
 
       # Renders the ISiK-hosted ICU profiles into source/input/includes/extern-*
       # (same step as ig-publisher.yml; HTML only, nothing enters the package).
+      - name: Install transitive Basis terminology packages from BfArM ZTS
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c
+        with:
+          sushi-config: source/sushi-config.yaml
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: >-
+            kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0,${{ vars.ZTS_PACKAGES }}
+
       - name: Render the ISiK-hosted profiles (external profiles)
         uses: Gefyra/ig-external-profiles-action@2e978a88629ab199d4ed2d1f824f53bf051d622a # v1.3.0
         with:

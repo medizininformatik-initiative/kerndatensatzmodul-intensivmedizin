@@ -95,6 +95,13 @@ jobs:
         run: |
           mkdir -p "${HOME}/.fhir/packages"
           cp -r .fhir-package-store/packages/. "${HOME}/.fhir/packages/"
+      - name: Install transitive Basis terminology packages from BfArM ZTS
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: >-
+            kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0,${{ vars.ZTS_PACKAGES }}
+
       - name: Compile current FSH
         run: |
           sushi_version=$(sed -n 's/^  SUSHI_VERSION: "\([^"]*\)"/\1/p' .github/workflows/ig-publisher.yml)
@@ -157,6 +164,9 @@ jobs:
       ref: ${{ github.event.pull_request.head.ref || github.ref }}
       # Pinned SUSHI (fixed versions); overridable via the repo variable.
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.21.1' }}
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+      ZTS_PACKAGES: >-
+        kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0,${{ vars.ZTS_PACKAGES }}
     secrets: inherit
 
   # The upstream Java-validation workflow has NO terminology fallback: it
@@ -202,6 +212,9 @@ jobs:
       # differential-only ISiK base profiles no longer break SUSHI. Same
       # pinned SUSHI as the .NET job above; overridable via the repo variable.
       SUSHI_VERSION: ${{ vars.SUSHI_VERSION || '3.21.1' }}
+      ZTS_ACCEPTED_DOWNLOAD_CONDITIONS: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+      ZTS_PACKAGES: >-
+        kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0,${{ vars.ZTS_PACKAGES }}
       # Pinned Java validator (fixed versions); mirrors the reusable workflow's
       # own default at the pinned SHA. Overridable via the repo variable.
       JAVA_VALIDATOR_VERSION: ${{ vars.JAVA_VALIDATOR_VERSION || '6.10.4' }}

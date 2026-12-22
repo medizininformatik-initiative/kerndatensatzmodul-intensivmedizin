@@ -263,6 +263,13 @@ jobs:
         shell: bash
         run: python3 scripts/strip-drafts.py
 
+      - name: Install transitive Basis terminology packages from BfArM ZTS
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c
+        with:
+          accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
+          packages: >-
+            kbv.all.terminology.allergyintolerance#1.0.0,bfarm.terminologien.icdo3#2019.0.0,${{ vars.ZTS_PACKAGES }}
+
       - name: SUSHI compile and decide build mode
         id: build
         shell: bash
