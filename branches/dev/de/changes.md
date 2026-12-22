@@ -8,6 +8,7 @@ Alle Änderungen sind hier gelistet.
 
 ### Änderungen in 2027.0.0
 
+* `chore` Die Basis-Abhängigkeit von 2027.0.0-ballot auf die finale Version 2027.0.0 aktualisieren und die vollständige Publisher-QA gegen den bisherigen Stand vergleichen. Die eigenen ICU-Profildefinitionen und fachlichen Codes bleiben unverändert; geerbte Basis-Regeln folgen dem neuen Release. Bei historischen Veröffentlichungen die Basis-eigenen ZTS-Pakete aus dem getaggten Quellstand bestimmen. ([#239](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/239); PR [#240](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/240)).
 * `feat` Aktives, nicht experimentelles Profil für die eingestellte Sauerstofffraktion im ECMO-Sweep-Gas mit LOINC 101864-7, Prozentwerten von 0 bis 100, JSON-Beispiel und Regressionstests ergänzen. ([#36](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/issues/36); PR [#226](https://github.com/medizininformatik-initiative/kerndatensatzmodul-intensivmedizin/pull/226)).
 
 Erste formale Publikation dieses Moduls über den HL7 IG Publisher, auf Basis des MII-KDS-Modul-Templates. Dieser Abschnitt listet alle Änderungen seit 2026.0.x, einschließlich derer aus den Ballot-Releases 2027.0.0-ballot; jeder Eintrag verlinkt die zugehörigen Pull Requests.

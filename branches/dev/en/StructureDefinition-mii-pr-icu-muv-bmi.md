@@ -30,7 +30,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-muv-bm
   "name" : "MII_PR_ICU_MUV_BMI",
   "title" : "MII PR ICU MUV Body Mass Index",
   "status" : "draft",
-  "date" : "2026-12-21T23:28:57+00:00",
+  "date" : "2026-12-22T20:37:30+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
