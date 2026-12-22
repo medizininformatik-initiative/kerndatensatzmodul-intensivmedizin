@@ -255,8 +255,8 @@ dependencies:
   # medizininformatik-initiative/fhir-package-store (cache-store-Branch, CI-Priming-Step
   # in .github/workflows/ig-publisher.yml). Lokal: siehe README, Abschnitt Build.
   de.gematik.isik: 6.0.0
-  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0-ballot
-  # MII cross-module meta package (kerndatensatz-basis 2027.0.0-ballot pins the same).
+  de.medizininformatikinitiative.kerndatensatz.base: 2027.0.0
+  # MII cross-module meta package (final Basis 2027.0.0 pins the same).
   de.medizininformatikinitiative.kerndatensatz.meta: 2027.0.0
   # R5→R4 cross-version extensions (kerndatensatz-basis pins the same 0.1.0).
   # basis needs it for R5 extensions — for example Encounter.plannedStartDate;
@@ -264,7 +264,7 @@ dependencies:
   hl7.fhir.uv.xver-r5.r4: 0.1.0
   # Canonical Resource Management Infrastructure — required by the CRMI
   # profiles claimed under meta.profile above (kerndatensatz-basis pins the
-  # same 2.0.0).
+  # same 3.0.0-ballot).
   hl7.fhir.uv.crmi: 3.0.0-ballot
   # HL7 Terminology (THO) — pinned DIRECTLY on purpose. The IG Publisher's
   # auto-add guard reads only THIS IG's own dependsOn (PublisherIGLoader,
