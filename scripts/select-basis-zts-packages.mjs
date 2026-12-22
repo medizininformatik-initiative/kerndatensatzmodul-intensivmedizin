@@ -25,8 +25,7 @@ function validateManifest(manifest, version) {
   if (manifest.name !== BASIS || manifest.version !== version) {
     throw new Error(`Basis manifest does not match ${BASIS}#${version}`);
   }
-  if (manifest.dependencies != null &&
-      (typeof manifest.dependencies !== "object" || Array.isArray(manifest.dependencies))) {
+  if (!manifest.dependencies || typeof manifest.dependencies !== "object" || Array.isArray(manifest.dependencies)) {
     throw new Error("Invalid Basis dependency map");
   }
   return manifest;

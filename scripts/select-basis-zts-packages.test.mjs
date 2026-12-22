@@ -39,6 +39,8 @@ test("unknown, malformed and mismatched dependencies fail closed rather than ski
   await assert.rejects(selectPackages({ [BASIS]: "latest" }), /fixed package version/);
   await assert.rejects(selectPackages({ [BASIS]: "2027.0.0" }, "", async () => { throw new Error("Registry unavailable"); }), /Registry unavailable/);
   await assert.rejects(selectPackages({ [BASIS]: "2027.0.0" }, "", async () => manifest("2026.0.0")), /does not match/);
+  await assert.rejects(selectPackages({ [BASIS]: "2027.0.0" }, "", async () => ({ name: BASIS, version: "2027.0.0" })), /Invalid Basis dependency map/);
+  await assert.rejects(selectPackages({ [BASIS]: "2027.0.0" }, "", async () => manifest("2027.0.0", [])), /Invalid Basis dependency map/);
   await assert.rejects(selectPackages({}, "other#latest"), /Invalid extra/);
 });
 
