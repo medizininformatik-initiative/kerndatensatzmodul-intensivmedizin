@@ -3,17 +3,17 @@
   "skills": {
     "fhir-ig-analysis": {
       "source": "forschungsgruppe-digital-health/agent-skills",
-      "ref": "v0.15.1",
+      "ref": "v0.25.0",
       "sourceType": "github",
       "skillPath": "skills/fhir-ig-analysis/SKILL.md",
-      "computedHash": "dfe4d856fb0f372f0eae4484d2797b1517668eadc9aa11013ec865b6a13e2526"
+      "computedHash": "b49ddf4e84dd68a4fe96c624c0713776a9885cb2565f46d770b1895501434018"
     },
     "fhir-ig-translation": {
       "source": "forschungsgruppe-digital-health/agent-skills",
-      "ref": "v0.15.1",
+      "ref": "v0.25.0",
       "sourceType": "github",
       "skillPath": "skills/fhir-ig-translation/SKILL.md",
-      "computedHash": "960687970646b3dff67ca0ef113de99e84b4e438d54a8ca7eab38caf6c7ba955"
+      "computedHash": "ec50ddc5d55abf3b839ae849d1e4b84458042b4852f21df4951149f518e22a7e"
     }
   }
 }
