@@ -81,7 +81,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ inputs.ref }}
 
@@ -91,7 +91,7 @@ jobs:
       # No-op without ZTS-only dependencies.
       # See docs/workflows.md § FHIR packages from the BfArM ZTS (#55).
       - name: Install ZTS-only FHIR packages
-        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c # mii-kds-module-template dev @ 2026-11-13 (#56)
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@24fb6aeb5fddf946405ec79d662286adc3ec95cc # mii-kds-module-template dev @ 2026-11-13 (#56)
         with:
           accepted-download-conditions: ${{ inputs.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
           packages: ${{ inputs.ZTS_PACKAGES }}
@@ -103,13 +103,13 @@ jobs:
       # steps and pin as ci_java_validation.yml.
       - name: Install dependencies and generate snapshots (sushi-config.yaml)
         if: ${{ inputs.SNAPSHOT_DEPENDENCIES && hashFiles('sushi-config.yaml') != '' }}
-        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
+        uses: Gefyra/fhir-pkg-tool@9ca059549c231632f39840981d0dea5b44206aa3 # v0.5.1
         with:
           sushi-deps-file: sushi-config.yaml
 
       - name: Install dependencies and generate snapshots (package.json fallback)
         if: ${{ inputs.SNAPSHOT_DEPENDENCIES && hashFiles('sushi-config.yaml') == '' && hashFiles('package.json') != '' }}
-        uses: Gefyra/fhir-pkg-tool@7673ac0d19369660af993cd324d840b312708ffc # v0.5.0
+        uses: Gefyra/fhir-pkg-tool@9ca059549c231632f39840981d0dea5b44206aa3 # v0.5.1
         with:
           package-json-file: package.json
 
@@ -117,7 +117,7 @@ jobs:
       # via an unauthenticated API call. Keep all validation steps unchanged.
       # Remove this bridge when the shared workflow pins a fixed yq release.
       - name: Checkout pinned Firely action
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: FirelyTeam/firely-terminal-pipeline
           ref: c9989e48fd369fe07e328f65d706cbc73acbb39d # v0.8.25
@@ -162,7 +162,7 @@ jobs:
 
       - name: Add & Commit
         if: ${{ github.event_name == 'pull_request' && inputs.COMMIT_GENERATED }}
-        uses: EndBug/add-and-commit@a94899bca583c204427a224a7af87c02f9b325d5 # v9.1.4
+        uses: EndBug/add-and-commit@cc9c08ba6c8df3b93a8f2db63e89b98368ae2ae8 # v11.1.1
         with:
           committer_name: GitHub Actions Bot
           committer_email: ActionBot@github.com
