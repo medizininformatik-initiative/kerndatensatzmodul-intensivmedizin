@@ -21,6 +21,10 @@ also bound to the UTF-8 source bytes with checkout line endings normalized to LF
 normalized; codes, values, terminology editions and profile constraints are not.
 No advisor.json changes, success fabrication or weakening of ISiK profiles.
 
+The baseline is only valid for builds against SU-TermServ. Builds without the client
+certificate (Dependabot and fork pull requests) fall back to tx.fhir.org and skip the
+gate with a notice. Push a maintainer commit to the branch to run it there.
+
 ## Baseline maintenance
 
 The reviewed dev reference is build 50799600703 at commit 5a1eb3c3,
