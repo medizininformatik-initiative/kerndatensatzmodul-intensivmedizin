@@ -79,7 +79,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-b
   "title" : "MII PR ICU Bilanz Einfuhr Kohlenhydrate",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-23T23:07:31+00:00",
+  "date" : "2026-12-29T11:56:01+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

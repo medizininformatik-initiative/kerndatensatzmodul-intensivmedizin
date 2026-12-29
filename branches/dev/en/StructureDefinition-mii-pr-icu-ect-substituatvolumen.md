@@ -32,7 +32,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-icu-ect-su
   "name" : "MII_PR_ICU_ECT_Substituatvolumen",
   "title" : "MII PR ICU Substituatvolumen",
   "status" : "active",
-  "date" : "2026-12-23T23:07:31+00:00",
+  "date" : "2026-12-29T11:56:01+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",

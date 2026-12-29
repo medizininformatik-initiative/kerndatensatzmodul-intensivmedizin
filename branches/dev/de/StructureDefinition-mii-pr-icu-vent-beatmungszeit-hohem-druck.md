@@ -72,7 +72,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-icu-v
   "name" : "MII_PR_ICU_VENT_Beatmungszeit_Hohem_Druck",
   "title" : "MII PR ICU Beatmungszeit Hohem Druck",
   "status" : "active",
-  "date" : "2026-12-23T23:07:31+00:00",
+  "date" : "2026-12-29T11:56:01+00:00",
   "publisher" : "Medizininformatik Initiative",
   "contact" : [{
     "name" : "Medizininformatik Initiative",
