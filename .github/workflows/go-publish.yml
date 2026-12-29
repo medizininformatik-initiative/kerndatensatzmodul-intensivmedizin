@@ -661,7 +661,7 @@ jobs:
 
       - name: Install transitive Basis terminology packages from BfArM ZTS
         if: ${{ steps.release_zts.outputs.packages != '' }}
-        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@93f99070b4c5bd4fcb438a368038b0e6eb94049c
+        uses: medizininformatik-initiative/mii-kds-module-template/.github/actions/zts-packages@24fb6aeb5fddf946405ec79d662286adc3ec95cc
         with:
           sushi-config: source/sushi-config.yaml
           accepted-download-conditions: ${{ vars.ZTS_ACCEPTED_DOWNLOAD_CONDITIONS }}
