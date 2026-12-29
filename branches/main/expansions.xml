@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="2234714b-afa7-4754-adc5-6c72d88f5714"/>
+  <id value="ededd728-282d-4f74-8747-01ec7c247cae"/>
   <meta>
-    <lastUpdated value="2026-11-13T10:22:54.044+00:00"/>
+    <lastUpdated value="2026-12-29T11:53:48.507+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -19,7 +19,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -96,8 +96,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4f10b7df-a768-4a32-b1a4-c75f464ae9d1"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:a31b4899-3154-4b60-bbbc-eb723531977d"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -131,6 +132,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="89187006"/>
@@ -158,7 +171,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -235,8 +248,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4f10b7df-a768-4a32-b1a4-c75f464ae9d1"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:a31b4899-3154-4b60-bbbc-eb723531977d"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -270,6 +284,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="89187006"/>
@@ -297,7 +323,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -374,8 +400,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:dc482ca2-7f14-4971-96b6-ea05d18d16cb"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:d14ecdce-ddf5-4b4d-ac09-7213bd3fb01c"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -409,6 +436,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="89187006"/>
@@ -434,7 +473,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 6 concepts.</p>
+            <p>This value set contains 6 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -591,8 +630,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:861baecf-a3aa-4e33-8313-9b6c95cbfb06"/>
-          <timestamp value="2026-11-13T10:31:23+00:00"/>
+          <identifier value="urn:uuid:a81473d3-2431-4f18-bea8-0b05b6800dc4"/>
+          <timestamp value="2026-12-29T12:01:24+00:00"/>
+          <total value="6"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -625,6 +665,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -673,7 +725,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 6 concepts.</p>
+            <p>This value set contains 6 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -830,8 +882,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:861baecf-a3aa-4e33-8313-9b6c95cbfb06"/>
-          <timestamp value="2026-11-13T10:31:23+00:00"/>
+          <identifier value="urn:uuid:a81473d3-2431-4f18-bea8-0b05b6800dc4"/>
+          <timestamp value="2026-12-29T12:01:24+00:00"/>
+          <total value="6"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -864,6 +917,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -912,7 +977,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 6 concepts.</p>
+            <p>This value set contains 6 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -1069,8 +1134,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:84cf687b-4cfa-4a70-a58f-8f1f7f2305df"/>
-          <timestamp value="2026-11-13T10:31:23+00:00"/>
+          <identifier value="urn:uuid:b1bcd0b8-4db5-481d-bf13-e912439cc019"/>
+          <timestamp value="2026-12-29T12:01:24+00:00"/>
+          <total value="6"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -1103,6 +1169,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -1145,7 +1223,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -1202,8 +1280,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c561121e-829d-437d-846a-1a5a04611e63"/>
-          <timestamp value="2026-11-13T10:30:45+00:00"/>
+          <identifier value="urn:uuid:7415de16-fed1-40d2-9a8f-98d052a3c26f"/>
+          <timestamp value="2026-12-29T12:00:45+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -1237,6 +1316,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="87612001"/>
@@ -1259,7 +1350,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -1316,8 +1407,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c561121e-829d-437d-846a-1a5a04611e63"/>
-          <timestamp value="2026-11-13T10:30:45+00:00"/>
+          <identifier value="urn:uuid:7415de16-fed1-40d2-9a8f-98d052a3c26f"/>
+          <timestamp value="2026-12-29T12:00:45+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -1351,6 +1443,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="87612001"/>
@@ -1373,7 +1477,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -1430,8 +1534,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7f148e21-e735-49ae-86e0-1cf5e4f34ced"/>
-          <timestamp value="2026-11-13T10:30:46+00:00"/>
+          <identifier value="urn:uuid:00664c24-24d2-4dc2-9dd9-b4115f871ff1"/>
+          <timestamp value="2026-12-29T12:00:46+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -1465,6 +1570,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="87612001"/>
@@ -1486,7 +1603,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 33 concepts.</p>
+            <p>This value set contains 33 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -2183,8 +2300,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:fa4435fd-ec97-44fd-93e2-916796cbec06"/>
-          <timestamp value="2026-11-13T10:31:23+00:00"/>
+          <identifier value="urn:uuid:3dedfb41-e90d-4d3b-bffa-40b5542b0dde"/>
+          <timestamp value="2026-12-29T12:01:24+00:00"/>
+          <total value="33"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -2217,6 +2335,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -2400,7 +2530,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 33 concepts.</p>
+            <p>This value set contains 33 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -3097,8 +3227,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:fa4435fd-ec97-44fd-93e2-916796cbec06"/>
-          <timestamp value="2026-11-13T10:31:23+00:00"/>
+          <identifier value="urn:uuid:3dedfb41-e90d-4d3b-bffa-40b5542b0dde"/>
+          <timestamp value="2026-12-29T12:01:24+00:00"/>
+          <total value="33"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -3131,6 +3262,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -3314,7 +3457,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 33 concepts.</p>
+            <p>This value set contains 33 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -4011,8 +4154,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f50fc400-2629-4458-93be-be9c5b4e48af"/>
-          <timestamp value="2026-11-13T10:31:24+00:00"/>
+          <identifier value="urn:uuid:30ba890f-df84-4ad2-ad63-afc04eb07955"/>
+          <timestamp value="2026-12-29T12:01:25+00:00"/>
+          <total value="33"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -4045,6 +4189,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -4195,7 +4351,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -4263,7 +4419,7 @@
         <title value="MII VS ICU CAM-ICU Result"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4272,8 +4428,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a2f0b8ea-1db9-48e9-9319-6da186d2a743"/>
-          <timestamp value="2026-11-13T10:31:24+00:00"/>
+          <identifier value="urn:uuid:c9808a8a-6424-4b87-af4e-bfaaa26b38b9"/>
+          <timestamp value="2026-12-29T12:01:25+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -4307,6 +4464,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="10828004"/>
@@ -4334,7 +4503,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -4402,7 +4571,7 @@
         <title value="MII VS ICU CAM-ICU Result"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4411,8 +4580,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a2f0b8ea-1db9-48e9-9319-6da186d2a743"/>
-          <timestamp value="2026-11-13T10:31:24+00:00"/>
+          <identifier value="urn:uuid:c9808a8a-6424-4b87-af4e-bfaaa26b38b9"/>
+          <timestamp value="2026-12-29T12:01:25+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -4446,6 +4616,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="10828004"/>
@@ -4473,7 +4655,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -4541,7 +4723,7 @@
         <title value="MII VS ICU CAM-ICU Result"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -4550,8 +4732,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bad82d93-3c46-4798-b23a-566b36625a0c"/>
-          <timestamp value="2026-11-13T10:31:24+00:00"/>
+          <identifier value="urn:uuid:3a583341-54fb-45bd-91ff-36a16a60a41b"/>
+          <timestamp value="2026-12-29T12:01:25+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -4584,6 +4767,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -4714,8 +4909,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:fc9ea128-f823-4cbc-a6e4-44ee31942f99"/>
-          <timestamp value="2026-11-13T10:30:35+00:00"/>
+          <identifier value="urn:uuid:e7b43964-050c-4192-bd9f-1848e6b69b8e"/>
+          <timestamp value="2026-12-29T12:00:33+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -4878,8 +5073,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:fc9ea128-f823-4cbc-a6e4-44ee31942f99"/>
-          <timestamp value="2026-11-13T10:30:35+00:00"/>
+          <identifier value="urn:uuid:e7b43964-050c-4192-bd9f-1848e6b69b8e"/>
+          <timestamp value="2026-12-29T12:00:33+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -5042,8 +5237,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ca764080-5a5b-4fa0-a9da-db175085d422"/>
-          <timestamp value="2026-11-13T10:30:36+00:00"/>
+          <identifier value="urn:uuid:e5c2493d-dece-43d2-816d-0d053737a867"/>
+          <timestamp value="2026-12-29T12:00:34+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -5099,7 +5294,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -5176,8 +5371,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7f6012d0-a64e-4b17-80ff-6b19c1391518"/>
-          <timestamp value="2026-11-13T10:31:05+00:00"/>
+          <identifier value="urn:uuid:ca71f949-6c57-4cc4-840d-0aef8e98510e"/>
+          <timestamp value="2026-12-29T12:01:05+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -5211,6 +5407,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="40617009"/>
@@ -5238,7 +5446,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -5315,8 +5523,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7f6012d0-a64e-4b17-80ff-6b19c1391518"/>
-          <timestamp value="2026-11-13T10:31:05+00:00"/>
+          <identifier value="urn:uuid:ca71f949-6c57-4cc4-840d-0aef8e98510e"/>
+          <timestamp value="2026-12-29T12:01:05+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -5350,6 +5559,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="40617009"/>
@@ -5377,7 +5598,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -5454,8 +5675,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6cf82754-5843-465d-b9ac-4854624a6d9b"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:88fde4fb-51a4-448f-a8c2-b4a2dbf32f5b"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -5489,6 +5711,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="40617009"/>
@@ -5514,7 +5748,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 50 concepts.</p>
+            <p>This value set contains 50 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -6551,8 +6785,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:19117b10-218c-4928-9828-a71219b8ad3a"/>
-          <timestamp value="2026-11-13T10:31:24+00:00"/>
+          <identifier value="urn:uuid:2e6da435-d778-451b-a51a-6c57a70635bf"/>
+          <timestamp value="2026-12-29T12:01:25+00:00"/>
+          <total value="50"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -6585,6 +6820,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -6853,7 +7100,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 50 concepts.</p>
+            <p>This value set contains 50 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -7890,8 +8137,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:19117b10-218c-4928-9828-a71219b8ad3a"/>
-          <timestamp value="2026-11-13T10:31:24+00:00"/>
+          <identifier value="urn:uuid:2e6da435-d778-451b-a51a-6c57a70635bf"/>
+          <timestamp value="2026-12-29T12:01:25+00:00"/>
+          <total value="50"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -7924,6 +8172,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -8192,7 +8452,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 50 concepts.</p>
+            <p>This value set contains 50 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -9229,8 +9489,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:51c6b237-bdf9-4645-8aa1-5f3431df9f1d"/>
-          <timestamp value="2026-11-13T10:31:25+00:00"/>
+          <identifier value="urn:uuid:bf8f2ae2-8e87-4f02-afb0-e8f2ad292187"/>
+          <timestamp value="2026-12-29T12:01:26+00:00"/>
+          <total value="50"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -9263,6 +9524,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -10364,8 +10637,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9887ac02-39a9-4319-86b6-f57800f7f567"/>
-          <timestamp value="2026-11-13T10:31:25+00:00"/>
+          <identifier value="urn:uuid:7e65ffc2-6e4b-4caf-981f-42f9f4b001dc"/>
+          <timestamp value="2026-12-29T12:01:26+00:00"/>
           <total value="47"/>
           <offset value="0"/>
           <parameter>
@@ -10395,6 +10668,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -11531,8 +11820,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9887ac02-39a9-4319-86b6-f57800f7f567"/>
-          <timestamp value="2026-11-13T10:31:25+00:00"/>
+          <identifier value="urn:uuid:7e65ffc2-6e4b-4caf-981f-42f9f4b001dc"/>
+          <timestamp value="2026-12-29T12:01:26+00:00"/>
           <total value="47"/>
           <offset value="0"/>
           <parameter>
@@ -11562,6 +11851,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -12698,8 +13003,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9a9432b0-f0b3-46d3-924f-b7fb5f0de10e"/>
-          <timestamp value="2026-11-13T10:31:25+00:00"/>
+          <identifier value="urn:uuid:f64d6516-05f7-4288-b3ec-75e23118b2e3"/>
+          <timestamp value="2026-12-29T12:01:26+00:00"/>
           <total value="47"/>
           <offset value="0"/>
           <parameter>
@@ -12729,6 +13034,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -14052,8 +14373,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:491fcf9b-3684-49d2-948f-1ec6f796ed21"/>
-          <timestamp value="2026-11-13T10:31:25+00:00"/>
+          <identifier value="urn:uuid:2fbc53d6-ea10-424b-943c-be1c0265295f"/>
+          <timestamp value="2026-12-29T12:01:26+00:00"/>
           <total value="54"/>
           <offset value="0"/>
           <parameter>
@@ -14083,6 +14404,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -15488,8 +15825,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:491fcf9b-3684-49d2-948f-1ec6f796ed21"/>
-          <timestamp value="2026-11-13T10:31:25+00:00"/>
+          <identifier value="urn:uuid:2fbc53d6-ea10-424b-943c-be1c0265295f"/>
+          <timestamp value="2026-12-29T12:01:26+00:00"/>
           <total value="54"/>
           <offset value="0"/>
           <parameter>
@@ -15519,6 +15856,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -16924,8 +17277,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6ba78927-e3a5-42ce-8663-1dcbf10c6619"/>
-          <timestamp value="2026-11-13T10:31:26+00:00"/>
+          <identifier value="urn:uuid:f7374a1f-20e3-4fcb-8136-ee50d67001f0"/>
+          <timestamp value="2026-12-29T12:01:27+00:00"/>
           <total value="54"/>
           <offset value="0"/>
           <parameter>
@@ -16955,6 +17308,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -17189,7 +17558,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 41 concepts.</p>
+            <p>This value set contains 41 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -18046,8 +18415,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:04e590c2-56c2-4aa6-b1c3-aeab507e2371"/>
-          <timestamp value="2026-11-13T10:31:26+00:00"/>
+          <identifier value="urn:uuid:32cd9ff2-085d-4e0e-baf1-7c5c1e9f1132"/>
+          <timestamp value="2026-12-29T12:01:27+00:00"/>
+          <total value="41"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -18080,6 +18450,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -18303,7 +18685,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 41 concepts.</p>
+            <p>This value set contains 41 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -19160,8 +19542,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:04e590c2-56c2-4aa6-b1c3-aeab507e2371"/>
-          <timestamp value="2026-11-13T10:31:26+00:00"/>
+          <identifier value="urn:uuid:32cd9ff2-085d-4e0e-baf1-7c5c1e9f1132"/>
+          <timestamp value="2026-12-29T12:01:27+00:00"/>
+          <total value="41"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -19194,6 +19577,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -19417,7 +19812,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 41 concepts.</p>
+            <p>This value set contains 41 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -20274,8 +20669,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:e8b96bc2-1b29-4917-9502-4baacaa47eae"/>
-          <timestamp value="2026-11-13T10:31:26+00:00"/>
+          <identifier value="urn:uuid:3f83d686-af12-4d13-9593-15f7644547db"/>
+          <timestamp value="2026-12-29T12:01:27+00:00"/>
+          <total value="41"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -20308,6 +20704,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -20905,8 +21313,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2cd51796-cf41-4584-8873-e43b9827cfb8"/>
-          <timestamp value="2026-11-13T10:31:06+00:00"/>
+          <identifier value="urn:uuid:67acfe34-b969-45fc-8848-2c6178dc59eb"/>
+          <timestamp value="2026-12-29T12:01:06+00:00"/>
           <total value="21"/>
           <offset value="0"/>
           <parameter>
@@ -20936,6 +21344,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -21474,8 +21898,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:2cd51796-cf41-4584-8873-e43b9827cfb8"/>
-          <timestamp value="2026-11-13T10:31:06+00:00"/>
+          <identifier value="urn:uuid:67acfe34-b969-45fc-8848-2c6178dc59eb"/>
+          <timestamp value="2026-12-29T12:01:06+00:00"/>
           <total value="21"/>
           <offset value="0"/>
           <parameter>
@@ -21505,6 +21929,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -22043,8 +22483,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6073bf10-7733-45d8-a64a-a4328b8098c2"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:c026b97d-a48c-4172-9782-623f4df367b0"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
           <total value="21"/>
           <offset value="0"/>
           <parameter>
@@ -22074,6 +22514,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -22813,8 +23269,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f96ac65c-be0a-4d2a-94f0-bc38a2fb74ce"/>
-          <timestamp value="2026-11-13T10:31:06+00:00"/>
+          <identifier value="urn:uuid:f2c9ba86-baef-4229-85fe-e6187daded81"/>
+          <timestamp value="2026-12-29T12:01:06+00:00"/>
           <total value="30"/>
           <offset value="0"/>
           <parameter>
@@ -22844,6 +23300,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -23649,8 +24121,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f96ac65c-be0a-4d2a-94f0-bc38a2fb74ce"/>
-          <timestamp value="2026-11-13T10:31:06+00:00"/>
+          <identifier value="urn:uuid:f2c9ba86-baef-4229-85fe-e6187daded81"/>
+          <timestamp value="2026-12-29T12:01:06+00:00"/>
           <total value="30"/>
           <offset value="0"/>
           <parameter>
@@ -23680,6 +24152,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -24485,8 +24973,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6fc734f7-73a8-4728-97f3-69705e942670"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:0a0f8d05-f0a8-479b-b371-46277addac03"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
           <total value="30"/>
           <offset value="0"/>
           <parameter>
@@ -24516,6 +25004,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -24654,7 +25158,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 19 concepts.</p>
+            <p>This value set contains 19 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -25071,8 +25575,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3d6f55ea-63f9-4564-b608-1d91cd91c260"/>
-          <timestamp value="2026-11-13T10:31:06+00:00"/>
+          <identifier value="urn:uuid:95fcce76-5876-4677-acd5-e755ce821015"/>
+          <timestamp value="2026-12-29T12:01:06+00:00"/>
+          <total value="19"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -25105,6 +25610,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -25218,7 +25735,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 19 concepts.</p>
+            <p>This value set contains 19 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -25635,8 +26152,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3d6f55ea-63f9-4564-b608-1d91cd91c260"/>
-          <timestamp value="2026-11-13T10:31:06+00:00"/>
+          <identifier value="urn:uuid:95fcce76-5876-4677-acd5-e755ce821015"/>
+          <timestamp value="2026-12-29T12:01:06+00:00"/>
+          <total value="19"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -25669,6 +26187,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -25782,7 +26312,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 19 concepts.</p>
+            <p>This value set contains 19 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -26199,8 +26729,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:63f653ca-f9c1-4983-9597-8867e2b3459a"/>
-          <timestamp value="2026-11-13T10:31:07+00:00"/>
+          <identifier value="urn:uuid:517c21ac-6d1e-4f50-af4d-c48070f1cc51"/>
+          <timestamp value="2026-12-29T12:01:07+00:00"/>
+          <total value="19"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -26233,6 +26764,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -26382,8 +26925,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8975bb31-1c63-4237-b4be-3abc4dd39ed0"/>
-          <timestamp value="2026-11-13T10:31:26+00:00"/>
+          <identifier value="urn:uuid:abcb4b12-f93a-4f11-b9e9-4062b2635405"/>
+          <timestamp value="2026-12-29T12:01:27+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -26413,6 +26956,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -26491,8 +27050,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:8975bb31-1c63-4237-b4be-3abc4dd39ed0"/>
-          <timestamp value="2026-11-13T10:31:26+00:00"/>
+          <identifier value="urn:uuid:abcb4b12-f93a-4f11-b9e9-4062b2635405"/>
+          <timestamp value="2026-12-29T12:01:27+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -26522,6 +27081,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -26600,8 +27175,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:222222d4-58c3-4e79-979e-cff9f00eca3c"/>
-          <timestamp value="2026-11-13T10:31:27+00:00"/>
+          <identifier value="urn:uuid:934973bd-38d2-47fa-8809-2e1f844eae3e"/>
+          <timestamp value="2026-12-29T12:01:28+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -26631,6 +27206,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="urn:iso:std:iso:11073:10101|2024-12-05"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="urn:iso:std:iso:11073:10101"/>
@@ -26950,8 +27541,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3c3c60a7-7386-4f38-92e8-7320a90ef141"/>
-          <timestamp value="2026-11-13T10:31:27+00:00"/>
+          <identifier value="urn:uuid:09749bab-1791-4abb-a1ee-e751d5a3fcdc"/>
+          <timestamp value="2026-12-29T12:01:28+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -26981,6 +27572,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -27361,8 +27968,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:3c3c60a7-7386-4f38-92e8-7320a90ef141"/>
-          <timestamp value="2026-11-13T10:31:27+00:00"/>
+          <identifier value="urn:uuid:09749bab-1791-4abb-a1ee-e751d5a3fcdc"/>
+          <timestamp value="2026-12-29T12:01:28+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -27392,6 +27999,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -27772,8 +28395,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6ea191a6-1375-4a12-95ce-67975cdedc7b"/>
-          <timestamp value="2026-11-13T10:31:27+00:00"/>
+          <identifier value="urn:uuid:e681da27-e6ca-4960-a394-1ee6493144e3"/>
+          <timestamp value="2026-12-29T12:01:28+00:00"/>
           <total value="13"/>
           <offset value="0"/>
           <parameter>
@@ -27803,6 +28426,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -27873,7 +28512,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 20 concepts.</p>
+            <p>This value set contains 20 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -28310,8 +28949,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:10de5448-1d15-4461-9077-a1212803f34c"/>
-          <timestamp value="2026-11-13T10:31:27+00:00"/>
+          <identifier value="urn:uuid:473684f5-ec2c-4df5-9c89-b794eddb428d"/>
+          <timestamp value="2026-12-29T12:01:28+00:00"/>
+          <total value="20"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -28344,6 +28984,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -28462,7 +29114,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 20 concepts.</p>
+            <p>This value set contains 20 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -28899,8 +29551,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:10de5448-1d15-4461-9077-a1212803f34c"/>
-          <timestamp value="2026-11-13T10:31:27+00:00"/>
+          <identifier value="urn:uuid:473684f5-ec2c-4df5-9c89-b794eddb428d"/>
+          <timestamp value="2026-12-29T12:01:28+00:00"/>
+          <total value="20"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -28933,6 +29586,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -29051,7 +29716,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 20 concepts.</p>
+            <p>This value set contains 20 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -29488,8 +30153,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:7f225fac-df2d-4ff4-8c98-6458a7edfb19"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:926e3653-a24d-41fc-911a-98aa64515b72"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="20"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -29522,6 +30188,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -29652,8 +30330,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:054cdf99-9a5c-4612-9888-392137223329"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:e6b40da8-86f6-42fb-a010-99809d7116c8"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
           <total value="0"/>
           <offset value="0"/>
           <parameter>
@@ -29721,8 +30399,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:054cdf99-9a5c-4612-9888-392137223329"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:e6b40da8-86f6-42fb-a010-99809d7116c8"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
           <total value="0"/>
           <offset value="0"/>
           <parameter>
@@ -29790,8 +30468,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c50bc530-64f1-42c0-b34c-f45483b9ca05"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:14d3581b-abc7-43e3-84bb-d0b854f16b63"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
           <total value="0"/>
           <offset value="0"/>
           <parameter>
@@ -29904,8 +30582,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5801acc0-5fdd-4db2-a47b-1eaf6a756201"/>
-          <timestamp value="2026-11-13T10:30:51+00:00"/>
+          <identifier value="urn:uuid:1dcf8beb-204b-4dbd-ac60-efd7f351d2a2"/>
+          <timestamp value="2026-12-29T12:00:51+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -29935,6 +30613,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -30040,8 +30734,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:5801acc0-5fdd-4db2-a47b-1eaf6a756201"/>
-          <timestamp value="2026-11-13T10:30:51+00:00"/>
+          <identifier value="urn:uuid:1dcf8beb-204b-4dbd-ac60-efd7f351d2a2"/>
+          <timestamp value="2026-12-29T12:00:51+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -30071,6 +30765,22 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://loinc.org"/>
@@ -30176,8 +30886,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6edad7fe-f42a-4196-aff6-8a795190dff9"/>
-          <timestamp value="2026-11-13T10:30:53+00:00"/>
+          <identifier value="urn:uuid:3d1e69b5-32b8-4ebe-bb33-645c70e3fc2b"/>
+          <timestamp value="2026-12-29T12:00:52+00:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -30208,6 +30918,22 @@
             <name value="version"/>
             <valueUri value="http://loinc.org|2.83"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://loinc.org"/>
             <code value="83064-6"/>
@@ -30233,7 +30959,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 11 concepts.</p>
+            <p>This value set contains 11 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -30490,8 +31216,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6dcc7cd0-7b9b-4181-b3c2-068e50d6fe97"/>
-          <timestamp value="2026-11-13T10:30:51+00:00"/>
+          <identifier value="urn:uuid:362732de-b769-48c5-9c7b-44937da0cc12"/>
+          <timestamp value="2026-12-29T12:00:50+00:00"/>
+          <total value="11"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -30524,6 +31251,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -30597,7 +31336,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 11 concepts.</p>
+            <p>This value set contains 11 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -30854,8 +31593,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:6dcc7cd0-7b9b-4181-b3c2-068e50d6fe97"/>
-          <timestamp value="2026-11-13T10:30:51+00:00"/>
+          <identifier value="urn:uuid:362732de-b769-48c5-9c7b-44937da0cc12"/>
+          <timestamp value="2026-12-29T12:00:50+00:00"/>
+          <total value="11"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -30888,6 +31628,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -30961,7 +31713,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 11 concepts.</p>
+            <p>This value set contains 11 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -31218,8 +31970,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f1b28b7a-a0bd-4b6f-ac81-eec6a044c271"/>
-          <timestamp value="2026-11-13T10:30:53+00:00"/>
+          <identifier value="urn:uuid:4c1b0954-d5f3-4ec7-8a73-a2e0731b24e1"/>
+          <timestamp value="2026-12-29T12:00:52+00:00"/>
+          <total value="11"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -31252,6 +32005,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -31314,7 +32079,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 3 concepts.</p>
+            <p>This value set contains 3 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -31411,8 +32176,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a12f5676-7e79-4490-9fc1-dc6437f86425"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:d8490d64-6c2c-4bf6-8e17-00cb9d600cd0"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="3"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -31446,6 +32212,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="420335002"/>
@@ -31478,7 +32256,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 3 concepts.</p>
+            <p>This value set contains 3 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -31575,8 +32353,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:a12f5676-7e79-4490-9fc1-dc6437f86425"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:d8490d64-6c2c-4bf6-8e17-00cb9d600cd0"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="3"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -31610,6 +32389,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="420335002"/>
@@ -31642,7 +32433,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 3 concepts.</p>
+            <p>This value set contains 3 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -31739,8 +32530,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:745725b2-5aff-443f-9abb-04af9b884c98"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:ec55bcc7-ecd7-4c39-ab2f-dc131bd8880e"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="3"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -31774,6 +32566,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="420335002"/>
@@ -31803,7 +32607,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -31880,8 +32684,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4b5356c6-4f37-46f1-afae-a7c63214c4ab"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:4bc7c698-32c3-412a-a955-c9a627f3f71e"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -31915,6 +32720,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="301943000"/>
@@ -31942,7 +32759,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -32019,8 +32836,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4b5356c6-4f37-46f1-afae-a7c63214c4ab"/>
-          <timestamp value="2026-11-13T10:31:28+00:00"/>
+          <identifier value="urn:uuid:4bc7c698-32c3-412a-a955-c9a627f3f71e"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -32054,6 +32872,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="301943000"/>
@@ -32081,7 +32911,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -32158,8 +32988,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:ee30c3cb-e3e1-49b6-8819-aba964b8fe3c"/>
-          <timestamp value="2026-11-13T10:31:29+00:00"/>
+          <identifier value="urn:uuid:a7286cb7-ff96-4d2d-8600-cfae4178bfa8"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -32193,6 +33024,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="301943000"/>
@@ -32218,7 +33061,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 82 concepts.</p>
+            <p>This value set contains 82 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -33895,8 +34738,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:cf707238-d5d4-4e98-86dd-5134387d6d21"/>
-          <timestamp value="2026-11-13T10:31:29+00:00"/>
+          <identifier value="urn:uuid:26d4dfef-6e20-462d-885d-5fdfc9cc0b6d"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="82"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -33929,6 +34773,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -34357,7 +35213,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 82 concepts.</p>
+            <p>This value set contains 82 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -36034,8 +36890,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:cf707238-d5d4-4e98-86dd-5134387d6d21"/>
-          <timestamp value="2026-11-13T10:31:29+00:00"/>
+          <identifier value="urn:uuid:26d4dfef-6e20-462d-885d-5fdfc9cc0b6d"/>
+          <timestamp value="2026-12-29T12:01:29+00:00"/>
+          <total value="82"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -36068,6 +36925,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -36496,7 +37365,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 82 concepts.</p>
+            <p>This value set contains 82 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -38173,8 +39042,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:4036a8fe-b632-44ae-a75a-d852576c298b"/>
-          <timestamp value="2026-11-13T10:31:29+00:00"/>
+          <identifier value="urn:uuid:02a4bbb5-5481-490d-9896-e7ab1f73cc7a"/>
+          <timestamp value="2026-12-29T12:01:30+00:00"/>
+          <total value="82"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -38207,6 +39077,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -38553,7 +39435,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -38610,8 +39492,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:421971a6-7e40-491c-b8f4-08dda5b707f9"/>
-          <timestamp value="2026-11-13T10:31:29+00:00"/>
+          <identifier value="urn:uuid:88c201f3-49ee-4e4e-82f6-da6230f0be71"/>
+          <timestamp value="2026-12-29T12:01:30+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -38645,6 +39528,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="182744004"/>
@@ -38667,7 +39562,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -38724,8 +39619,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:421971a6-7e40-491c-b8f4-08dda5b707f9"/>
-          <timestamp value="2026-11-13T10:31:29+00:00"/>
+          <identifier value="urn:uuid:88c201f3-49ee-4e4e-82f6-da6230f0be71"/>
+          <timestamp value="2026-12-29T12:01:30+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -38759,6 +39655,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="182744004"/>
@@ -38781,7 +39689,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -38838,8 +39746,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:45e87ae4-6520-4719-9151-f981ef78538e"/>
-          <timestamp value="2026-11-13T10:31:30+00:00"/>
+          <identifier value="urn:uuid:9af258a1-ef7a-4cfd-834b-1ea7a04c1386"/>
+          <timestamp value="2026-12-29T12:01:30+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -38873,6 +39782,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="182744004"/>
@@ -38894,7 +39815,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -38971,8 +39892,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f5e30322-e54f-478f-8ad1-1287520b0a9a"/>
-          <timestamp value="2026-11-13T10:31:30+00:00"/>
+          <identifier value="urn:uuid:cf30016d-75ed-4617-a8ae-aadde037a6fc"/>
+          <timestamp value="2026-12-29T12:01:30+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39006,6 +39928,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="10179008"/>
@@ -39033,7 +39967,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39110,8 +40044,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f5e30322-e54f-478f-8ad1-1287520b0a9a"/>
-          <timestamp value="2026-11-13T10:31:30+00:00"/>
+          <identifier value="urn:uuid:cf30016d-75ed-4617-a8ae-aadde037a6fc"/>
+          <timestamp value="2026-12-29T12:01:30+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39145,6 +40080,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="10179008"/>
@@ -39172,7 +40119,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39249,8 +40196,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:f07935a7-1365-49ff-8698-f6b23da7afc3"/>
-          <timestamp value="2026-11-13T10:31:30+00:00"/>
+          <identifier value="urn:uuid:d88b0f76-e13d-4d3d-a0c3-c3eb2c0f606a"/>
+          <timestamp value="2026-12-29T12:01:31+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39284,6 +40232,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="10179008"/>
@@ -39309,7 +40269,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39377,7 +40337,7 @@
         <title value="MII VS ICU Present Absent"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -39386,8 +40346,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:27d6ce92-3747-480f-b903-21eec313ff61"/>
-          <timestamp value="2026-11-13T10:31:30+00:00"/>
+          <identifier value="urn:uuid:802dd63e-5755-4b35-b7d5-2a864b1dcb37"/>
+          <timestamp value="2026-12-29T12:01:31+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39421,6 +40382,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="52101004"/>
@@ -39448,7 +40421,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39516,7 +40489,7 @@
         <title value="MII VS ICU Present Absent"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -39525,8 +40498,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:27d6ce92-3747-480f-b903-21eec313ff61"/>
-          <timestamp value="2026-11-13T10:31:30+00:00"/>
+          <identifier value="urn:uuid:802dd63e-5755-4b35-b7d5-2a864b1dcb37"/>
+          <timestamp value="2026-12-29T12:01:31+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39560,6 +40534,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="52101004"/>
@@ -39587,7 +40573,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 2 concepts.</p>
+            <p>This value set contains 2 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39655,7 +40641,7 @@
         <title value="MII VS ICU Present Absent"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -39664,8 +40650,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:27bb636a-faff-43d6-9445-a60919aceda6"/>
-          <timestamp value="2026-11-13T10:31:31+00:00"/>
+          <identifier value="urn:uuid:18a7118b-76fe-493e-8550-0feeb150da0c"/>
+          <timestamp value="2026-12-29T12:01:31+00:00"/>
+          <total value="2"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39699,6 +40686,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="52101004"/>
@@ -39724,7 +40723,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39772,7 +40771,7 @@
         <title value="MII VS ICU Score Category"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -39781,8 +40780,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9a2fd188-7006-415d-8278-d653e69775fc"/>
-          <timestamp value="2026-11-13T10:31:31+00:00"/>
+          <identifier value="urn:uuid:5e54ed3a-f7c9-4424-bef2-3893a013249f"/>
+          <timestamp value="2026-12-29T12:01:31+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39816,6 +40816,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="273249006"/>
@@ -39838,7 +40850,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -39886,7 +40898,7 @@
         <title value="MII VS ICU Score Category"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -39895,8 +40907,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9a2fd188-7006-415d-8278-d653e69775fc"/>
-          <timestamp value="2026-11-13T10:31:31+00:00"/>
+          <identifier value="urn:uuid:5e54ed3a-f7c9-4424-bef2-3893a013249f"/>
+          <timestamp value="2026-12-29T12:01:31+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -39930,6 +40943,18 @@
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
           </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
+          </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="273249006"/>
@@ -39952,7 +40977,7 @@
                 <button data-clipboard-text="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701" title="Click to Copy URL" class="btn-copy"> </button>
               </span>
             </p>
-            <p>This value set expansion contains 1 concepts.</p>
+            <p>This value set contains 1 concepts</p>
             <table class="codes" data-fhir="generated">
               <tr>
                 <td>
@@ -40000,7 +41025,7 @@
         <title value="MII VS ICU Score Category"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2026-11-13T10:22:54+00:00"/>
+        <date value="2026-12-29T11:53:48+00:00"/>
         <jurisdiction>
           <coding>
             <system value="urn:iso:std:iso:3166"/>
@@ -40009,8 +41034,9 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:b0095cc0-2f25-4627-a423-c48054be6110"/>
-          <timestamp value="2026-11-13T10:31:31+00:00"/>
+          <identifier value="urn:uuid:d2ad15db-7258-48b8-954c-64a4d08743de"/>
+          <timestamp value="2026-12-29T12:01:32+00:00"/>
+          <total value="1"/>
           <offset value="0"/>
           <parameter>
             <name value="displayLanguage"/>
@@ -40043,6 +41069,18 @@
           <parameter>
             <name value="version"/>
             <valueUri value="http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes|3.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://terminology.hl7.org/CodeSystem/observation-category|2.0.0"/>
+          </parameter>
+          <parameter>
+            <name value="system-version"/>
+            <valueUri value="http://unitsofmeasure.org|3.0.1"/>
           </parameter>
           <contains>
             <system value="http://snomed.info/sct"/>
